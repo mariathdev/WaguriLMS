@@ -19,21 +19,10 @@ import { THEME_INIT_SCRIPT } from "@/lib/theme.ts";
 import "@/styles/base.css";
 import "@/styles/components.css";
 
-/**
- * Manrope, servida do próprio domínio. `next/font/local` cuida do preload e
- * evita layout shift na troca da fonte de sistema para a da marca.
- *
- * Arquivo único e VARIÁVEL: o eixo `wght` vai de 200 a 800, então um download
- * de 24 kB cobre todos os pesos. Uma família estática equivalente seriam oito
- * arquivos e ~215 kB.
- *
- * Sem entrada de itálico porque a Manrope não publica um desenho itálico
- * próprio — o navegador inclina o romano. Ver `styles/fonts.css`.
- */
-const manrope = localFont({
-  src: [{ path: "../../public/fonts/manrope.woff2", weight: "200 800", style: "normal" }],
+const inter = localFont({
+  src: [{ path: "../../public/fonts/inter.woff2", weight: "200 800", style: "normal" }],
   display: "swap",
-  variable: "--font-manrope",
+  variable: "--font-inter",
   fallback: ["ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Arial", "sans-serif"],
 });
 
@@ -61,8 +50,8 @@ export const viewport: Viewport = {
   /* O escuro primeiro: é o padrão da plataforma, e a barra do navegador no
      celular deve nascer da cor que a página realmente vai ter. */
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#08060d" },
-    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e0e10" },
+    { media: "(prefers-color-scheme: light)", color: "#fcfcfc" },
   ],
 };
 
@@ -73,7 +62,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const nonce = (await headers()).get("x-nonce") ?? undefined;
 
   return (
-    <html lang="pt-BR" className={manrope.variable} data-theme="dark" suppressHydrationWarning>
+    <html lang="pt-BR" className={inter.variable} data-theme="dark" suppressHydrationWarning>
       <head>
         {/* Aplica o tema salvo antes da primeira pintura. Num efeito do React
             só correria depois da hidratação, e a tela piscaria clara antes de
@@ -82,7 +71,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             `suppressHydrationWarning`. */}
         <script nonce={nonce} dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <footer className="developer-credit">
+          <a href="https://waguri.dev/" target="_blank" rel="noopener noreferrer">
+            <span>Desenvolvido por <span className="developer-credit-name">waguri.dev</span></span>
+          </a>
+        </footer>
+      </body>
     </html>
   );
 }

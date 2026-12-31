@@ -1,35 +1,28 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BookOpen, Clock, GraduationCap, Mail, TrendingUp, Users } from "lucide-react";
+import { BookOpen, Clock, GraduationCap, TrendingUp } from "lucide-react";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
+import type { tenantOfRequest } from "@/lib/tenant-request.ts";
 import { LANDING_POINTS, type LandingStat } from "@nerdlms/core/landing.ts";
-import { NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
 
 import "./landing.css";
 
-/**
- * Tela de acesso inicial. Única superfície pública e único lugar onde a voz da
- * marca se levanta — dentro do app o tom volta a ser direto.
- *
- * Sem fotografia fornecida, o agrupamento à direita usa a forma de marca e
- * espaços reservados explícitos, em vez de imagem de banco.
- */
 const POINT_ICONS = {
   "book-open": BookOpen,
   clock: Clock,
   "trending-up": TrendingUp,
 } as const;
 
-export function LandingView({ stats }: { stats: LandingStat[] }) {
+export function LandingView({ stats, tenant }: { stats: LandingStat[]; tenant: Awaited<ReturnType<typeof tenantOfRequest>> }) {
   return (
     <div className="landing">
       <header className="landing__header">
         {/* Duas variantes, uma por tema: no escuro a marca azul quase some
             contra o fundo. O CSS decide, então vale já no primeiro render —
             estado do React ainda não sabe o tema nessa hora. */}
-        <Image className="landing__logo landing__logo--light" src="/brand/nerdresolve-wordmark.png" alt={NOME_PADRAO} width={600} height={165} priority />
-        <Image className="landing__logo landing__logo--dark" src="/brand/nerdresolve-wordmark-white.png" alt="" aria-hidden width={600} height={165} />
+        <Image className="landing__logo landing__logo--light" src={tenant?.branding.logoLightUrl ?? BRANDING_PADRAO.logoLight} alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} priority />
+        <Image className="landing__logo landing__logo--dark" src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark} alt="" aria-hidden width={600} height={165} />
         <span className="landing__header-spacer" />
         <nav className="landing__header-actions" aria-label="Acesso">
           <Link className="btn btn--secondary" href="#sobre">
@@ -80,26 +73,14 @@ export function LandingView({ stats }: { stats: LandingStat[] }) {
         </div>
 
         <div className="landing__art" aria-hidden="true">
-          <span className="landing__halo" />
           <span className="landing__blob">
-            <BrandMosaic variant="layered" tone="silhueta" />
+            <GraduationCap />
+            <span>Trilha de aprendizagem</span>
+            <strong>Do primeiro acesso<br />ao certificado</strong>
+            <span className="landing__track"><span /></span>
           </span>
-
-          <span className="landing__badge landing__badge--a">
-            <GraduationCap aria-hidden />
-          </span>
-          <span className="landing__badge landing__badge--b">
-            <Mail aria-hidden />
-          </span>
-          <span className="landing__badge landing__badge--c">
-            <TrendingUp aria-hidden />
-          </span>
-
-          {["a", "b"].map((position) => (
-            <span key={position} className={`landing__tile landing__tile--${position}`}>
-              <Users aria-hidden className="icon" />
-            </span>
-          ))}
+          <span className="landing__tile landing__tile--a"><BookOpen />Aulas e materiais</span>
+          <span className="landing__tile landing__tile--b"><TrendingUp />Seu progresso</span>
         </div>
       </main>
 
@@ -125,8 +106,8 @@ export function LandingView({ stats }: { stats: LandingStat[] }) {
 
       <footer className="landing__footer">
         <div className="landing__footer-inner">
-          <Image className="landing__footer-logo landing__logo--light" src="/brand/nerdresolve-wordmark.png" alt={NOME_PADRAO} width={600} height={165} />
-          <Image className="landing__footer-logo landing__logo--dark" src="/brand/nerdresolve-wordmark-white.png" alt="" aria-hidden width={600} height={165} />
+          <Image className="landing__footer-logo landing__logo--light" src={tenant?.branding.logoLightUrl ?? BRANDING_PADRAO.logoLight} alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} />
+          <Image className="landing__footer-logo landing__logo--dark" src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark} alt="" aria-hidden width={600} height={165} />
           <span>Plataforma de ensino corporativo.</span>
           <span className="landing__header-spacer" />
           <span>O acesso é liberado pelo seu gestor.</span>

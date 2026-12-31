@@ -39,5 +39,5 @@ export default async function HomePage() {
   const tenant = await tenantOfRequest();
   const stats = tenant ? landingStats(await countPlatform(tenant.id)) : [];
 
-  return <LandingView stats={stats} />;
+  return <LandingView stats={stats} tenant={tenant} />;
 }

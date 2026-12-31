@@ -7,7 +7,7 @@ The rules described here were verified against the running application, not
 inferred from the source code.
 
 > There is a PDF version, carrying the company's visual identity, at
-> [`NerdResolve-Energy-Perfis-e-Acessos.pdf`](./NerdResolve-Energy-Perfis-e-Acessos.pdf).
+> [`Waguri-LMS-Perfis-e-Acessos.pdf`](./Waguri-LMS-Perfis-e-Acessos.pdf).
 > The content is the same. To regenerate it after changing a rule:
 >
 > ```bash

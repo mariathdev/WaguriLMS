@@ -208,7 +208,7 @@ export function PlatformView({
               id={`${formId}-cor`}
               name="brandColor"
               type="text"
-              placeholder="#7C3AED"
+              placeholder="#1C1C1C"
               defaultValue={branding.brandColor ?? ""}
               pattern="#[0-9a-fA-F]{6}"
             />
@@ -223,7 +223,7 @@ export function PlatformView({
               id={`${formId}-logo-clara`}
               name="logoLightUrl"
               type="text"
-              placeholder="/brand/nerdresolve-wordmark.png"
+              placeholder="/brand/waguri-wordmark.png"
               defaultValue={branding.logoLightUrl ?? ""}
             />
           </div>
@@ -237,7 +237,7 @@ export function PlatformView({
               id={`${formId}-logo-escura`}
               name="logoDarkUrl"
               type="text"
-              placeholder="/brand/nerdresolve-wordmark-white.png"
+              placeholder="/brand/waguri-wordmark-white.png"
               defaultValue={branding.logoDarkUrl ?? ""}
             />
           </div>

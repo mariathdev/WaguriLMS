@@ -5,7 +5,7 @@ Thanks for your interest. This guide is short on purpose.
 ## Before you start
 
 For a **defect or a proposal**, open an issue first. For a **question**, use
-[Discussions](https://github.com/nerdresolve/NerdLMS/discussions). For a
+[Discussions](https://github.com/mariathdev/NerdLMS/discussions). For a
 **vulnerability**, see [SECURITY.md](SECURITY.md). Never in a public issue.
 
 ## Running the project

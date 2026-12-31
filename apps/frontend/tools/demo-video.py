@@ -28,8 +28,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DESTINO = ROOT / "public" / "media" / "aula-demo.mp4"
-LOGO = ROOT / "public" / "brand" / "nerdresolve-wordmark-white.png"
-FONTE = ROOT / "public" / "fonts" / "manrope.woff2"
+LOGO = ROOT / "public" / "brand" / "waguri-wordmark-white.png"
+FONTE = ROOT / "public" / "fonts" / "inter.woff2"
 
 LARGURA, ALTURA = 640, 360
 FPS = 8
@@ -42,12 +42,12 @@ if not FFMPEG:
 QUADRO = """
 <!doctype html>
 <html><head><meta charset="utf-8"><style>
-  @font-face { font-family: "Manrope"; src: url(%(font)s) format("woff2"); font-weight: 200 800; }
+  @font-face { font-family: "Inter"; src: url(%(font)s) format("woff2"); font-weight: 200 800; }
   html, body { margin: 0; padding: 0; }
   .frame {
     width: %(w)spx; height: %(h)spx;
-    background: linear-gradient(120deg, #A855F7 0%%, #4C1D95 55%%, #1E0F45 100%%);
-    font-family: "Manrope", sans-serif;
+    background: radial-gradient(ellipse at top, #29292D, #0E0E10 88%%);
+    font-family: "Inter", sans-serif;
     color: #fff;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     gap: 14px;
@@ -81,7 +81,7 @@ def main() -> None:
         pasta = pathlib.Path(tmp)
 
         with sync_playwright() as play:
-            browser = play.chromium.launch(args=["--force-color-profile=srgb"])
+            browser = play.chromium.launch(executable_path=os.getenv("CHROMIUM"), args=["--force-color-profile=srgb"])
             page = browser.new_page(viewport={"width": LARGURA, "height": ALTURA})
             page.set_content(QUADRO % {"w": LARGURA, "h": ALTURA, "logo": logo, "font": fonte})
             page.wait_for_timeout(300)

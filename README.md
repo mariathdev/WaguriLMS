@@ -1,22 +1,29 @@
 <div align="center">
 
-<img src="docs/brand/nerdresolve-mark.png" alt="" width="96">
+<img src="docs/brand/waguri-mark.png" alt="" width="96">
 
-# NerdResolve LMS
+# Waguri LMS
 
 **White-label corporate training platform.** One install serves several
 clients, each with its own domain, brand and colors, none of them seeing the
 others.
 
-[![CI](https://github.com/nerdresolve/NerdLMS/actions/workflows/ci.yml/badge.svg)](https://github.com/nerdresolve/NerdLMS/actions/workflows/ci.yml)
-[![Security](https://github.com/nerdresolve/NerdLMS/actions/workflows/seguranca.yml/badge.svg)](https://github.com/nerdresolve/NerdLMS/actions/workflows/seguranca.yml)
+[![CI](https://github.com/mariathdev/NerdLMS/actions/workflows/ci.yml/badge.svg)](https://github.com/mariathdev/NerdLMS/actions/workflows/ci.yml)
+[![Security](https://github.com/mariathdev/NerdLMS/actions/workflows/seguranca.yml/badge.svg)](https://github.com/mariathdev/NerdLMS/actions/workflows/seguranca.yml)
 [![License](https://img.shields.io/badge/license-BSL%201.1%20→%20Apache%202.0-7C3AED)](LICENSE.md)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-7C3AED)](.nvmrc)
 
-**[See it running →](https://lms.nerdresolve.com)** &nbsp;·&nbsp; sign in with
-`user.mock` / `usermock`
+**[Run locally](#without-docker)**
 
-<img src="docs/capturas/painel-do-aluno.webp" alt="Student dashboard: course in progress, progress and catalog" width="100%">
+<img src="docs/capturas/painel-do-aluno.webp" alt="Student dashboard with the current lesson, 48% overall progress and three courses" width="100%">
+
+<sub>Student dashboard · Desktop · Sample data</sub>
+
+<br><br>
+
+<a href="docs/capturas/painel-mobile.webp"><img src="docs/capturas/painel-mobile.webp" alt="Mobile dashboard in dark mode with the next lesson and progress ring" width="31%"></a>&nbsp;<a href="docs/capturas/trilhas-mobile.webp"><img src="docs/capturas/trilhas-mobile.webp" alt="Mobile learning path showing the course sequence and prerequisites" width="31%"></a>&nbsp;<a href="docs/capturas/conquistas-mobile.webp"><img src="docs/capturas/conquistas-mobile.webp" alt="Mobile achievements with earned badges and progress toward level three" width="31%"></a>
+
+<sub>On mobile · Resume a lesson, follow a learning path and review earned badges</sub>
 
 </div>
 
@@ -57,7 +64,7 @@ Here you host it, you own the data, and the brand on screen is yours.
 You need **Node 22+** and **Docker**.
 
 ```bash
-git clone https://github.com/nerdresolve/NerdLMS.git
+git clone https://github.com/mariathdev/NerdLMS.git
 cd NerdLMS
 npm ci
 
@@ -110,10 +117,6 @@ certificate is internal, so the browser warns you. That is expected.
 > The seed **refuses to run** without `-v allow_seed=yes` and uses passwords
 > derived from the login. It is fine for staging and unacceptable outside it.
 
-The same accounts work at **<https://lms.nerdresolve.com>**, a demo install
-running this same seed. It is a showcase, not a service: the data is wiped on
-every update and it may be down without notice. To evaluate it properly, bring
-up your own with the three commands above.
 
 ### Without Docker
 
@@ -135,7 +138,7 @@ screens with the product's real CSS and seed data, no server involved.
 
 ### Student
 
-<img src="docs/capturas/aula.webp" alt="Lesson screen: player, materials and course content" width="100%">
+<img src="docs/capturas/curso.webp" alt="Course overview with four modules and completion status for each module" width="100%">
 
 Watches the lesson, downloads the material, comments, takes the exam and
 receives the certificate. The lesson **picks up where it left off**, on desktop
@@ -150,7 +153,7 @@ contribution, not for speed.
 
 ### Instructor
 
-<img src="docs/capturas/estudio-do-instrutor.webp" alt="Instructor studio: course list with modules, lessons and status" width="100%">
+<img src="docs/capturas/estudio-do-instrutor.webp" alt="Instructor editor with course details, lessons and publishing controls" width="100%">
 
 Creates courses, modules and lessons. Uploads video, PDF, spreadsheet, SCORM
 package or H5P. Builds an exam from a question bank, grades essay answers by
@@ -162,6 +165,8 @@ people. Months later, records the **training effectiveness**: whether
 performance actually changed, which is the question auditors ask.
 
 ### Manager
+
+<img src="docs/capturas/painel-da-equipe.webp" alt="Team dashboard comparing enrollment and completion across two courses" width="100%">
 
 Follows their own team: who is on track, who is about to miss a deadline, who
 never started. The scope is the organizational unit, and they cannot see
@@ -387,8 +392,8 @@ the proxy, like in production.
 ## Contributing
 
 [CONTRIBUTING.md](CONTRIBUTING.md). Defects and proposals in
-[issues](https://github.com/nerdresolve/NerdLMS/issues); questions in
-[discussions](https://github.com/nerdresolve/NerdLMS/discussions).
+[issues](https://github.com/mariathdev/NerdLMS/issues); questions in
+[discussions](https://github.com/mariathdev/NerdLMS/discussions).
 
 ## License
 
@@ -403,21 +408,21 @@ holding company serving its subsidiaries, a franchise network serving its
 franchisees, a consultancy training its client base. No user cap, no license
 key, no telemetry.
 
-**What needs a conversation** is offering NerdResolve LMS to third parties as a
+**What needs a conversation** is offering Waguri LMS to third parties as a
 product or service, competing with the paid version: building a SaaS on top of
 this code, or reselling it as your own product. The difference is what is being
 sold. Selling training using the platform is free; selling the platform is not.
 
 Every version turns into Apache 2.0 four years after it is published,
 automatically and irreversibly. Commercial license:
-**contact@nerdresolve.com**.
+[Waguri](https://waguri.dev/).
 
-The font shipped with the repository is **Manrope**, under the
+The font shipped with the repository is **Inter**, under the
 [SIL Open Font License 1.1](apps/frontend/public/fonts/OFL.txt), free to use,
 modify and redistribute, including in a commercial fork.
 
 ---
 
 <div align="center">
-<sub>Built by <a href="https://github.com/nerdresolve">Matheus Mariath</a> · NerdResolve</sub>
+<sub>Built by <a href="https://github.com/mariathdev">Matheus Mariath</a> · <a href="https://waguri.dev/">Desenvolvido por waguri.dev</a></sub>
 </div>

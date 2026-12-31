@@ -1,4 +1,5 @@
-import { NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { tenantOfRequest } from "@/lib/tenant-request.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,7 +9,7 @@ import { ConfirmResetForm, RequestResetForm } from "@/features/auth/reset-form.t
 import "@/features/auth/login.css";
 
 export const metadata: Metadata = {
-  title: "Redefinir senha · a organização",
+  title: "Redefinir senha",
   robots: { index: false, follow: false },
 };
 
@@ -28,6 +29,8 @@ export default async function ResetPage({
 }) {
   const { token } = await searchParams;
 
+  const tenant = await tenantOfRequest();
+
   return (
     <main className="auth-page">
       <div className="viewport">
@@ -37,10 +40,10 @@ export default async function ResetPage({
 
             <Image
               className="brand__logo"
-              src="/brand/nerdresolve-wordmark-white.png"
-              alt={NOME_PADRAO}
-              width={400}
-              height={170}
+              src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
+              alt={tenant?.name ?? NOME_PADRAO}
+              width={600}
+              height={165}
               priority
             />
 

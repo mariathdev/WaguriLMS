@@ -194,26 +194,26 @@ export function accountCreatedMail(options: {
      convertida; os seletores abaixo cobrem quem converte assim mesmo. */
   :root { color-scheme: light; supported-color-schemes: light; }
   u + .body .dark-guard { color: inherit !important; }
-  [data-ogsc] .t-title, [data-ogsb] .t-title { color: #4C1D95 !important; }
+  [data-ogsc] .t-title, [data-ogsb] .t-title { color: #1C1C1C !important; }
   [data-ogsc] .t-body, [data-ogsb] .t-body { color: #303236 !important; }
   [data-ogsc] .t-label, [data-ogsb] .t-label { color: #494C50 !important; }
-  [data-ogsc] .t-value, [data-ogsb] .t-value { color: #4C1D95 !important; }
-  [data-ogsc] .t-pass, [data-ogsb] .t-pass { color: #4C1D95 !important; }
+  [data-ogsc] .t-value, [data-ogsb] .t-value { color: #1C1C1C !important; }
+  [data-ogsc] .t-pass, [data-ogsb] .t-pass { color: #1C1C1C !important; }
   [data-ogsc] .card, [data-ogsb] .card { background-color: #FFFFFF !important; }
-  [data-ogsc] .panel, [data-ogsb] .panel { background-color: #F5F3FF !important; }
+  [data-ogsc] .panel, [data-ogsb] .panel { background-color: #F7F7F7 !important; }
   @media (prefers-color-scheme: dark) {
-    .t-title { color: #4C1D95 !important; }
+    .t-title { color: #1C1C1C !important; }
     .t-body { color: #303236 !important; }
     .t-label { color: #494C50 !important; }
-    .t-value { color: #4C1D95 !important; }
-    .t-pass  { color: #4C1D95 !important; }
+    .t-value { color: #1C1C1C !important; }
+    .t-pass  { color: #1C1C1C !important; }
     .card { background-color: #FFFFFF !important; }
-    .panel { background-color: #F5F3FF !important; }
+    .panel { background-color: #F7F7F7 !important; }
   }
 </style>
 </head>
-<body class="body" style="margin:0;padding:0;background-color:#F5F3FF;" bgcolor="#F5F3FF">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F5F3FF" style="border-collapse:collapse;background-color:#F5F3FF;">
+<body class="body" style="margin:0;padding:0;background-color:#F7F7F7;" bgcolor="#F7F7F7">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F7F7" style="border-collapse:collapse;background-color:#F7F7F7;">
 <tr><td align="center" style="padding:32px 12px;">
 
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" class="card" style="width:600px;max-width:100%;border-collapse:collapse;background-color:#FFFFFF;border-radius:6px;overflow:hidden;">
@@ -225,20 +225,20 @@ export function accountCreatedMail(options: {
 
 <!-- Saudação -->
 <tr><td bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:36px 44px 0;">
-  <p class="t-title" style="margin:0 0 10px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:22px;font-weight:700;color:#4C1D95;">Olá, ${primeiroNome}</p>
+  <p class="t-title" style="margin:0 0 10px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:22px;font-weight:700;color:#1C1C1C;">Olá, ${primeiroNome}</p>
   <p class="t-body" style="margin:0;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.6;color:#303236;">Sua conta foi criada e já está liberada. Use os dados abaixo para entrar.</p>
 </td></tr>
 
 <!-- Credenciais -->
 <tr><td bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:26px 44px 0;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F5F3FF" class="panel" style="border-collapse:collapse;background-color:#F5F3FF;border:1px solid #C9E0F2;border-radius:0;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F7F7" class="panel" style="border-collapse:collapse;background-color:#F7F7F7;border:1px solid #C9E0F2;border-radius:0;">
     <tr><td style="padding:24px 26px;">
       <p style="margin:0 0 6px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;color:#494C50;letter-spacing:0.08em;" class="t-label">USUÁRIO</p>
-      <p style="margin:0 0 20px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;color:#4C1D95;word-break:break-all;" class="t-value">${to}</p>
+      <p style="margin:0 0 20px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;color:#1C1C1C;word-break:break-all;" class="t-value">${to}</p>
       <p style="margin:0 0 6px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;color:#494C50;letter-spacing:0.08em;" class="t-label">SENHA</p>
       <!-- O \`@\` da senha faz Outlook e Gmail tratarem o texto como endereço e
            repintarem de roxo. \`!important\` e o span aninhado seguram a cor. -->
-      <p style="margin:0;font-family:Consolas,'Courier New',monospace;font-size:23px;font-weight:700;color:#4C1D95 !important;" class="t-pass"><span class="t-pass" style="color:#4C1D95 !important;text-decoration:none !important;">${password}</span></p>
+      <p style="margin:0;font-family:Consolas,'Courier New',monospace;font-size:23px;font-weight:700;color:#1C1C1C !important;" class="t-pass"><span class="t-pass" style="color:#1C1C1C !important;text-decoration:none !important;">${password}</span></p>
     </td></tr>
   </table>
 </td></tr>
@@ -246,7 +246,7 @@ export function accountCreatedMail(options: {
 <!-- Botão: tabela com bgcolor, porque <a> com padding some no Outlook. -->
 <tr><td align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:30px 44px 32px;">
   <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
-    <tr><td align="center" bgcolor="#6D28D9" style="background-color:#6D28D9;border-radius:10px;">
+    <tr><td align="center" bgcolor="#1C1C1C" style="background-color:#1C1C1C;border-radius:10px;">
       <a href="${siteUrl}" style="display:inline-block;padding:16px 44px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;color:#FFFFFF;text-decoration:none;">Acessar a plataforma</a>
     </td></tr>
   </table>
@@ -255,30 +255,30 @@ export function accountCreatedMail(options: {
 <!-- Outros perfis: quem recebe entra como aluno, e a plataforma tem quatro
      visões distintas. Sem isto o teste ficaria restrito a uma delas. -->
 <tr><td bgcolor="#FFFFFF" class="card" style="background-color:#FFFFFF;padding:0 44px 36px;">
-  <p class="t-title" style="margin:0 0 4px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;color:#4C1D95;">Conheça as outras visões</p>
+  <p class="t-title" style="margin:0 0 4px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;color:#1C1C1C;">Conheça as outras visões</p>
   <p class="t-body" style="margin:0 0 16px;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.6;color:#303236;">Contas de demonstração, cada uma com um perfil de acesso diferente. A senha é o usuário sem o ponto.</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
     <tr>
-      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;width:120px;">Aluno</td>
-      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#4C1D95;">user.mock · usermock</td>
+      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;width:120px;">Aluno</td>
+      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#1C1C1C;">user.mock · usermock</td>
     </tr>
     <tr>
-      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;">Instrutor</td>
-      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#4C1D95;">instructor.mock · instructormock</td>
+      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;">Instrutor</td>
+      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#1C1C1C;">instructor.mock · instructormock</td>
     </tr>
     <tr>
-      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;">Gestor</td>
-      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EDE9FE;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#4C1D95;">manager.mock · managermock</td>
+      <td class="t-label" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;">Gestor</td>
+      <td class="t-value" style="padding:9px 0;border-bottom:1px solid #EBEBEB;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#1C1C1C;">manager.mock · managermock</td>
     </tr>
     <tr>
       <td class="t-label" style="padding:9px 0;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:#494C50;">Administrador</td>
-      <td class="t-value" style="padding:9px 0;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#4C1D95;">admin.mock · adminmock</td>
+      <td class="t-value" style="padding:9px 0;font-family:Consolas,'Courier New',monospace;font-size:13px;color:#1C1C1C;">admin.mock · adminmock</td>
     </tr>
   </table>
 </td></tr>
 
 <!-- Rodapé -->
-<tr><td bgcolor="#F5F3FF" style="background-color:#F5F3FF;padding:22px 44px;border-top:1px solid #C9E0F2;">
+<tr><td bgcolor="#F7F7F7" style="background-color:#F7F7F7;padding:22px 44px;border-top:1px solid #C9E0F2;">
   <p style="margin:0;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:1.6;color:#494C50;">a organização · Plataforma de ensino corporativo<br />Ambiente de homologação</p>
 </td></tr>
 

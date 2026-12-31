@@ -23,7 +23,7 @@
   display: grid;
   grid-template-columns: 1fr;
   padding: var(--space-6);
-  color: var(--text-on-brand);
+  color: var(--white);
   background: var(--gradient-brand);
   border-radius: var(--radius-hero);
   box-shadow: var(--shadow-md);

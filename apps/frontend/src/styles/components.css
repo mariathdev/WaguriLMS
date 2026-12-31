@@ -858,3 +858,39 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 /* Excluir é destrutivo e precisa se distinguir de "Responder" sem gritar. */
 .comment__action--danger { color: var(--danger-text); }
 .comment__action--danger:hover:not([disabled]) { color: var(--danger-text); text-decoration: underline; }
+
+.progress-bar--on-brand { --progress-fill: var(--white); }
+.badge--on-brand { color: var(--white); }
+
+.developer-credit {
+  display: flex;
+  justify-content: flex-end;
+  background: var(--surface-page);
+  padding: 0 clamp(12px, 3vw, 32px) 12px;
+}
+.developer-credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 4px;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+.developer-credit a::before {
+  content: "";
+  width: 15px;
+  height: 17px;
+  background: currentColor;
+  mask: url("/brand/waguri-mark.svg") center / contain no-repeat;
+  opacity: .72;
+}
+.developer-credit a:is(:hover, :focus-visible) .developer-credit-name { text-decoration: underline; }
+@media (max-width: 720px) {
+  .developer-credit { justify-content: center; }
+  .developer-credit a { min-height: 44px; }
+}
+@media print {
+  .developer-credit { display: none; }
+}

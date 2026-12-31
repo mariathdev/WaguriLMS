@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Camada de servidor da NerdResolve: acesso ao PostgreSQL, sessões e casos de uso da API.",
+  "description": "Camada de servidor da Waguri: acesso ao PostgreSQL, sessões e casos de uso da API.",
   "engines": {
     "node": ">=22.6.0"
   },

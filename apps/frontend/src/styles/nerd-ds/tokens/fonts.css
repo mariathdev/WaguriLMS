@@ -1,5 +1,5 @@
-/* A NerdResolve usa Manrope (SIL Open Font License 1.1). Auto-hospedada em
+/* A Waguri usa Inter (SIL Open Font License 1.1). Auto-hospedada em
    `public/fonts/` — nenhum request a CDN de terceiro. Arquivo único e variável:
    o eixo `wght` cobre 200–800. Ver `public/fonts/LEIA-ME.md` para trocar. */
-@font-face{font-family:"Manrope";src:url("/fonts/manrope.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display: swap}
-:root{--font-sans:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+@font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display: swap}
+:root{--font-sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}

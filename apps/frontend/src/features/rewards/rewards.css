@@ -14,7 +14,7 @@
   grid-template-columns: 1fr;
   gap: var(--space-5);
   padding: var(--space-6);
-  color: var(--text-on-brand);
+  color: var(--white);
   background: var(--gradient-brand);
   border-radius: var(--radius-hero);
 }

@@ -10,7 +10,7 @@ import "./validar.css";
 import { CampoCodigo } from "./campo-codigo.tsx";
 
 export const metadata: Metadata = {
-  title: "Validar certificado · a organização",
+  title: "Validar certificado",
   description: "Confira a autenticidade de um certificado emitido pela plataforma de ensino da organização.",
 };
 

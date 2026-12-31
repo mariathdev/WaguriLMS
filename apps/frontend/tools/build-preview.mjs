@@ -192,15 +192,15 @@ function linkPreviews(html) {
  * No app a fonte é servida de /fonts; o preview é um arquivo solto que precisa
  * funcionar aberto do disco, então o `src:` vira data URI.
  *
- * Um arquivo só, porque a Manrope é variável: os 24 kB cobrem todos os pesos.
+ * Um arquivo só, porque a Inter é variável: os 24 kB cobrem todos os pesos.
  * Com a família estática anterior era preciso escolher quais pesos embutir para
  * caber no orçamento de peso da página (check-quality.mjs).
  */
 async function embedFont(css) {
-  if (!css.includes("manrope.woff2")) return css;
-  const woff2 = await readBase64("public/fonts/manrope.woff2");
+  if (!css.includes("inter.woff2")) return css;
+  const woff2 = await readBase64("public/fonts/inter.woff2");
   return css.replace(
-    /src:\s*url\("\/fonts\/manrope\.woff2"\)\s*format\("woff2"\);/,
+    /src:\s*url\("\/fonts\/inter\.woff2"\)\s*format\("woff2"\);/,
     `src: url("data:font/woff2;base64,${woff2}") format("woff2");`,
   );
 }
@@ -409,6 +409,12 @@ async function render(templateName, outputName, styles, replacements) {
   if (leftover) throw new Error(`${templateName}: marcador não substituído → ${leftover[0]}`);
 
   html = linkPreviews(html);
+  html = html.replace("/brand/waguri-mark.svg", `data:image/svg+xml;base64,${await readBase64("public/brand/waguri-mark.svg")}`);
+  html = html.replace("</body>", `<footer class="developer-credit">
+    <a href="https://waguri.dev/" target="_blank" rel="noopener noreferrer">
+      <span>Desenvolvido por <span class="developer-credit-name">waguri.dev</span></span>
+    </a>
+  </footer></body>`);
 
   /* Antes de qualquer <style> ou <link>: o atributo precisa estar no <html>
      quando o CSS for aplicado, senão a página pisca clara. */
@@ -448,9 +454,9 @@ const catalogJson = JSON.stringify(
   })),
 );
 
-const wordmark = `data:image/png;base64,${await readBase64("public/brand/nerdresolve-wordmark.png")}`;
-const markWhite = `data:image/png;base64,${await readBase64("public/brand/nerdresolve-mark.png")}`;
-const wordmarkWhite = `data:image/png;base64,${await readBase64("public/brand/nerdresolve-wordmark-white.png")}`;
+const wordmark = `data:image/png;base64,${await readBase64("public/brand/waguri-wordmark.png")}`;
+const markWhite = `data:image/png;base64,${await readBase64("public/brand/waguri-mark-white.png")}`;
+const wordmarkWhite = `data:image/png;base64,${await readBase64("public/brand/waguri-wordmark-white.png")}`;
 
 /* ------------------------------------------------------------------ login */
 await render(
@@ -1033,8 +1039,6 @@ await render(
     /* A variante BRANCA também: no tema escuro o logotipo azul-marinho fica
        sobre fundo azul-marinho e some. O CSS escolhe qual das duas aparece. */
     "@@LOGO@@": wordmarkWhite,
-    "@@BLOB@@": mosaico("layered", "", "silhueta"),
-    "@@TILE@@": "",
     "@@STATS@@": statsMarkup,
     "@@POINTS@@": pointsMarkup,
     "@@SEED@@": seedState,

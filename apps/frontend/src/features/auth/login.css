@@ -51,7 +51,7 @@
   position: relative;
   isolation: isolate;
   background: var(--gradient-brand);
-  color: var(--text-on-brand);
+  color: var(--white);
   padding: var(--space-8) var(--space-6) var(--space-12);
   display: flex;
   flex-direction: column;
@@ -72,7 +72,7 @@
 
 .brand__logo { width: min(58%, 230px); height: auto; }
 .brand__tagline { margin: 0; font-size: var(--text-body); color: rgba(255,255,255,0.86); max-width: 26ch; }
-.brand__tagline strong { display: block; font-weight: var(--weight-semibold); color: var(--text-on-brand); }
+.brand__tagline strong { display: block; font-weight: var(--weight-semibold); color: var(--white); }
 /* Três faixas, não um degradê: o corte seco é o que faz a régua ler como
    elemento de marca em vez de enfeite.
 

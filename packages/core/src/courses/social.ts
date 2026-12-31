@@ -12,7 +12,7 @@
  *
  * Por isso são **duas moedas separadas**:
  *
- * - **Moedas NerdResolve**: ganhas aprendendo e recebendo votos. Gastas na loja.
+ * - **Moedas Waguri**: ganhas aprendendo e recebendo votos. Gastas na loja.
  * - **Votos da semana**: orçamento semanal fixo, que **não acumula**. Serve só
  *   para votar. Não gastar é perder — o incentivo é usar, não guardar.
  *

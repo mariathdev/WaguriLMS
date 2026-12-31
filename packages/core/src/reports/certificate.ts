@@ -92,8 +92,8 @@ export interface CertificateData {
 
 /* Os mesmos valores dos tokens do Design System. Repetidos como constante
    porque o PDF não lê CSS, e um import de `.css` daqui não faria sentido. */
-const BRAND = rgb("#6D28D9"); // --blue-600
-const BRAND_DEEP = rgb("#4C1D95"); // --blue-700, o azul do "NERDRESOLVE"
+const BRAND = rgb("#34343A");
+const BRAND_DEEP = rgb("#1C1C1C");
 const INK = rgb("#18191B");
 const MUTED = rgb("#494C50");
 const PAPER = rgb("#FFFFFF");
@@ -101,11 +101,11 @@ const PAPER = rgb("#FFFFFF");
 /* As cores do grafismo. A cor é propriedade da FORMA, e o módulo da marca as
    nomeia como token CSS — aqui o token é resolvido para o valor, porque um
    PDF não tem folha de estilo. */
-const TILE_BLUE = rgb("#A855F7");
-const TILE_NAVY = rgb("#1E0F45");
-const TILE_SUN = rgb("#EC4899");
-const TILE_LEAF = rgb("#818CF8");
-const TILE_RING = rgb("#C084FC");
+const TILE_BLUE = rgb("#737378");
+const TILE_NAVY = rgb("#17171A");
+const TILE_SUN = rgb("#8E8E95");
+const TILE_LEAF = rgb("#B4B4BA");
+const TILE_RING = rgb("#5F5F63");
 
 const CERT_TILE: Record<string, PdfColor> = {
   "var(--tile-blue)": TILE_BLUE,
@@ -249,7 +249,7 @@ function background(signer: CertificateData["signer"]): PdfShape[] {
     { kind: "rect", x: (width - 76) / 2, y: height - 424, width: 76, height: 0.7, color: TILE_BLUE },
 
     /* A linha sobre a qual a marca de assinatura repousa. */
-    { kind: "rect", x: (width - 190) / 2, y: 104, width: 190, height: 0.7, color: rgb("#DDD1FE") },
+    { kind: "rect", x: (width - 190) / 2, y: 104, width: 190, height: 0.7, color: rgb("#DEDEDE") },
     ...signature(width / 2, 112, signer),
 
     /* Régua das três cores no pé da página, de borda a borda: fecha a

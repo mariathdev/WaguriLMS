@@ -107,6 +107,13 @@ for (const page of pages) {
   /* As checagens de marcação olham só o corpo: dentro de <style> existe CSS que
      fala *sobre* HTML (comentários, seletores) e gerava falso positivo. */
   const markup = html.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<script[\s\S]*?<\/script>/g, "");
+  const credits = markup.match(/<footer class="developer-credit">[\s\S]*?<\/footer>/g) ?? [];
+  check(credits.length === 1, page, "a página deve ter um único crédito de desenvolvimento");
+  const credit = credits[0] ?? "";
+  check(credit.includes('href="https://waguri.dev/"'), page, "destino incorreto do crédito");
+  check(credit.replace(/<[^>]*>/g, "").trim() === "Desenvolvido por waguri.dev", page, "crédito incorreto");
+  check(/<title>[^<]*Waguri LMS/.test(markup), page, "o título da prévia deve identificar Waguri LMS");
+
 
   /* ---------------------------------------------------------- performance */
   check(

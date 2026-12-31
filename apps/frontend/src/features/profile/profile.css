@@ -14,7 +14,7 @@
   gap: var(--space-5);
   flex-wrap: wrap;
   padding: var(--space-6);
-  color: var(--text-on-brand);
+  color: var(--white);
   background: var(--gradient-brand);
   border-radius: var(--radius-hero);
 }
@@ -34,7 +34,7 @@
   flex: none;
   font-size: var(--text-h2-size);
   font-weight: var(--weight-bold);
-  color: var(--text-on-brand);
+  color: var(--white);
   background: rgba(255, 255, 255, 0.18);
   border: 2px solid rgba(255, 255, 255, 0.35);
   border-radius: var(--radius-full);

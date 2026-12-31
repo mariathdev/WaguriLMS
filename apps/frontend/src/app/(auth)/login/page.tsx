@@ -1,4 +1,5 @@
-import { NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { tenantOfRequest } from "@/lib/tenant-request.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -10,7 +11,7 @@ import { ssoOptionsForLogin } from "@/features/auth/sso-options.ts";
 import "@/features/auth/login.css";
 
 export const metadata: Metadata = {
-  title: "Entrar · a organização",
+  title: "Entrar",
   description: "Acesse a plataforma de ensino da organização.",
   robots: { index: false, follow: false },
 };
@@ -27,6 +28,8 @@ export default async function LoginPage({
   const { erro } = await searchParams;
   const [sso, modo] = await Promise.all([ssoOptionsForLogin(), loginMode()]);
 
+  const tenant = await tenantOfRequest();
+
   return (
     <main className="auth-page">
       <div className="viewport">
@@ -34,14 +37,14 @@ export default async function LoginPage({
           <section className="brand">
             <BrandMosaic variant="vertical" className="brand__waves" tone="silhueta" />
 
-            {/* Versão branca: este logo fica sobre o gradiente azul da marca. A
+            {/* Versão branca: este logo fica sobre o fundo escuro da marca. A
                 colorida some no fundo — é escura sobre escuro. */}
             <Image
               className="brand__logo"
-              src="/brand/nerdresolve-wordmark-white.png"
-              alt={NOME_PADRAO}
-              width={400}
-              height={170}
+              src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
+              alt={tenant?.name ?? NOME_PADRAO}
+              width={600}
+              height={165}
               priority
             />
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 import "@/styles/status-page.css";
 
 export const metadata: Metadata = {
-  title: "Suporte · a organização",
+  title: "Suporte",
   robots: { index: false, follow: false },
 };
 

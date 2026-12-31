@@ -17,7 +17,7 @@
  * é justamente o que faz o documento parecer da empresa.
  *
  * Uso: node --experimental-strip-types infra/tools/guia-perfis.mjs
- * Sai em: docs/NerdResolve-Energy-Perfis-e-Acessos.pdf
+ * Sai em: docs/Waguri-LMS-Perfis-e-Acessos.pdf
  */
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -578,7 +578,7 @@ paginas.forEach((pagina, index) => {
   f.rodape(index + 1, paginas.length);
 });
 
-const destino = join(raiz, "docs", "NerdResolve-Energy-Perfis-e-Acessos.pdf");
+const destino = join(raiz, "docs", "Waguri-LMS-Perfis-e-Acessos.pdf");
 const bytes = buildPdfPages(paginas);
 writeFileSync(destino, bytes);
 

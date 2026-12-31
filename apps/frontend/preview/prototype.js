@@ -413,7 +413,7 @@
         atualizarOrcamento();
 
         document.getElementById("comentario-status").textContent =
-          "Voto registrado. O autor ganhou 5 moedas NerdResolve.";
+          "Voto registrado. O autor ganhou 5 moedas Waguri.";
       });
     });
 

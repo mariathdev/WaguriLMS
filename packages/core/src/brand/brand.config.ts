@@ -29,10 +29,10 @@
  * 2. Substitua os quatro arquivos em `apps/frontend/public/brand/`, mantendo
  *    os nomes e as proporções (o `next/image` recebe width/height fixos):
  *
- *      nerdresolve-wordmark.png         600x165  logo + nome, sobre claro
- *      nerdresolve-wordmark-white.png   600x165  a mesma, sobre escuro
- *      nerdresolve-mark.png             228x117  só o símbolo, sobre claro
- *      nerdresolve-mark-white.png       228x117  só o símbolo, sobre escuro
+ *      waguri-wordmark.png         600x165  logo + nome, sobre claro
+ *      waguri-wordmark-white.png   600x165  a mesma, sobre escuro
+ *      waguri-mark.png             228x117  só o símbolo, sobre claro
+ *      waguri-mark-white.png       228x117  só o símbolo, sobre escuro
  *
  *    Prefere outros nomes? Troque também os caminhos em `ARQUIVOS`.
  *
@@ -48,17 +48,17 @@
  *    remota. Regere a sua e cole no lugar.
  *
  * 6. Fonte: `apps/frontend/public/fonts/` + os três lugares que a nomeiam,
- *    listados em `public/fonts/LEIA-ME.md`. A Manrope que vem aqui é SIL Open
+ *    listados em `public/fonts/LEIA-ME.md`. A Inter que vem aqui é SIL Open
  *    Font License — pode ser redistribuída, inclusive num fork comercial.
  *
  * 7. `npm run preview && npm run test:a11y` — o segundo reprova se a cor nova
  *    não passar em contraste. É de propósito: WCAG AA é régua do produto.
  *
- * Depois disso, `grep -ri nerdresolve` deve achar apenas caminhos de arquivo.
+ * Depois disso, `grep -ri waguri` deve achar apenas caminhos de arquivo.
  */
 
 /** Nome do produto. Aba do navegador, títulos e telas públicas. */
-export const NOME = "NerdResolve LMS";
+export const NOME = "Waguri LMS";
 
 /**
  * Cor da marca, em hexadecimal de seis dígitos.
@@ -67,18 +67,18 @@ export const NOME = "NerdResolve LMS";
  * hover, ativo, superfície e cor de texto a partir dela, sempre verificando
  * contraste — por isso o cliente informa UMA cor e não seis.
  */
-export const COR = "#7C3AED";
+export const COR = "#1C1C1C";
 
 /** Onde as imagens da marca moram, a partir da raiz pública do frontend. */
 export const ARQUIVOS = {
   /** Logo com o nome, para fundo claro. 600x165. */
-  logoClaro: "/brand/nerdresolve-wordmark.png",
+  logoClaro: "/brand/waguri-wordmark.png",
   /** A mesma, para fundo escuro. 600x165. */
-  logoEscuro: "/brand/nerdresolve-wordmark-white.png",
+  logoEscuro: "/brand/waguri-wordmark-white.png",
   /** Só o símbolo, para a sidebar recolhida. 228x117. */
-  simbolo: "/brand/nerdresolve-mark.png",
+  simbolo: "/brand/waguri-mark.png",
   /** O símbolo para fundo escuro. 228x117. */
-  simboloEscuro: "/brand/nerdresolve-mark-white.png",
+  simboloEscuro: "/brand/waguri-mark-white.png",
   /** Ícone da aba. Servido pelo Next a partir de `src/app/icon.png`. */
   favicon: "/icon.png",
 } as const;

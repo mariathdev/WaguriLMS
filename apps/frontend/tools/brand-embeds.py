@@ -21,12 +21,13 @@ import base64
 import pathlib
 import zlib
 
+import shutil
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = ROOT.parent.parent
-WORDMARK = ROOT / "public" / "brand" / "nerdresolve-wordmark.webp"
-WORDMARK_WHITE = ROOT / "public" / "brand" / "nerdresolve-wordmark-white.webp"
+WORDMARK = ROOT / "public" / "brand" / "waguri-wordmark.png"
+WORDMARK_WHITE = ROOT / "public" / "brand" / "waguri-wordmark-white.png"
 
 PDF_LOGO_TS = REPO / "packages" / "core" / "src" / "reports" / "logo.ts"
 EMAIL_LOGO_TS = REPO / "apps" / "backend" / "src" / "notifications" / "brand-logo.ts"
@@ -41,7 +42,7 @@ EMAIL_SIZE = (600, 236)
 
 
 def data_uri(path: pathlib.Path) -> str:
-    return "data:image/webp;base64," + base64.b64encode(path.read_bytes()).decode()
+    return "data:image/png;base64," + base64.b64encode(path.read_bytes()).decode()
 
 
 def wrap(text: str, per_line: int = 96) -> str:
@@ -83,14 +84,14 @@ EMAIL_HTML = """
 <html><head><meta charset="utf-8"><style>
   /* A fonte entra embutida: a página é montada em memória, sem servidor que
      sirva /fonts, e sem ela o título sairia em Arial. */
-  @font-face { font-family: "DM Sans"; src: url(%(font)s) format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Inter"; src: url(%(font)s) format("woff2"); font-weight: 100 900; }
   html, body { margin: 0; padding: 0; }
   .banner {
     position: relative;
     width: %(w)spx; height: %(h)spx;
-    background: linear-gradient(120deg, #A855F7 0%%, #4C1D95 52%%, #12082B 100%%);
+    background: linear-gradient(120deg, #34343A 0%%, #17171A 52%%, #0E0E10 100%%);
     overflow: hidden;
-    font-family: "DM Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   .banner svg { position: absolute; inset: 0; width: 100%%; height: 100%%; }
   .logo { position: absolute; left: 44px; top: 34px; width: 168px; height: auto; }
@@ -107,11 +108,11 @@ EMAIL_HTML = """
     <svg viewBox="0 0 600 236" preserveAspectRatio="none" fill="none">
       <path d="M0 118 C 120 78, 240 158, 360 118 S 520 62, 600 96" stroke="rgba(255,255,255,0.30)" stroke-width="1.2"/>
       <path d="M0 150 C 140 108, 250 196, 380 150 S 520 96, 600 130" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
-      <path d="M0 236 C 150 176, 330 236, 600 168 L 600 236 Z" fill="rgba(184,198,80,0.16)"/>
-      <path d="M0 236 C 180 200, 380 250, 600 196 L 600 236 Z" fill="rgba(0,117,201,0.35)"/>
+      <path d="M0 236 C 150 176, 330 236, 600 168 L 600 236 Z" fill="rgba(255,255,255,0.16)"/>
+      <path d="M0 236 C 180 200, 380 250, 600 196 L 600 236 Z" fill="rgba(16,16,16,0.35)"/>
     </svg>
     <img class="logo" src="%(logo)s" alt="">
-    <p class="title">Bem-vindo à plataforma<br>de ensino da Exemplo S.A.</p>
+    <p class="title">Bem-vindo à plataforma<br>Waguri LMS</p>
   </div>
 </body></html>
 """
@@ -119,7 +120,7 @@ EMAIL_HTML = """
 
 def main() -> None:
     with sync_playwright() as play:
-        browser = play.chromium.launch(args=["--force-color-profile=srgb"])
+        browser = play.chromium.launch(executable_path=shutil.which("chromium"), args=["--force-color-profile=srgb"])
         page = browser.new_page(viewport={"width": EMAIL_SIZE[0], "height": EMAIL_SIZE[1]})
 
         # --- certificado
@@ -130,7 +131,7 @@ def main() -> None:
             '/**\n'
             ' * Logo da Exemplo S.A. embutida, pronta para o PDF.\n'
             ' *\n'
-            ' * GERADO — não editar à mão. Origem: `public/brand/nerdresolve-wordmark.webp`,\n'
+            ' * GERADO — não editar à mão. Origem: `public/brand/waguri-wordmark.png`,\n'
             ' * por `apps/frontend/tools/brand-embeds.py`.\n'
             ' *\n'
             ' * Os bytes já vêm no formato que o PDF espera: RGB de 8 bits comprimido\n'
@@ -156,7 +157,7 @@ def main() -> None:
                 "h": EMAIL_SIZE[1],
                 "logo": data_uri(WORDMARK_WHITE),
                 "font": "data:font/woff2;base64,"
-                + base64.b64encode((ROOT / "public" / "fonts" / "dm-sans.woff2").read_bytes()).decode(),
+                + base64.b64encode((ROOT / "public" / "fonts" / "inter.woff2").read_bytes()).decode(),
             }
         )
         page.wait_for_timeout(200)

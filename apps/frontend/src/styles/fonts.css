@@ -1,32 +1,6 @@
-/* =============================================================================
-   Tipografia — auto-hospedada
-
-   Espelha `nerd-ds/tokens/fonts.css` para o app do Next. O pacote do design
-   system existe fora do Next (o protótipo em `preview/` o consome direto), e
-   este arquivo é o que a aplicação importa.
-
-   Servir do próprio domínio, em vez de um CDN de fontes, remove um request a
-   terceiro, tira a fonte do caminho crítico da rede, fecha mais a CSP
-   (`font-src 'self'`) e faz a plataforma funcionar em rede corporativa
-   restrita — o que num cliente grande não é hipótese remota. E não vaza para
-   um terceiro o IP de quem está estudando.
-
-   ARQUIVO ÚNICO, VARIÁVEL: o eixo `wght` cobre 200–800, então os cinco pesos
-   que o design system usa saem de 24 kB. Uma família estática equivalente
-   custaria oito arquivos e ~215 kB.
-
-   O ITÁLICO É SINTÉTICO. A Manrope não publica um desenho itálico próprio, e
-   o navegador inclina o romano. É aceitável aqui porque o itálico aparece em
-   pouca coisa (citação, legenda); se um dia virar tipografia de corpo, troque
-   por uma família com itálico verdadeiro.
-
-   TROCAR A FAMÍLIA: ver `public/fonts/LEIA-ME.md`. Só este arquivo, o do
-   design system e o `localFont` em `app/layout.tsx` nomeiam a fonte.
-   ============================================================================= */
-
 @font-face {
-  font-family: "Manrope";
-  src: url("/fonts/manrope.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("/fonts/inter.woff2") format("woff2");
   font-weight: 200 800;
   font-style: normal;
   /* swap: o texto aparece na fonte de sistema e troca depois. Nunca bloquear
@@ -37,8 +11,8 @@
 :root {
   /* O fallback dentro do var() é obrigatório: uma custom property indefinida
      invalida a declaração inteira, e a página cai em serifada. Fora do Next,
-     --font-manrope não existe. */
-  --font-sans: var(--font-manrope, "Manrope"), "Manrope", ui-sans-serif, system-ui,
+     --font-inter não existe. */
+  --font-sans: var(--font-inter, "Inter"), "Inter", ui-sans-serif, system-ui,
     -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
 }

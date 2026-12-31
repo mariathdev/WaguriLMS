@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Regras de domínio da NerdResolve: progresso, catálogo, permissões, gamificação e validação. Sem framework.",
+  "description": "Regras de domínio da Waguri: progresso, catálogo, permissões, gamificação e validação. Sem framework.",
   "engines": {
     "node": ">=22.6.0"
   },

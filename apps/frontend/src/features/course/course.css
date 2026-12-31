@@ -14,7 +14,7 @@
   gap: var(--space-5);
   align-items: center;
   padding: var(--space-6);
-  color: var(--text-on-brand);
+  color: var(--white);
   background: var(--gradient-brand);
   border-radius: var(--radius-hero);
   box-shadow: var(--shadow-brand);
@@ -67,11 +67,11 @@
 .course-hero__actions { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 
 .icon-button--on-brand {
-  color: var(--text-on-brand);
+  color: var(--white);
   border-color: transparent;
 }
 .icon-button--on-brand:hover {
-  color: var(--text-on-brand);
+  color: var(--white);
   background: rgba(255, 255, 255, 0.16);
 }
 

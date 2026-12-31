@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import "@/styles/status-page.css";
 
-export const metadata: Metadata = { title: "Página não encontrada · a organização" };
+export const metadata: Metadata = { title: "Página não encontrada" };
 
 /**
  * 404 da aplicação.

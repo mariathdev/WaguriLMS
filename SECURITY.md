@@ -3,10 +3,9 @@
 ## Reporting a vulnerability
 
 **Do not open a public issue.** Use
-[Security → Report a vulnerability](https://github.com/nerdresolve/NerdLMS/security/advisories/new),
+[Security → Report a vulnerability](https://github.com/mariathdev/NerdLMS/security/advisories/new),
 which creates a private channel between you and whoever maintains the project.
 
-If you prefer email: **contact@nerdresolve.com**.
 
 It helps a lot to include: what the flaw allows someone to do, the steps to get
 there, the version you saw it in, and, if you know, which file is involved.

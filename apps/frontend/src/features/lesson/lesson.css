@@ -36,7 +36,7 @@
   overflow: hidden;
   border-radius: var(--radius-card);
   background: var(--brand-deep);
-  color: var(--text-on-brand);
+  color: var(--white);
   /* Container do próprio player: o botão central encolhe pela largura da
      caixa, não pela do aparelho — o mesmo player dentro de uma coluna
      estreita no desktop tem o mesmo problema. */
@@ -161,10 +161,10 @@
   margin-top: -4px;
   border: none;
   border-radius: var(--radius-full);
-  background: var(--text-on-brand);
+  background: var(--white);
 }
-.player__seek::-moz-range-thumb { width: 12px; height: 12px; border: none; border-radius: var(--radius-full); background: var(--text-on-brand); }
-.player__seek:focus-visible { outline: 2px solid var(--text-on-brand); outline-offset: 3px; border-radius: var(--radius-full); }
+.player__seek::-moz-range-thumb { width: 12px; height: 12px; border: none; border-radius: var(--radius-full); background: var(--white); }
+.player__seek:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; border-radius: var(--radius-full); }
 
 .player__row { display: flex; align-items: center; gap: var(--space-1); min-width: 0; }
 
@@ -185,7 +185,7 @@
   flex: none;
   width: 36px;
   height: 36px;
-  color: var(--text-on-brand);
+  color: var(--white);
   background: transparent;
   border: none;
   border-radius: var(--radius-sm);

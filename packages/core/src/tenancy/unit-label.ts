@@ -1,7 +1,7 @@
 /**
  * Flexão do rótulo da unidade organizacional.
  *
- * A palavra que nomeia a unidade é escolha do cliente — "Campo" para a NerdResolve
+ * A palavra que nomeia a unidade é escolha do cliente — "Campo" para a Waguri
  * Energy, "Filial" para uma rede de varejo, "Diretoria" para uma estatal — e
  * aparece no meio de frases: "Visão consolidada de todos os campos". Sem
  * flexionar, a legenda ficaria "de todos os Campo".

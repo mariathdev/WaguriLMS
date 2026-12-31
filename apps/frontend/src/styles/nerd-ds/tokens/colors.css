@@ -1,77 +1,163 @@
 :root{
-/* ---- Brand ramp. 500 é o violeta da NerdResolve (#7C3AED); 400 é o neon
-       (#A855F7) que a marca usa como acento. ---- */
---violet-950:#12082B;--violet-900:#1E0F45;--violet-800:#2E1065;--violet-700:#4C1D95;--violet-600:#6D28D9;--violet-500:#7C3AED;--violet-400:#A855F7;--violet-300:#C084FC;--violet-200:#DDD1FE;--violet-100:#EDE9FE;--violet-50:#F5F3FF;
-/* ---- Neutral ramp: cinzas puxados para o roxo, não a família slate. Cinza
-       puro ao lado do violeta lê como sujo. Ancorada em #08060D (fundo escuro)
-       e #9691A4 (secundário). ---- */
---neutral-950:#08060D;--neutral-900:#120F1C;--neutral-800:#1C1728;--neutral-700:#2A2438;--neutral-600:#4A4358;--neutral-500:#6B6479;--neutral-400:#9691A4;--neutral-300:#C7C3D0;--neutral-200:#E4E1EA;--neutral-100:#F1EFF5;--neutral-50:#F8FAFC;--white:#FFFFFF;
-/* ---- Acentos decorativos. Existem para o grafismo e para diferenciar blocos;
-       NUNCA carregam estado — senão competiriam com o verde de sucesso e o
-       âmbar de atenção, e quem usa deixaria de saber o que é sinal. ---- */
---iris-700:#3730A3;--iris-600:#4338CA;--iris-500:#6366F1;--iris-400:#818CF8;--iris-300:#A5B4FC;--iris-100:#E0E7FF;--iris-50:#EEF2FF;
---magenta-700:#9D174D;--magenta-600:#BE185D;--magenta-500:#EC4899;--magenta-400:#F472B6;--magenta-100:#FCE7F3;
-/* ---- Semantic status ---- */
---green-600:#0F7A42;--green-500:#16A34A;--green-100:#DCFCE7;
---amber-600:#B45309;--amber-500:#F59E0B;--amber-100:#FEF3C7;
---red-600:#C41F2C;--red-500:#E02D3C;--red-100:#FDE7E9;
---cyan-600:#0E7490;--cyan-500:#06B6D4;--cyan-100:#CFFAFE;
-
-/* ================= Semantic aliases (light) ================= */
-/* Hover ESCURECE no tema claro: a marca (#7C3AED) já é clara o bastante para
-   que clarear derrubasse o texto branco por cima. O ativo escurece mais ainda,
-   para o clique ter direção — sem isso o botão parece travar em vez de
-   responder. */
---brand:var(--violet-600);--brand-hover:var(--violet-700);--brand-active:var(--violet-800);--brand-accent:var(--violet-500);--brand-deep:var(--violet-950);
---accent-leaf:var(--iris-400);--accent-leaf-strong:var(--iris-600);--accent-leaf-subtle:var(--iris-100);--text-accent-leaf:var(--iris-700);
---accent-sun:var(--magenta-500);--accent-sun-subtle:var(--magenta-100);--text-accent-sun:var(--magenta-700);
---surface-page:var(--neutral-50);--surface-card:var(--white);--surface-raised:var(--white);--surface-sunken:var(--neutral-100);--surface-subtle:var(--violet-50);--surface-brand:var(--violet-600);--surface-brand-subtle:var(--violet-100);--surface-inverse:var(--violet-950);
---text-title:var(--violet-950);--text-body:var(--neutral-700);--text-muted:var(--neutral-600);--text-faint:var(--neutral-500);--text-brand:var(--violet-700);--text-on-brand:var(--white);--text-on-inverse:var(--white);
---border-subtle:var(--neutral-100);--border-default:var(--neutral-300);--border-strong:var(--neutral-400);--border-brand:var(--violet-600);--border-focus:var(--violet-500);
---field-bg:var(--white);--field-bg-disabled:var(--neutral-100);--field-border:var(--neutral-400);--field-placeholder:var(--neutral-500);
---track:var(--neutral-200);--fill:var(--violet-600);
---overlay:rgba(18,8,43,.45);
-/* Grafismo: a cor é fixa por FORMA, e é o que o torna reconhecível num
-   recorte de três células. Ver `@nerdlms/core/brand/mosaic.ts`. */
---tile-blue:var(--violet-400);--tile-navy:var(--violet-900);--tile-sun:var(--magenta-500);--tile-leaf:var(--iris-400);--tile-ring:#C084FC;--tile-ghost:rgba(255,255,255,.085);
---success:var(--green-500);--success-surface:var(--green-100);--success-text:var(--green-600);
---warning:var(--amber-500);--warning-surface:var(--amber-100);--warning-text:var(--amber-600);
---danger:var(--red-500);--danger-surface:var(--red-100);--danger-text:var(--red-600);
---info:var(--cyan-500);--info-surface:var(--cyan-100);--info-text:var(--cyan-600);
---focus-ring:0 0 0 3px rgba(124,58,237,.40);
+  --violet-950:#0E0E10;
+  --violet-900:#17171A;
+  --violet-800:#222226;
+  --violet-700:#34343A;
+  --violet-600:#4B4B50;
+  --violet-500:#66666C;
+  --violet-400:#8E8E95;
+  --violet-300:#B4B4BA;
+  --violet-200:#DEDEDE;
+  --violet-100:#EFEFEF;
+  --violet-50:#F7F7F7;
+  --neutral-950:#0E0E10;
+  --neutral-900:#17171A;
+  --neutral-800:#222226;
+  --neutral-700:#34343A;
+  --neutral-600:#4B4B50;
+  --neutral-500:#66666C;
+  --neutral-400:#8E8E95;
+  --neutral-300:#B4B4BA;
+  --neutral-200:#DEDEDE;
+  --neutral-100:#EFEFEF;
+  --neutral-50:#F7F7F7;
+  --white:#FFFFFF;
+  --iris-700:#34343A;
+  --iris-600:#4B4B50;
+  --iris-500:#66666C;
+  --iris-400:#8E8E95;
+  --iris-300:#B4B4BA;
+  --iris-100:#EFEFEF;
+  --iris-50:#F7F7F7;
+  --magenta-700:#34343A;
+  --magenta-600:#4B4B50;
+  --magenta-500:#66666C;
+  --magenta-400:#8E8E95;
+  --magenta-100:#EFEFEF;
+  --green-600:#0F7A42;
+  --green-500:#16A34A;
+  --green-100:#DCFCE7;
+  --amber-600:#B45309;
+  --amber-500:#F59E0B;
+  --amber-100:#FEF3C7;
+  --red-600:#C41F2C;
+  --red-500:#E02D3C;
+  --red-100:#FDE7E9;
+  --cyan-600:#0E7490;
+  --cyan-500:#06B6D4;
+  --cyan-100:#CFFAFE;
+  --brand:#1C1C1C;
+  --brand-hover:#34343A;
+  --brand-active:#0E0E10;
+  --brand-accent:#34343A;
+  --brand-deep:#0E0E10;
+  --accent-leaf:#5F5F63;
+  --accent-leaf-strong:#34343A;
+  --accent-leaf-subtle:#EFEFEF;
+  --text-accent-leaf:#34343A;
+  --accent-sun:#737378;
+  --accent-sun-subtle:#F2F2F2;
+  --text-accent-sun:#34343A;
+  --surface-page:#FCFCFC;
+  --surface-card:#FFFFFF;
+  --surface-raised:#FFFFFF;
+  --surface-sunken:#F2F2F2;
+  --surface-subtle:#F7F7F7;
+  --surface-brand:#1C1C1C;
+  --surface-brand-subtle:#EFEFEF;
+  --surface-inverse:#0E0E10;
+  --text-title:#1C1C1C;
+  --text-body:#1C1C1C;
+  --text-muted:#5F5F63;
+  --text-faint:#69696F;
+  --text-brand:#1C1C1C;
+  --text-on-brand:#FFFFFF;
+  --text-on-inverse:#FFFFFF;
+  --border-subtle:#EBEBEB;
+  --border-default:#DEDEDE;
+  --border-strong:#8E8E95;
+  --border-brand:#1C1C1C;
+  --border-focus:#2459E0;
+  --field-bg:#FFFFFF;
+  --field-bg-disabled:#F2F2F2;
+  --field-border:#8E8E95;
+  --field-placeholder:#737378;
+  --track:#DEDEDE;
+  --fill:#1C1C1C;
+  --overlay:rgba(14,14,16,.6);
+  --tile-blue:#737378;
+  --tile-navy:#34343A;
+  --tile-sun:#8E8E95;
+  --tile-leaf:#B4B4BA;
+  --tile-ring:#DEDEDE;
+  --tile-ghost:rgba(255,255,255,.09);
+  --success:#10A960;
+  --success-surface:#E8F6EE;
+  --success-text:#087441;
+  --warning:#E8962E;
+  --warning-surface:#FDF3E4;
+  --warning-text:#9A5A0C;
+  --danger:#D1373B;
+  --danger-surface:#FCECEB;
+  --danger-text:#B32B30;
+  --info:#2F6AFE;
+  --info-surface:#EDF3FF;
+  --info-text:#2459E0;
+  --focus-ring:0 0 0 4px rgba(120,120,128,.20);
 }
-
-/* ================= Dark: o modo nativo da marca, não uma inversão =================
-
-   O site da NerdResolve é escuro por padrão, e os fundos aqui são os dele:
-   #08060D na página, #120F1C no card, #1C1728 na superfície elevada.
-
-   No escuro a marca sobe um degrau na rampa: o violeta de base (#6D28D9)
-   sobre um fundo já escuro fica pesado. Quem assume é #7C3AED — e ele ainda é
-   escuro o bastante para carregar TEXTO BRANCO por cima (5.70:1).
-
-   É branco nos dois temas de propósito. A tentação é clarear mais a marca no
-   escuro e escrever violeta em cima; o problema é que `--text-on-brand` também
-   cobre o `--gradient-brand`, que no escuro é escuro — o título do card em
-   destaque do dashboard sumiria, texto violeta sobre gradiente violeta.
-
-   Consequência assumida: aqui o hover ESCURECE, ao contrário do tema claro,
-   onde ele também escurece — mas partindo de outro degrau. Clarear a partir de
-   #7C3AED levaria a #A855F7, que dá 3.96:1 com o texto branco por cima e
-   reprova. Legibilidade ganha de simetria. */
 [data-theme="dark"]{
---brand:var(--violet-500);--brand-hover:#9333EA;--brand-active:#7E22CE;--brand-accent:var(--violet-400);--brand-deep:#050409;
---accent-leaf:var(--iris-400);--accent-leaf-strong:var(--iris-300);--accent-leaf-subtle:#1A1B3A;--text-accent-leaf:var(--iris-300);
---accent-sun:var(--magenta-500);--accent-sun-subtle:#3A0F26;--text-accent-sun:var(--magenta-400);
---surface-page:#08060D;--surface-card:#120F1C;--surface-raised:#1C1728;--surface-sunken:#050409;--surface-subtle:#161222;--surface-brand:var(--violet-600);--surface-brand-subtle:#231A3D;--surface-inverse:var(--white);
---text-title:#FFFFFF;--text-body:#D6D2DE;--text-muted:#A49EB2;--text-faint:#9691A4;--text-brand:var(--violet-300);--text-on-brand:var(--white);--text-on-inverse:var(--violet-950);
---border-subtle:#1C1728;--border-default:#2A2438;--border-strong:#3D3550;--border-brand:var(--violet-500);--border-focus:var(--violet-400);
---field-bg:#0F0C17;--field-bg-disabled:#0B0912;--field-border:#6A6180;--field-placeholder:#8C85A0;
---track:#1C1728;--fill:var(--violet-400);
---overlay:rgba(5,4,9,.72);
-/* No escuro o violeta profundo do grafismo desapareceria contra o fundo; sobe
-   para o médio, que é o mesmo papel um degrau acima na rampa. */
---tile-blue:var(--violet-300);--tile-navy:var(--violet-600);--tile-sun:var(--magenta-500);--tile-leaf:var(--iris-400);--tile-ring:#A855F7;--tile-ghost:rgba(196,132,252,.10);
---success-surface:#0B2E1E;--success-text:#4ADE80;--warning-surface:#33290A;--warning-text:#FBBF24;--danger-surface:#3A1114;--danger-text:#FCA5A5;--info-surface:#062B34;--info-text:#67E8F9;
---focus-ring:0 0 0 3px rgba(168,85,247,.45);
+  --brand:#F4F4F5;
+  --brand-hover:#DEDEDE;
+  --brand-active:#B4B4BA;
+  --brand-accent:#DEDEDE;
+  --brand-deep:#0E0E10;
+  --accent-leaf:#B4B4BA;
+  --accent-leaf-strong:#DEDEDE;
+  --accent-leaf-subtle:#26262B;
+  --text-accent-leaf:#F4F4F5;
+  --accent-sun:#B4B4BA;
+  --accent-sun-subtle:#222226;
+  --text-accent-sun:#F4F4F5;
+  --surface-page:#0E0E10;
+  --surface-card:#17171A;
+  --surface-raised:#222226;
+  --surface-sunken:#222226;
+  --surface-subtle:#131315;
+  --surface-brand:#F4F4F5;
+  --surface-brand-subtle:#26262B;
+  --surface-inverse:#FFFFFF;
+  --text-title:#F4F4F5;
+  --text-body:#F4F4F5;
+  --text-muted:#B4B4BA;
+  --text-faint:#9D9DA4;
+  --text-brand:#F4F4F5;
+  --text-on-brand:#1C1C1C;
+  --text-on-inverse:#1C1C1C;
+  --border-subtle:#26262B;
+  --border-default:#34343A;
+  --border-strong:#737378;
+  --border-brand:#F4F4F5;
+  --border-focus:#8AAEFF;
+  --field-bg:#17171A;
+  --field-bg-disabled:#131315;
+  --field-border:#737378;
+  --field-placeholder:#9D9DA4;
+  --track:#34343A;
+  --fill:#F4F4F5;
+  --overlay:rgba(14,14,16,.6);
+  --tile-blue:#737378;
+  --tile-navy:#34343A;
+  --tile-sun:#8E8E95;
+  --tile-leaf:#B4B4BA;
+  --tile-ring:#DEDEDE;
+  --tile-ghost:rgba(255,255,255,.09);
+  --success-surface:#0F2A1D;
+  --success-text:#4BD394;
+  --warning-surface:#2E2112;
+  --warning-text:#F5BC6E;
+  --danger-surface:#2E1415;
+  --danger-text:#FF9295;
+  --info-surface:#16213D;
+  --info-text:#8AAEFF;
+  --focus-ring:0 0 0 4px rgba(120,120,128,.20);
 }

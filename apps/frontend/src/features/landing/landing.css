@@ -100,89 +100,56 @@
 }
 @container (min-width: 960px) { .landing__art { max-width: none; } }
 
-/* Painel de vidro sobre brilho, que é a composição de hero da marca: um bloco
-   de canto arredondado uniforme, com a trama de pontos por dentro e os cartões
-   flutuando por cima.
-
-   O `border-radius` assimétrico (`46% 0 46% 0`) saiu daqui. Ele desenhava uma
-   folha — dois cantos opostos redondos e dois retos —, e forma figurativa não
-   existe no vocabulário da NerdResolve: o site é feito de retângulo de canto
-   suave, círculo concêntrico e brilho radial. Uma silhueta de folha em escala
-   de hero era a coisa mais visível da tela e apontava para outra marca. */
 .landing__blob {
   position: absolute;
-  inset: 9% 7% 7% 9%;
-  border-radius: var(--radius-surface, 28px);
+  inset: 12% 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(8px, 1.2vw, 18px);
+  padding: 9%;
+  border-radius: var(--radius-surface);
   background: var(--landing-art);
-  overflow: hidden;
+  color: var(--white);
+  font-size: clamp(12px, 1.2vw, 16px);
 }
-.landing__blob svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-
-/* Brilho atrás do painel. Não é mais um eco da forma: é o `bg-glow` do site —
-   um halo radial que se dissolve antes da borda, sem contorno próprio.
-
-   Com a mesma silhueta atrás, o conjunto lia como duplicata desalinhada. Um
-   brilho sem forma dá a profundidade que se queria e não compete com o painel
-   da frente.
-
-   `inset: 0`, e não negativo: estourando a caixa ele empurrava a largura do
-   documento e a landing passava a rolar na horizontal em 390 e 414px. O
-   alcance do brilho vem do `blur` e do raio do gradiente, que não afetam
-   layout — não de área extra. */
-.landing__halo {
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--landing-halo) 0%, transparent 72%);
-  filter: blur(32px);
+.landing__blob svg { width: 32px; height: 32px; }
+.landing__blob strong {
+  font-size: clamp(21px, 2.8vw, 44px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.035em;
 }
-
-/* Mesmo tratamento do MediaPlaceholder do kit oficial: superfície de marca com
-   onda, e não um retângulo vazio com texto. */
+.landing__track {
+  background: rgba(255,255,255,.2);
+  border-radius: var(--radius-full);
+  height: 6px;
+  margin-top: 5%;
+}
+.landing__track span {
+  display: block;
+  width: 68%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--white);
+}
 .landing__tile {
   position: absolute;
-  overflow: hidden;
-  display: grid;
-  place-items: center;
-  width: 34%;
-  aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, var(--violet-700) 0%, var(--violet-500) 55%, var(--violet-400) 100%);
-  border: 3px solid var(--surface-card);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-}
-.landing__tile .icon { position: relative; width: 22px; height: 22px; color: rgba(255, 255, 255, 0.9); }
-.landing__tile--a { top: 18%; right: -2%; }
-.landing__tile--b { bottom: 12%; left: 0; }
-
-.landing__badge {
-  position: absolute;
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  color: var(--text-brand);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 500;
   background: var(--surface-card);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-full);
   box-shadow: var(--shadow-md);
 }
-.landing__badge svg { width: 20px; height: 20px; }
-.landing__badge--a { top: 4%; left: 46%; }
-.landing__badge--b { top: 44%; left: 2%; }
-.landing__badge--c { bottom: 24%; right: 6%; }
+.landing__tile svg { width: 18px; height: 18px; }
+.landing__tile--a { top: 12%; right: 0; transform: translateY(-50%); }
+.landing__tile--b { bottom: 12%; left: 0; transform: translateY(50%); }
 
-/* ===== Faixa de números ===== */
-/* Os números, dentro da coluna do hero.
-
-   Já foram uma faixa de largura inteira com fundo de cor (137px de altura para
-   três dados no terço esquerdo) e depois uma linha entre dois filetes. Os dois
-   tinham o mesmo defeito: uma seção inteira da página delimitada para conter
-   quase nada, e um vazio enorme à direita em qualquer alinhamento.
-
-   O lugar deles é aqui. São a prova do que o título promete, então ficam junto
-   dele — e a coluna, que antes terminava nos botões e deixava um buraco até a
-   dobra, passa a fechar. */
 .landing__stats {
   display: flex;
   flex-wrap: wrap;
