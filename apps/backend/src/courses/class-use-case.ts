@@ -1,5 +1,5 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { canJoinClass, CLASS_REFUSAL_MESSAGE } from "@nerdlms/core/courses/classes.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { canJoinClass, CLASS_REFUSAL_MESSAGE } from "@wagurilms/core/courses/classes.ts";
 
 import { assignToClass, createClass, findClass, setClassStatus } from "./class-repository.ts";
 import { authorizeCourse } from "./course-editor-use-case.ts";

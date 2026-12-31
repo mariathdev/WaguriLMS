@@ -10,7 +10,7 @@
  *
  * POR QUE O GERADOR PRÓPRIO
  *
- * É o mesmo que emite o certificado — `@nerdlms/core/reports/pdf.ts`, escrito
+ * É o mesmo que emite o certificado — `@wagurilms/core/reports/pdf.ts`, escrito
  * no repositório, sem dependência. Usar uma biblioteca só para este documento
  * traria um pacote novo para a árvore inteira por causa de um arquivo que se
  * gera uma vez. E o gerador já sabe desenhar a faixa do mosaico e a logo, que
@@ -23,9 +23,9 @@ import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { buildPdfPages, rgb, approximateWidth } from "@nerdlms/core/reports/pdf.ts";
-import { MOSAIC_SHAPES } from "@nerdlms/core/brand/mosaic.ts";
-import { NERD_LOGO } from "@nerdlms/core/reports/logo.ts";
+import { buildPdfPages, rgb, approximateWidth } from "@wagurilms/core/reports/pdf.ts";
+import { MOSAIC_SHAPES } from "@wagurilms/core/brand/mosaic.ts";
+import { NERD_LOGO } from "@wagurilms/core/reports/logo.ts";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 

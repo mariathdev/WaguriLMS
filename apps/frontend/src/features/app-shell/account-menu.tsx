@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { LogOut, User } from "lucide-react";
 
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 const ROLE_LABEL: Record<Role, string> = {
   learner: "Aluno",

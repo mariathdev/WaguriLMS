@@ -15,7 +15,7 @@ import {
   type CatalogItem,
   type CatalogFilter,
   type CatalogSort,
-} from "@nerdlms/core/courses/catalog.ts";
+} from "@wagurilms/core/courses/catalog.ts";
 
 import "./catalog.css";
 

@@ -1,6 +1,6 @@
-import { saveSignature } from "@nerdlms/backend/auth/users-repository.ts";
-import { recordAudit } from "@nerdlms/backend/audit/audit-repository.ts";
-import { pngParaPdf } from "@nerdlms/core/reports/png.ts";
+import { saveSignature } from "@wagurilms/backend/auth/users-repository.ts";
+import { recordAudit } from "@wagurilms/backend/audit/audit-repository.ts";
+import { pngParaPdf } from "@wagurilms/core/reports/png.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { readJsonObject } from "@/lib/request-body.ts";

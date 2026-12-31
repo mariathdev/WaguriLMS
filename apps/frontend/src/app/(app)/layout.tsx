@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
 
 import { currentFeatures, currentUser } from "@/lib/auth/session.ts";
-import { paletteToCss } from "@nerdlms/core/tenancy/branding.ts";
+import { paletteToCss } from "@wagurilms/core/tenancy/branding.ts";
 
 import { FeatureProvider } from "@/features/tenant/feature-context.tsx";
 import { TenantProvider } from "@/features/tenant/tenant-context.tsx";

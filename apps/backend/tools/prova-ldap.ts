@@ -23,9 +23,9 @@
  *   node --experimental-strip-types tools/prova-ldap.ts
  */
 
-import { equals, and, or, present } from "@nerdlms/core/ldap/filter.ts";
-import { gruposDe } from "@nerdlms/core/ldap/attributes.ts";
-import { SCOPE } from "@nerdlms/core/ldap/protocol.ts";
+import { equals, and, or, present } from "@wagurilms/core/ldap/filter.ts";
+import { gruposDe } from "@wagurilms/core/ldap/attributes.ts";
+import { SCOPE } from "@wagurilms/core/ldap/protocol.ts";
 
 import { conectar } from "../src/ldap/ldap-client.ts";
 

@@ -1,7 +1,7 @@
 import { deflateRawSync } from "node:zlib";
 
-import { buildAuthnRequest, readAssertionClaims } from "@nerdlms/core/saml/protocol.ts";
-import { decideLink } from "@nerdlms/core/sso/linking.ts";
+import { buildAuthnRequest, readAssertionClaims } from "@wagurilms/core/saml/protocol.ts";
+import { decideLink } from "@wagurilms/core/sso/linking.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { createSession } from "../auth/sessions-repository.ts";

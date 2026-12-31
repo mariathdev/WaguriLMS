@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertCircle, Plus, Route, Users } from "lucide-react";
 
-import { alvoEmPalavras, type CelulaDaMatriz } from "@nerdlms/core/courses/alvo-da-trilha.ts";
+import { alvoEmPalavras, type CelulaDaMatriz } from "@wagurilms/core/courses/alvo-da-trilha.ts";
 
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 

@@ -1,4 +1,4 @@
-import type { ContentKind } from "@nerdlms/core/courses/content.ts";
+import type { ContentKind } from "@wagurilms/core/courses/content.ts";
 
 import { query } from "../db/pool.ts";
 

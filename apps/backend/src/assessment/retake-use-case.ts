@@ -1,6 +1,6 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { acaoDoAluno, aprovado, notaFormatada, validarDecisao } from "@nerdlms/core/assessment/retake.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { acaoDoAluno, aprovado, notaFormatada, validarDecisao } from "@wagurilms/core/assessment/retake.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { notify } from "../notifications/notify.ts";

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Users } from "lucide-react";
 
-import type { Course } from "@nerdlms/core/courses/types.ts";
+import type { Course } from "@wagurilms/core/courses/types.ts";
 import type { TeamPageData } from "./data.ts";
 import { AssignPanel } from "./assign-panel.tsx";
 

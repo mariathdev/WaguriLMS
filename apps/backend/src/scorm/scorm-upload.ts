@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 
-import { parseManifest } from "@nerdlms/core/scorm/manifest.ts";
-import { acharManifesto, readZip } from "@nerdlms/core/scorm/zip.ts";
+import { parseManifest } from "@wagurilms/core/scorm/manifest.ts";
+import { acharManifesto, readZip } from "@wagurilms/core/scorm/zip.ts";
 
 import { putObject, scormKey } from "../storage/object-storage.ts";
 import { createPackage } from "./scorm-repository.ts";

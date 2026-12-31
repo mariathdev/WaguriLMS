@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { KeyRound, Plug, Trash2, Webhook } from "lucide-react";
 
-import { API_SCOPES } from "@nerdlms/core/api/keys.ts";
-import { WEBHOOK_EVENTS, WEBHOOK_EVENT_LABEL } from "@nerdlms/core/api/webhook-events.ts";
+import { API_SCOPES } from "@wagurilms/core/api/keys.ts";
+import { WEBHOOK_EVENTS, WEBHOOK_EVENT_LABEL } from "@wagurilms/core/api/webhook-events.ts";
 
 import "./integrations.css";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";

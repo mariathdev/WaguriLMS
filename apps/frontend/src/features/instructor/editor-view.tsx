@@ -14,18 +14,18 @@ import {
   Trash2,
 } from "lucide-react";
 
-import { formatDuration } from "@nerdlms/core/courses/progress.ts";
-import type { Course, LessonMaterial } from "@nerdlms/core/courses/types.ts";
-import { contentKindOf } from "@nerdlms/core/courses/content.ts";
-import { countPdfPages } from "@nerdlms/core/reports/pdf-pages.ts";
+import { formatDuration } from "@wagurilms/core/courses/progress.ts";
+import type { Course, LessonMaterial } from "@wagurilms/core/courses/types.ts";
+import { contentKindOf } from "@wagurilms/core/courses/content.ts";
+import { countPdfPages } from "@wagurilms/core/reports/pdf-pages.ts";
 import { MetadataPanel, type CategoryOption } from "./metadata-panel.tsx";
 import { Reorderable } from "./reorderable.tsx";
 import { ClassesPanel, type InstructorOption } from "./classes-panel.tsx";
-import type { CourseClass } from "@nerdlms/core/courses/classes.ts";
+import type { CourseClass } from "@wagurilms/core/courses/classes.ts";
 
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 import { duracaoDoVideo } from "./duracao-do-video.ts";
-import { aulasNecessarias, cabeNumaAula } from "@nerdlms/core/courses/duracao-da-aula.ts";
+import { aulasNecessarias, cabeNumaAula } from "@wagurilms/core/courses/duracao-da-aula.ts";
 import { uploadWithProgress } from "./upload-progress.ts";
 
 import "@/features/studio/studio.css";

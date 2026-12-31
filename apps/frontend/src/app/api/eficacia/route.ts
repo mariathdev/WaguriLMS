@@ -1,4 +1,4 @@
-import { registrarEficaciaUseCase } from "@nerdlms/backend/assessment/effectiveness-use-case.ts";
+import { registrarEficaciaUseCase } from "@wagurilms/backend/assessment/effectiveness-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

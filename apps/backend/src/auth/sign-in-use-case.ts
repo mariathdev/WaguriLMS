@@ -1,4 +1,4 @@
-import type { SessionUser } from "@nerdlms/core/auth/login.ts";
+import type { SessionUser } from "@wagurilms/core/auth/login.ts";
 
 import { enabledDirectories } from "../ldap/ldap-repository.ts";
 import { ldapLoginUseCase } from "../ldap/ldap-use-case.ts";

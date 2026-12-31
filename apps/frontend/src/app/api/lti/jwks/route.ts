@@ -1,4 +1,4 @@
-import { activeKeyOf, allKeysOf, toJwk } from "@nerdlms/backend/lti/lti-keys.ts";
+import { activeKeyOf, allKeysOf, toJwk } from "@wagurilms/backend/lti/lti-keys.ts";
 
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
 

@@ -2,11 +2,11 @@ import "server-only";
 
 import { randomUUID } from "node:crypto";
 
-import { SEQUENCE_MESSAGE, verbFromIri } from "@nerdlms/core/cmi5/cmi5.ts";
-import { VALIDATION_MESSAGE, validateStatement } from "@nerdlms/core/xapi/statement.ts";
-import { registrarVerbo, sessionByToken } from "@nerdlms/backend/cmi5/cmi5-repository.ts";
-import { resolveActor, storeStatement } from "@nerdlms/backend/xapi/lrs-repository.ts";
-import { setManualCompletion } from "@nerdlms/backend/courses/progress-repository.ts";
+import { SEQUENCE_MESSAGE, verbFromIri } from "@wagurilms/core/cmi5/cmi5.ts";
+import { VALIDATION_MESSAGE, validateStatement } from "@wagurilms/core/xapi/statement.ts";
+import { registrarVerbo, sessionByToken } from "@wagurilms/backend/cmi5/cmi5-repository.ts";
+import { resolveActor, storeStatement } from "@wagurilms/backend/xapi/lrs-repository.ts";
+import { setManualCompletion } from "@wagurilms/backend/courses/progress-repository.ts";
 
 /**
  * Statements que vêm de um conteúdo cmi5.

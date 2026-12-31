@@ -1,5 +1,5 @@
-import { questoesParaQti } from "@nerdlms/core/imports/qti-export.ts";
-import { findQuestions } from "@nerdlms/backend/assessment/question-repository.ts";
+import { questoesParaQti } from "@wagurilms/core/imports/qti-export.ts";
+import { findQuestions } from "@wagurilms/backend/assessment/question-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

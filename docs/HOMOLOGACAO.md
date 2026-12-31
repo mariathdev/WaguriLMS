@@ -130,11 +130,11 @@ nothing else.
 ## How authentication works
 
 ```
-login screen  →  POST /api/auth/login  →  @nerdlms/backend/auth/login-use-case
+login screen  →  POST /api/auth/login  →  @wagurilms/backend/auth/login-use-case
                                                    ↓
                                         users-repository (Postgres)
                                                    ↓
-                                        @nerdlms/core/auth/login (decides)
+                                        @wagurilms/core/auth/login (decides)
                                                    ↓
                                         session + cookie __Host-nerdlms-session
 ```

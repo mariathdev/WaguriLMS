@@ -1,4 +1,4 @@
-import type { CourseLevel, CourseVisibility } from "@nerdlms/core/courses/types.ts";
+import type { CourseLevel, CourseVisibility } from "@wagurilms/core/courses/types.ts";
 
 import { query } from "../db/pool.ts";
 

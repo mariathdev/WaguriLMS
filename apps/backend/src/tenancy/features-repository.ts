@@ -1,4 +1,4 @@
-import { resolveFeatures } from "@nerdlms/core/tenancy/features.ts";
+import { resolveFeatures } from "@wagurilms/core/tenancy/features.ts";
 
 import { query } from "../db/pool.ts";
 

@@ -6,7 +6,7 @@ import { mkdtempSync, writeFileSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { findElement, text } from "@nerdlms/core/saml/xml.ts";
+import { findElement, text } from "@wagurilms/core/saml/xml.ts";
 
 import { canonicalize } from "./c14n.ts";
 import { verifyAssertion } from "./saml-verify.ts";

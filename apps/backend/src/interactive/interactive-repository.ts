@@ -4,7 +4,7 @@ import type {
   InteractiveKind,
   InteractiveOption,
   ResponseRecord,
-} from "@nerdlms/core/interactive/interactive.ts";
+} from "@wagurilms/core/interactive/interactive.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Bell, BellOff, Lock, MessageSquare, Pin, Plus } from "lucide-react";
 
-import type { ForumTopic } from "@nerdlms/backend/forum/forum-repository.ts";
+import type { ForumTopic } from "@wagurilms/backend/forum/forum-repository.ts";
 
 import "./forum.css";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";

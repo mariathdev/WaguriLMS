@@ -1,4 +1,4 @@
-import { TABELAS_DO_BACKUP, type TabelaDoBackup } from "@nerdlms/core/backup/manifest.ts";
+import { TABELAS_DO_BACKUP, type TabelaDoBackup } from "@wagurilms/core/backup/manifest.ts";
 
 import { query } from "../db/pool.ts";
 

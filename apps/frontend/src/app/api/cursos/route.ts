@@ -1,6 +1,6 @@
 import { revalidatePath } from "next/cache";
 
-import { esvaziarFilaDeCortes } from "@nerdlms/backend/media/video-split-use-case.ts";
+import { esvaziarFilaDeCortes } from "@wagurilms/backend/media/video-split-use-case.ts";
 
 import {
   addLessonUseCase,
@@ -9,10 +9,10 @@ import {
   publishCourseUseCase,
   retireCourseUseCase,
   updateCourseUseCase,
-} from "@nerdlms/backend/courses/course-editor-use-case.ts";
-import { courseMetadataUseCase } from "@nerdlms/backend/courses/course-metadata-use-case.ts";
-import { reorderUseCase } from "@nerdlms/backend/courses/reorder-use-case.ts";
-import { duplicateCourseUseCase } from "@nerdlms/backend/courses/duplicate-use-case.ts";
+} from "@wagurilms/backend/courses/course-editor-use-case.ts";
+import { courseMetadataUseCase } from "@wagurilms/backend/courses/course-metadata-use-case.ts";
+import { reorderUseCase } from "@wagurilms/backend/courses/reorder-use-case.ts";
+import { duplicateCourseUseCase } from "@wagurilms/backend/courses/duplicate-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

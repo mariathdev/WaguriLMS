@@ -1,6 +1,6 @@
 import { ShieldAlert, ScrollText } from "lucide-react";
 
-import { isSensitive, type AuditAction } from "@nerdlms/core/courses/audit.ts";
+import { isSensitive, type AuditAction } from "@wagurilms/core/courses/audit.ts";
 import type { AuditPageData } from "./data.ts";
 
 import "@/features/studio/studio.css";

@@ -1,4 +1,4 @@
-import type { AuditAction, AuditEvent, AuditOutcome } from "@nerdlms/core/courses/audit.ts";
+import type { AuditAction, AuditEvent, AuditOutcome } from "@wagurilms/core/courses/audit.ts";
 
 import { query } from "../db/pool.ts";
 

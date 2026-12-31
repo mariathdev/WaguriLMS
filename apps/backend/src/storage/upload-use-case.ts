@@ -1,4 +1,4 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 
 import { findCourseOwnership } from "../courses/course-editor-repository.ts";
 import {

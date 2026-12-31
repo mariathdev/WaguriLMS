@@ -1,5 +1,5 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { slugify } from "@nerdlms/core/courses/metadata.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { slugify } from "@wagurilms/core/courses/metadata.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { findCourseOwnership } from "./course-editor-repository.ts";

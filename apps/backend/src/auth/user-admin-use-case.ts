@@ -1,11 +1,11 @@
-import { can, type Actor, type Role } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor, type Role } from "@wagurilms/core/auth/permissions.ts";
 import {
   NAME_MAX_LENGTH,
   USER_REFUSAL_MESSAGE,
   canChangeOwnRole,
   validateProfile,
   validateUser,
-} from "@nerdlms/core/auth/user-management.ts";
+} from "@wagurilms/core/auth/user-management.ts";
 
 import {
   findUserRole,

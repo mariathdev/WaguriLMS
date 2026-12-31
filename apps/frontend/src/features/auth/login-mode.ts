@@ -1,7 +1,7 @@
 import "server-only";
 
-import { enabledDirectories } from "@nerdlms/backend/ldap/ldap-repository.ts";
-import { passwordLoginAllowed } from "@nerdlms/backend/sso/sso-repository.ts";
+import { enabledDirectories } from "@wagurilms/backend/ldap/ldap-repository.ts";
+import { passwordLoginAllowed } from "@wagurilms/backend/sso/sso-repository.ts";
 
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
 

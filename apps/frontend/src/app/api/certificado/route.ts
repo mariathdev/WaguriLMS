@@ -1,4 +1,4 @@
-import { certificateUseCase } from "@nerdlms/backend/reports/certificate-use-case.ts";
+import { certificateUseCase } from "@wagurilms/backend/reports/certificate-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { featureGate } from "@/lib/feature-guard.ts";

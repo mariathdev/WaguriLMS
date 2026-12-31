@@ -1,7 +1,7 @@
 import {
   setBrandingUseCase,
   setFeatureUseCase,
-} from "@nerdlms/backend/tenancy/tenant-admin-use-case.ts";
+} from "@wagurilms/backend/tenancy/tenant-admin-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { readJsonObject } from "@/lib/request-body.ts";

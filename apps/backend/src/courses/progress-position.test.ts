@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 
-import { decideProgress } from "@nerdlms/core/courses/progress-update.ts";
+import { decideProgress } from "@wagurilms/core/courses/progress-update.ts";
 
 /**
  * A regra do retrocesso — F1-01.

@@ -1,4 +1,4 @@
-import { exportUseCase, type ReportKind } from "@nerdlms/backend/reports/export-use-case.ts";
+import { exportUseCase, type ReportKind } from "@wagurilms/backend/reports/export-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 

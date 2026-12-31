@@ -1,6 +1,6 @@
 import { headers } from "next/headers";
 
-import { startSamlLogin } from "@nerdlms/backend/saml/saml-use-case.ts";
+import { startSamlLogin } from "@wagurilms/backend/saml/saml-use-case.ts";
 
 import { publicOrigin } from "@/lib/sso-redirect.ts";
 import { tenantOfRequest } from "@/lib/tenant-request.ts";

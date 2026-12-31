@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from "node:crypto";
 
-import { RESET_TOKEN_TTL_MINUTES } from "@nerdlms/core/auth/password-reset.ts";
+import { RESET_TOKEN_TTL_MINUTES } from "@wagurilms/core/auth/password-reset.ts";
 
 import { query } from "../db/pool.ts";
 

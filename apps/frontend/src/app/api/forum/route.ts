@@ -4,7 +4,7 @@ import {
   moderateUseCase,
   reportUseCase,
   subscribeUseCase,
-} from "@nerdlms/backend/forum/forum-use-case.ts";
+} from "@wagurilms/backend/forum/forum-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { featureGate } from "@/lib/feature-guard.ts";

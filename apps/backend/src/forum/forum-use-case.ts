@@ -1,5 +1,5 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { extractMentions } from "@nerdlms/core/notifications/events.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { extractMentions } from "@wagurilms/core/notifications/events.ts";
 
 import { findEnrollmentId } from "../assessment/enrollment-lookup.ts";
 import { findCourseOwnership } from "../courses/course-editor-repository.ts";

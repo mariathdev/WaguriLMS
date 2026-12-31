@@ -20,13 +20,13 @@ import { Feature } from "@/features/tenant/feature-context.tsx";
 import { useFeature } from "@/features/tenant/feature-context.tsx";
 import { ProgressBar } from "@/features/dashboard/dashboard-view.tsx";
 import { PedidoDeReteste } from "@/features/quiz/retake-request.tsx";
-import { ROTULO_DO_ESTADO, type EstadoDoCurso } from "@nerdlms/core/courses/completion.ts";
-import { aboutSection, cargaFormatada, ROTULO_DO_NIVEL } from "@nerdlms/core/courses/about.ts";
-import type { CourseOutline, OutlineModule } from "@nerdlms/core/courses/outline.ts";
-import type { Course } from "@nerdlms/core/courses/types.ts";
+import { ROTULO_DO_ESTADO, type EstadoDoCurso } from "@wagurilms/core/courses/completion.ts";
+import { aboutSection, cargaFormatada, ROTULO_DO_NIVEL } from "@wagurilms/core/courses/about.ts";
+import type { CourseOutline, OutlineModule } from "@wagurilms/core/courses/outline.ts";
+import type { Course } from "@wagurilms/core/courses/types.ts";
 
 import "./course.css";
-import { plural } from "@nerdlms/core/courses/plural.ts";
+import { plural } from "@wagurilms/core/courses/plural.ts";
 
 const LESSON_LABEL = {
   done: "Aula concluída",

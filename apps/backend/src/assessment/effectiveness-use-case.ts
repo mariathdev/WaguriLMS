@@ -1,12 +1,12 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { courseGrade, meetsCertificateGrade } from "@nerdlms/core/assessment/gradebook.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { courseGrade, meetsCertificateGrade } from "@wagurilms/core/assessment/gradebook.ts";
 import {
   ehVeredito,
   ordemDaFila,
   situacaoDaEficacia,
   type SituacaoDaEficacia,
   type Veredito,
-} from "@nerdlms/core/assessment/eficacia.ts";
+} from "@wagurilms/core/assessment/eficacia.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import {
@@ -16,7 +16,7 @@ import {
   registrarAvaliacao,
 } from "./effectiveness-repository.ts";
 
-import { LIMITE_DE_TEXTO, textoDeEntrada } from "@nerdlms/core/validation/texto.ts";
+import { LIMITE_DE_TEXTO, textoDeEntrada } from "@wagurilms/core/validation/texto.ts";
 /**
  * A fila de avaliação de eficácia e o registro dela.
  *

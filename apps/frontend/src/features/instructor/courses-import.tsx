@@ -3,8 +3,8 @@
 import { useRef, useState } from "react";
 import { AlertTriangle, Download, FolderUp } from "lucide-react";
 
-import { MODELO_CURSOS } from "@nerdlms/core/imports/courses-import.ts";
-import { toCsv, UTF8_BOM } from "@nerdlms/core/reports/csv.ts";
+import { MODELO_CURSOS } from "@wagurilms/core/imports/courses-import.ts";
+import { toCsv, UTF8_BOM } from "@wagurilms/core/reports/csv.ts";
 
 import "./courses-import.css";
 

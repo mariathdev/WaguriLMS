@@ -2,7 +2,7 @@
 
 import { ChevronDown, ChevronUp } from "lucide-react";
 
-import type { QuestionKind } from "@nerdlms/core/assessment/grading.ts";
+import type { QuestionKind } from "@wagurilms/core/assessment/grading.ts";
 
 /**
  * O campo de resposta de cada tipo de questão — F3-02.

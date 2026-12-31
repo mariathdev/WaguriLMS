@@ -1,10 +1,10 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   COMMENT_REFUSAL_MESSAGE,
   isHighlighted,
   validateComment,
-} from "@nerdlms/core/courses/comment-rules.ts";
-import type { Comment } from "@nerdlms/core/courses/types.ts";
+} from "@wagurilms/core/courses/comment-rules.ts";
+import type { Comment } from "@wagurilms/core/courses/types.ts";
 
 import {
   createComment,

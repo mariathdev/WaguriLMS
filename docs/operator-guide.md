@@ -188,7 +188,7 @@ export const COR  = "#0F766E";
 ```
 
 Swap the four PNGs in `apps/frontend/public/brand/` (keeping names and
-proportions), run `npm run preview` to refresh the demo. Regenerate certificate and email images with `npm run brand:embeds --workspace @nerdlms/frontend`. The interface's color ramp
+proportions), run `npm run preview` to refresh the demo. Regenerate certificate and email images with `npm run brand:embeds --workspace @wagurilms/frontend`. The interface's color ramp
 lives in `apps/frontend/src/styles/nerd-ds/tokens/colors.css`.
 
 ```bash

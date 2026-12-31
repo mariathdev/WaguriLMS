@@ -1,4 +1,4 @@
-# @nerdlms/core
+# @wagurilms/core
 
 Regras de domínio da plataforma. **Sem framework**: nada aqui sabe o que é
 React, Next, requisição HTTP ou banco de dados.
@@ -49,10 +49,10 @@ nosso próprio codificador.
 Subcaminho com extensão explícita:
 
 ```ts
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
-import { estadoDoCurso } from "@nerdlms/core/courses/completion.ts";
-import { aprovado, notaFormatada } from "@nerdlms/core/assessment/retake.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
+import { estadoDoCurso } from "@wagurilms/core/courses/completion.ts";
+import { aprovado, notaFormatada } from "@wagurilms/core/assessment/retake.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
 ```
 
 Não há barril (`index.ts`) de propósito: importar de barril arrasta o módulo
@@ -61,8 +61,8 @@ inteiro e esconde o que cada tela realmente usa.
 ## Rodar
 
 ```bash
-npm run typecheck --workspace @nerdlms/core
-npm run test --workspace @nerdlms/core      # 1.127 testes, sem rede
+npm run typecheck --workspace @wagurilms/core
+npm run test --workspace @wagurilms/core      # 1.127 testes, sem rede
 ```
 
 O `tsconfig.json` repete as mesmas regras do app: `strict`,

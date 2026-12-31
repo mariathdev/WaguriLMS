@@ -38,16 +38,16 @@ RUN test -f package-lock.json || { \
       echo ""; \
       exit 1; \
     } && \
-    npm ci --omit=dev --workspace @nerdlms/frontend --workspace @nerdlms/backend --workspace @nerdlms/core --include-workspace-root && \
+    npm ci --omit=dev --workspace @wagurilms/frontend --workspace @wagurilms/backend --workspace @wagurilms/core --include-workspace-root && \
     cp -R node_modules /prod_modules && \
-    npm ci --workspace @nerdlms/frontend --workspace @nerdlms/backend --workspace @nerdlms/core --include-workspace-root
+    npm ci --workspace @wagurilms/frontend --workspace @wagurilms/backend --workspace @wagurilms/core --include-workspace-root
 
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY package.json package-lock.json ./
 COPY apps/frontend ./apps/frontend
-# O app importa `@nerdlms/core` e `@nerdlms/backend`; sem eles no contexto, o build
+# O app importa `@wagurilms/core` e `@wagurilms/backend`; sem eles no contexto, o build
 # não resolve.
 COPY apps/backend ./apps/backend
 COPY packages/core ./packages/core

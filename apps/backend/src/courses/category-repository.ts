@@ -1,5 +1,5 @@
-import { buildCategoryTree, normalizeTagName, slugify, type CategoryRow } from "@nerdlms/core/courses/metadata.ts";
-import type { CourseCategory, Tag } from "@nerdlms/core/courses/types.ts";
+import { buildCategoryTree, normalizeTagName, slugify, type CategoryRow } from "@wagurilms/core/courses/metadata.ts";
+import type { CourseCategory, Tag } from "@wagurilms/core/courses/types.ts";
 
 import { query } from "../db/pool.ts";
 

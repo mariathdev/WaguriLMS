@@ -1,4 +1,4 @@
-import type { UnlockKind, UnlockRule } from "@nerdlms/core/courses/unlock.ts";
+import type { UnlockKind, UnlockRule } from "@wagurilms/core/courses/unlock.ts";
 
 import { query } from "../db/pool.ts";
 

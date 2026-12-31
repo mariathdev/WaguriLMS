@@ -1,4 +1,4 @@
-import type { PositionUpdate } from "@nerdlms/core/courses/reorder.ts";
+import type { PositionUpdate } from "@wagurilms/core/courses/reorder.ts";
 
 import { query } from "../db/pool.ts";
 

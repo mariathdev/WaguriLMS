@@ -1,6 +1,6 @@
-import { findAssignment } from "@nerdlms/backend/assessment/assignment-repository.ts";
-import { createRubric } from "@nerdlms/backend/assessment/rubric-repository.ts";
-import { authorizeCourse } from "@nerdlms/backend/courses/course-editor-use-case.ts";
+import { findAssignment } from "@wagurilms/backend/assessment/assignment-repository.ts";
+import { createRubric } from "@wagurilms/backend/assessment/rubric-repository.ts";
+import { authorizeCourse } from "@wagurilms/backend/courses/course-editor-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";
@@ -15,7 +15,7 @@ import { isUuid, readJsonObject } from "@/lib/request-body.ts";
 
 export const dynamic = "force-dynamic";
 
-import { LIMITE_DE_NOME, LIMITE_DE_TEXTO, textoDeEntrada } from "@nerdlms/core/validation/texto.ts";
+import { LIMITE_DE_NOME, LIMITE_DE_TEXTO, textoDeEntrada } from "@wagurilms/core/validation/texto.ts";
 export async function POST(request: Request): Promise<Response> {
   const user = await currentUser();
   if (!user) return Response.json({ error: "Sessão exigida." }, { status: 401 });

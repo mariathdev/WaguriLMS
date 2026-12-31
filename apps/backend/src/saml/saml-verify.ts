@@ -1,12 +1,12 @@
 import { createHash, createVerify, X509Certificate } from "node:crypto";
 
-import { findElement, findElements, guardXml, type XmlElement } from "@nerdlms/core/saml/xml.ts";
+import { findElement, findElements, guardXml, type XmlElement } from "@wagurilms/core/saml/xml.ts";
 import {
   digestNodeAlgorithm,
   readSignature,
   referenciaCobre,
   signatureNodeAlgorithm,
-} from "@nerdlms/core/saml/signature.ts";
+} from "@wagurilms/core/saml/signature.ts";
 
 import { canonicalize, namespacesAntesDe } from "./c14n.ts";
 

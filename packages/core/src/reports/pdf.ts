@@ -145,7 +145,7 @@ export interface PdfDots {
 /**
  * Forma vetorial a partir de um path no formato do SVG.
  *
- * Existe para o grafismo da marca (`@nerdlms/core/brand/mosaic.ts`) poder ser
+ * Existe para o grafismo da marca (`@wagurilms/core/brand/mosaic.ts`) poder ser
  * desenhado no certificado com a MESMA geometria da tela. A alternativa era
  * embutir uma imagem do grafismo — que engordaria todo PDF emitido e sairia
  * borrada na impressão.

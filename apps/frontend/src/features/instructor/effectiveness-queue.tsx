@@ -9,7 +9,7 @@ import {
   VEREDITOS,
   type SituacaoDaEficacia,
   type Veredito,
-} from "@nerdlms/core/assessment/eficacia.ts";
+} from "@wagurilms/core/assessment/eficacia.ts";
 
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 

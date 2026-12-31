@@ -34,11 +34,11 @@ import {
   X,
 } from "lucide-react";
 
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 import { applyTheme, readTheme } from "@/lib/theme.ts";
 
-import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
 
 import { useFeatures } from "@/features/tenant/feature-context.tsx";
 import { useTenant } from "@/features/tenant/tenant-context.tsx";
@@ -47,7 +47,7 @@ import { AccountMenu } from "./account-menu.tsx";
 import { NotificationBell } from "./notification-bell.tsx";
 
 import "./app-shell.css";
-import { HOME, areaDoPapel, rotuloDoPainel } from "@nerdlms/core/auth/home.ts";
+import { HOME, areaDoPapel, rotuloDoPainel } from "@wagurilms/core/auth/home.ts";
 
 interface NavItem {
   label: string;

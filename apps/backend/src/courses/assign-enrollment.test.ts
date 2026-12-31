@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 
-import { can } from "@nerdlms/core/auth/permissions.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
 
 /**
  * A porta que a matrícula atribuída não pode abrir — F1-03.

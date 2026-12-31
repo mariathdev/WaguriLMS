@@ -1,4 +1,4 @@
-import { decodeJwtSegment } from "@nerdlms/core/sso/jwt-parts.ts";
+import { decodeJwtSegment } from "@wagurilms/core/sso/jwt-parts.ts";
 
 import { verifyRs256 } from "../crypto/jwt-verify.ts";
 

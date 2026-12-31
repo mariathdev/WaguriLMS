@@ -10,7 +10,7 @@
  * são os reais da operação.
  */
 
-import type { Course, Enrollment, LessonProgress, User } from "@nerdlms/core/courses/types.ts";
+import type { Course, Enrollment, LessonProgress, User } from "@wagurilms/core/courses/types.ts";
 
 /** Data fixa como referência: o seed precisa ser igual entre execuções. */
 const HOJE = new Date("2026-08-12T12:00:00-03:00");
@@ -262,7 +262,7 @@ export const enrollments: Enrollment[] = [
 
 /* --------------------------------------------------------------- materiais */
 
-import type { Comment, LessonMaterial } from "@nerdlms/core/courses/types.ts";
+import type { Comment, LessonMaterial } from "@wagurilms/core/courses/types.ts";
 
 /** Anexos por aula. Chave = lessonId. */
 export const materials: Record<string, LessonMaterial[]> = {
@@ -609,7 +609,7 @@ export const allUsers: User[] = [admin, manager, ...instructors, student, ...lea
 
 /* ------------------------------------------------------------- trilhas --- */
 
-import type { Track } from "@nerdlms/core/courses/tracks.ts";
+import type { Track } from "@wagurilms/core/courses/tracks.ts";
 
 export const tracks: Track[] = [
   {
@@ -632,7 +632,7 @@ export const tracks: Track[] = [
 
 /* ---------------------------------------------- agenda e comunicados ---- */
 
-import type { CalendarEvent, Notification } from "@nerdlms/core/courses/calendar.ts";
+import type { CalendarEvent, Notification } from "@wagurilms/core/courses/calendar.ts";
 
 /**
  * Data relativa a hoje, no formato ISO curto.
@@ -726,7 +726,7 @@ export const notifications: Notification[] = [
 
 /* ----------------------------------------------------------- auditoria --- */
 
-import type { AuditEvent } from "@nerdlms/core/courses/audit.ts";
+import type { AuditEvent } from "@wagurilms/core/courses/audit.ts";
 
 /**
  * Inclui tentativas negadas de propósito: um IDOR bloqueado só vira sinal se

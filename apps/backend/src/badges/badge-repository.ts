@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from "node:crypto";
 
-import type { BadgeDefinition } from "@nerdlms/core/badges/criteria.ts";
+import type { BadgeDefinition } from "@wagurilms/core/badges/criteria.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

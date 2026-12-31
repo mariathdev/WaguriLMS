@@ -14,7 +14,7 @@ import {
   type SearchEntry,
   type SearchParams,
   searchRequest,
-} from "@nerdlms/core/ldap/protocol.ts";
+} from "@wagurilms/core/ldap/protocol.ts";
 
 /**
  * A conversa com o diretório.

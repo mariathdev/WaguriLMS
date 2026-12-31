@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { AlertCircle, Check, Eye, EyeOff, Info } from "lucide-react";
 
-import { PASSWORD_MIN_LENGTH } from "@nerdlms/core/validation/login.ts";
+import { PASSWORD_MIN_LENGTH } from "@wagurilms/core/validation/login.ts";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 
 /**

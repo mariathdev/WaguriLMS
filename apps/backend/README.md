@@ -1,4 +1,4 @@
-# `@nerdlms/backend`: camada de servidor
+# `@wagurilms/backend`: camada de servidor
 
 Tudo que fala com o PostgreSQL, com o storage e com sistemas de fora. **Não
 conhece React nem Next**: recebe dados, devolve dados.
@@ -8,7 +8,7 @@ conhece React nem Next**: recebe dados, devolve dados.
 Cada pasta segue a mesma divisão, herdada do que o SCE API faz entre `Service`
 e `Models/DTOs`: o **caso de uso** concentra a regra e a auditoria, o
 **repositório** concentra o SQL, e o contrato, ou seja, o que entra e o que sai, mora
-em `@nerdlms/core`, sem saber que existe banco.
+em `@wagurilms/core`, sem saber que existe banco.
 
 ```
 src/db/pool.ts          conexão e query parametrizada
@@ -77,8 +77,8 @@ packages/core/src/ldap/         BER, filtros e leitura das respostas do diretór
 ## Rodar
 
 ```bash
-npm run typecheck --workspace @nerdlms/backend
-npm run test --workspace @nerdlms/backend      # 49 testes, sem banco e sem rede
+npm run typecheck --workspace @wagurilms/backend
+npm run test --workspace @wagurilms/backend      # 49 testes, sem banco e sem rede
 ```
 
 Os testes daqui não sobem PostgreSQL: eles conferem a **forma** das consultas e

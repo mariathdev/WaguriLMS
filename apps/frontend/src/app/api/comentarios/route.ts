@@ -3,7 +3,7 @@ import {
   deleteCommentUseCase,
   editCommentUseCase,
   voteCommentUseCase,
-} from "@nerdlms/backend/courses/comment-use-case.ts";
+} from "@wagurilms/backend/courses/comment-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { featureGate } from "@/lib/feature-guard.ts";

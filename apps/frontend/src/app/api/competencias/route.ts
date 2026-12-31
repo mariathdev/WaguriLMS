@@ -8,7 +8,7 @@ import {
   listCatalog,
   revokeEvidenceUseCase,
   userReport,
-} from "@nerdlms/backend/competencies/competency-use-case.ts";
+} from "@wagurilms/backend/competencies/competency-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

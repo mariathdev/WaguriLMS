@@ -1,7 +1,7 @@
-import { actorParaCmi5, buildLaunchUrl } from "@nerdlms/core/cmi5/launch.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { findLessonCourse } from "@nerdlms/backend/courses/material-repository.ts";
-import { findUnitByLesson, openSession } from "@nerdlms/backend/cmi5/cmi5-repository.ts";
+import { actorParaCmi5, buildLaunchUrl } from "@wagurilms/core/cmi5/launch.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { findLessonCourse } from "@wagurilms/backend/courses/material-repository.ts";
+import { findUnitByLesson, openSession } from "@wagurilms/backend/cmi5/cmi5-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

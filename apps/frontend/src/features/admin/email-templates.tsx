@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Mail } from "lucide-react";
 
-import { NOTIFICATION_CATALOG } from "@nerdlms/core/notifications/events.ts";
+import { NOTIFICATION_CATALOG } from "@wagurilms/core/notifications/events.ts";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 
 /**

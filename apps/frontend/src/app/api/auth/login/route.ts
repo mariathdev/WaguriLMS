@@ -1,6 +1,6 @@
 import { cookies, headers } from "next/headers";
 
-import { signInUseCase } from "@nerdlms/backend/auth/sign-in-use-case.ts";
+import { signInUseCase } from "@wagurilms/backend/auth/sign-in-use-case.ts";
 
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";
 import { readJsonObject } from "@/lib/request-body.ts";
@@ -12,7 +12,7 @@ import { tenantOfRequest } from "@/lib/tenant-request.ts";
  * A rota só traduz HTTP: lê o corpo, descobre o IP, chama o caso de uso e
  * transforma o resultado em resposta e cookie. Toda a regra — validação,
  * bloqueio por tentativa, verificação de senha, emissão de sessão — mora em
- * `@nerdlms/backend`.
+ * `@wagurilms/backend`.
  *
  * É a PORTA ÚNICA: a mesma requisição serve para quem entra pelo diretório da
  * empresa e para quem entra com senha guardada aqui. Qual dos dois caminhos vai

@@ -1,4 +1,4 @@
-import type { ValidStatement } from "@nerdlms/core/xapi/statement.ts";
+import type { ValidStatement } from "@wagurilms/core/xapi/statement.ts";
 
 import { query } from "../db/pool.ts";
 

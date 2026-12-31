@@ -1,6 +1,6 @@
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { searchCourses } from "@nerdlms/core/courses/search.ts";
-import { findAllCourses } from "@nerdlms/backend/courses/courses-repository.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { searchCourses } from "@wagurilms/core/courses/search.ts";
+import { findAllCourses } from "@wagurilms/backend/courses/courses-repository.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { featureGate } from "@/lib/feature-guard.ts";

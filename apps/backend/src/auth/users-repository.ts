@@ -1,5 +1,5 @@
-import { firstNameOf, type AccountRecord } from "@nerdlms/core/auth/login.ts";
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import { firstNameOf, type AccountRecord } from "@wagurilms/core/auth/login.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 import { query } from "../db/pool.ts";
 
@@ -8,7 +8,7 @@ import { query } from "../db/pool.ts";
  *
  * A separação segue o que o SCE API faz entre `Service` e `Models/DTOs`: aqui
  * mora o SQL e a tradução da linha para o tipo do domínio; a regra de quem
- * entra e quem não entra fica em `@nerdlms/core/auth/login.ts`, sem saber que
+ * entra e quem não entra fica em `@wagurilms/core/auth/login.ts`, sem saber que
  * existe banco.
  *
  * Nada nesta camada decide autenticação — só busca. É o que permite testar a

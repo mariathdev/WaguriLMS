@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { EyeOff, Flag, Lock, Send } from "lucide-react";
 
-import type { ForumPost, ForumTopic } from "@nerdlms/backend/forum/forum-repository.ts";
+import type { ForumPost, ForumTopic } from "@wagurilms/backend/forum/forum-repository.ts";
 
 import { SubscribeButton } from "./forum-view.tsx";
 

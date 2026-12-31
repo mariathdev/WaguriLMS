@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { BookOpenCheck, Layers, Link2, Target, X } from "lucide-react";
 
-import { levelLabel } from "@nerdlms/core/competencies/proficiency.ts";
+import { levelLabel } from "@wagurilms/core/competencies/proficiency.ts";
 
 import "./competencies.css";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";

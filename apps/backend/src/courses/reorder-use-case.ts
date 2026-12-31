@@ -1,5 +1,5 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { reorderPositions } from "@nerdlms/core/courses/reorder.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { reorderPositions } from "@wagurilms/core/courses/reorder.ts";
 
 import { authorizeCourse } from "./course-editor-use-case.ts";
 import {

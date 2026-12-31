@@ -1,12 +1,12 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   cargaDoCertificado,
   cargaPorExtenso,
   programaDoCurso,
-} from "@nerdlms/core/reports/certificate-verso.ts";
-import { buildCertificate, certificateCode } from "@nerdlms/core/reports/certificate.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
-import { courseGrade, meetsCertificateGrade } from "@nerdlms/core/assessment/gradebook.ts";
+} from "@wagurilms/core/reports/certificate-verso.ts";
+import { buildCertificate, certificateCode } from "@wagurilms/core/reports/certificate.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
+import { courseGrade, meetsCertificateGrade } from "@wagurilms/core/assessment/gradebook.ts";
 import { findGrades } from "../assessment/assignment-repository.ts";
 import { notify } from "../notifications/notify.ts";
 

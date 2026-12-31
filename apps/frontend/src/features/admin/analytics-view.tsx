@@ -6,7 +6,7 @@ import type {
   DropoffPoint,
   HabitMetrics,
   VideoRetention,
-} from "@nerdlms/core/analytics/advanced.ts";
+} from "@wagurilms/core/analytics/advanced.ts";
 
 import "./analytics.css";
 

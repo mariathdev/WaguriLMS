@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { startQuizUseCase } from "@nerdlms/backend/assessment/quiz-use-case.ts";
+import { startQuizUseCase } from "@wagurilms/backend/assessment/quiz-use-case.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { Breadcrumb } from "@/components/breadcrumb.tsx";

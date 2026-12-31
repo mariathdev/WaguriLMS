@@ -1,17 +1,17 @@
 import {
   applyCoursesImport,
   previewCoursesImport,
-} from "@nerdlms/backend/imports/courses-import-use-case.ts";
+} from "@wagurilms/backend/imports/courses-import-use-case.ts";
 import {
   applyQtiImport,
   applyQuestionsImport,
   previewQtiImport,
   previewQuestionsImport,
-} from "@nerdlms/backend/imports/questions-import-use-case.ts";
+} from "@wagurilms/backend/imports/questions-import-use-case.ts";
 import {
   applyUserImport,
   previewUserImport,
-} from "@nerdlms/backend/imports/users-import-use-case.ts";
+} from "@wagurilms/backend/imports/users-import-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

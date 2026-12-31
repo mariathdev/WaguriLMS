@@ -4,13 +4,13 @@ import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import { Award, CircleCheck, Clock, FileText, GraduationCap, TrendingUp, Users } from "lucide-react";
 
-import { formatDuration } from "@nerdlms/core/courses/progress.ts";
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
-import type { Course, User } from "@nerdlms/core/courses/types.ts";
-import type { ProgressSummary } from "@nerdlms/core/courses/progress.ts";
+import { formatDuration } from "@wagurilms/core/courses/progress.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
+import type { Course, User } from "@wagurilms/core/courses/types.ts";
+import type { ProgressSummary } from "@wagurilms/core/courses/progress.ts";
 
 import "./profile.css";
-import { plural } from "@nerdlms/core/courses/plural.ts";
+import { plural } from "@wagurilms/core/courses/plural.ts";
 import { SignatureUpload } from "./signature-upload.tsx";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 

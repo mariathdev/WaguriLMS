@@ -1,5 +1,5 @@
-import type { Evidence } from "@nerdlms/core/competencies/proficiency.ts";
-import type { Exigencia } from "@nerdlms/core/competencies/plano-de-formacao.ts";
+import type { Evidence } from "@wagurilms/core/competencies/proficiency.ts";
+import type { Exigencia } from "@wagurilms/core/competencies/plano-de-formacao.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

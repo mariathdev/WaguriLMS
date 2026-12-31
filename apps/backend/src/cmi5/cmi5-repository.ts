@@ -6,7 +6,7 @@ import {
   validarSequencia,
   type Cmi5Verb,
   type MoveOn,
-} from "@nerdlms/core/cmi5/cmi5.ts";
+} from "@wagurilms/core/cmi5/cmi5.ts";
 
 import { query } from "../db/pool.ts";
 

@@ -1,8 +1,8 @@
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { consumeNonce, findLink } from "@nerdlms/backend/lti/lti-repository.ts";
-import { signJwt } from "@nerdlms/backend/lti/lti-keys.ts";
-import { AGS_SCOPES, resourceLinkClaims } from "@nerdlms/core/lti/claims.ts";
-import { isRegisteredRedirect, validateAuthRequest } from "@nerdlms/core/lti/oidc-launch.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { consumeNonce, findLink } from "@wagurilms/backend/lti/lti-repository.ts";
+import { signJwt } from "@wagurilms/backend/lti/lti-keys.ts";
+import { AGS_SCOPES, resourceLinkClaims } from "@wagurilms/core/lti/claims.ts";
+import { isRegisteredRedirect, validateAuthRequest } from "@wagurilms/core/lti/oidc-launch.ts";
 
 import { baseUrlOf } from "@/lib/base-url.ts";
 import { currentUser } from "@/lib/auth/session.ts";

@@ -1,6 +1,6 @@
-import { parseScopes } from "@nerdlms/core/api/keys.ts";
-import { createApiKey, revokeApiKey } from "@nerdlms/backend/api/api-key-repository.ts";
-import { createWebhook, deleteWebhook } from "@nerdlms/backend/api/webhook-repository.ts";
+import { parseScopes } from "@wagurilms/core/api/keys.ts";
+import { createApiKey, revokeApiKey } from "@wagurilms/backend/api/api-key-repository.ts";
+import { createWebhook, deleteWebhook } from "@wagurilms/backend/api/webhook-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

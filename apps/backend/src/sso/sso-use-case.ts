@@ -1,6 +1,6 @@
-import { buildAuthorizationUrl, decodeIdTokenUnverified, parseCallback, validateIdTokenClaims } from "@nerdlms/core/sso/oidc.ts";
-import { providerPreset } from "@nerdlms/core/sso/providers.ts";
-import { decideLink } from "@nerdlms/core/sso/linking.ts";
+import { buildAuthorizationUrl, decodeIdTokenUnverified, parseCallback, validateIdTokenClaims } from "@wagurilms/core/sso/oidc.ts";
+import { providerPreset } from "@wagurilms/core/sso/providers.ts";
+import { decideLink } from "@wagurilms/core/sso/linking.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { createSession } from "../auth/sessions-repository.ts";

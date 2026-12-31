@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
-import { countPlatform } from "@nerdlms/backend/courses/courses-repository.ts";
+import { countPlatform } from "@wagurilms/backend/courses/courses-repository.ts";
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
-import { landingStats } from "@nerdlms/core/landing.ts";
+import { landingStats } from "@wagurilms/core/landing.ts";
 import { LandingView } from "@/features/landing/landing-view.tsx";
-import { NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { NOME_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
 
 /**
  * Título e descrição saem do cliente que atende esta requisição.

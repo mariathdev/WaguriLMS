@@ -1,5 +1,5 @@
-import { hasScope } from "@nerdlms/core/api/keys.ts";
-import { authenticateApiKey, type ApiKeyIdentity } from "@nerdlms/backend/api/api-key-repository.ts";
+import { hasScope } from "@wagurilms/core/api/keys.ts";
+import { authenticateApiKey, type ApiKeyIdentity } from "@wagurilms/backend/api/api-key-repository.ts";
 
 /**
  * Autenticação da API pública — F5-01.

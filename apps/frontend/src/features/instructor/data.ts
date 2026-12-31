@@ -2,14 +2,14 @@ import "server-only";
 
 import { notFound } from "next/navigation";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findAllUsers } from "@nerdlms/backend/courses/users-directory.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findAllUsers } from "@wagurilms/backend/courses/users-directory.ts";
 import { requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { findCategoryOptions } from "@nerdlms/backend/courses/category-repository.ts";
-import { findClasses } from "@nerdlms/backend/courses/class-repository.ts";
-import { findMaterials } from "@nerdlms/backend/courses/material-repository.ts";
-import type { CourseClass } from "@nerdlms/core/courses/classes.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { findCategoryOptions } from "@wagurilms/backend/courses/category-repository.ts";
+import { findClasses } from "@wagurilms/backend/courses/class-repository.ts";
+import { findMaterials } from "@wagurilms/backend/courses/material-repository.ts";
+import type { CourseClass } from "@wagurilms/core/courses/classes.ts";
 import { actorOf } from "@/lib/auth/session.ts";
 import {
   courseEngagement,
@@ -18,15 +18,15 @@ import {
   type CourseEngagement,
   type EngagementSummary,
   type LearnerRow,
-} from "@nerdlms/core/courses/engagement.ts";
-import { courseDurationSeconds } from "@nerdlms/core/courses/progress.ts";
-import { tentativasAteAprovar } from "@nerdlms/backend/analytics/analytics-repository.ts";
+} from "@wagurilms/core/courses/engagement.ts";
+import { courseDurationSeconds } from "@wagurilms/core/courses/progress.ts";
+import { tentativasAteAprovar } from "@wagurilms/backend/analytics/analytics-repository.ts";
 import {
   aproveitamentoPorTentativa,
   lerAproveitamento,
   type Aproveitamento,
-} from "@nerdlms/core/assessment/aproveitamento.ts";
-import type { Course, LessonMaterial, User } from "@nerdlms/core/courses/types.ts";
+} from "@wagurilms/core/assessment/aproveitamento.ts";
+import type { Course, LessonMaterial, User } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Camada de dados do instrutor.

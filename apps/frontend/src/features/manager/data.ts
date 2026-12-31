@@ -2,15 +2,15 @@ import "server-only";
 
 import { notFound } from "next/navigation";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findAllUsers } from "@nerdlms/backend/courses/users-directory.ts";
-import { findClasses } from "@nerdlms/backend/courses/class-repository.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findAllUsers } from "@wagurilms/backend/courses/users-directory.ts";
+import { findClasses } from "@wagurilms/backend/courses/class-repository.ts";
 import { actorOf, requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { activeUsers, lastDays } from "@nerdlms/core/courses/active-users.ts";
-import { courseEngagement, engagementSummary } from "@nerdlms/core/courses/engagement.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
-import type { Course, Enrollment, User } from "@nerdlms/core/courses/types.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { activeUsers, lastDays } from "@wagurilms/core/courses/active-users.ts";
+import { courseEngagement, engagementSummary } from "@wagurilms/core/courses/engagement.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
+import type { Course, Enrollment, User } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Camada de dados do gestor.

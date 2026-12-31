@@ -1,7 +1,7 @@
-import { type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { parseTable } from "@nerdlms/core/imports/csv-parse.ts";
-import { planCoursesImport, type PlanoCursos } from "@nerdlms/core/imports/courses-import.ts";
-import { uniqueSlug } from "@nerdlms/core/courses/slug.ts";
+import { type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { parseTable } from "@wagurilms/core/imports/csv-parse.ts";
+import { planCoursesImport, type PlanoCursos } from "@wagurilms/core/imports/courses-import.ts";
+import { uniqueSlug } from "@wagurilms/core/courses/slug.ts";
 
 import { findCourseSlugs } from "../courses/course-editor-repository.ts";
 import { recordAudit } from "../audit/audit-repository.ts";

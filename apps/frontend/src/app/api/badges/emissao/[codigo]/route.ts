@@ -1,6 +1,6 @@
-import { findAwardByCode, hashRecipientEmail } from "@nerdlms/backend/badges/badge-repository.ts";
-import { isValidBadgeCode } from "@nerdlms/core/badges/criteria.ts";
-import { openBadgeAssertion } from "@nerdlms/core/badges/open-badges.ts";
+import { findAwardByCode, hashRecipientEmail } from "@wagurilms/backend/badges/badge-repository.ts";
+import { isValidBadgeCode } from "@wagurilms/core/badges/criteria.ts";
+import { openBadgeAssertion } from "@wagurilms/core/badges/open-badges.ts";
 
 import { baseUrlOf } from "@/lib/base-url.ts";
 

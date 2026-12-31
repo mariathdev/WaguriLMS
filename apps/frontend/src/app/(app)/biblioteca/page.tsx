@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-import { findBiblioteca } from "@nerdlms/backend/courses/material-repository.ts";
-import { findCategoryOptions } from "@nerdlms/backend/courses/category-repository.ts";
+import { findBiblioteca } from "@wagurilms/backend/courses/material-repository.ts";
+import { findCategoryOptions } from "@wagurilms/backend/courses/category-repository.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { LibraryView } from "@/features/library/library-view.tsx";

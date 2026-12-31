@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { Network, Plus, Trash2 } from "lucide-react";
 
-import { DIRECTORY_PRESETS } from "@nerdlms/core/ldap/directory.ts";
-import type { Role } from "@nerdlms/core/ldap/mapping.ts";
+import { DIRECTORY_PRESETS } from "@wagurilms/core/ldap/directory.ts";
+import type { Role } from "@wagurilms/core/ldap/mapping.ts";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 
 /**

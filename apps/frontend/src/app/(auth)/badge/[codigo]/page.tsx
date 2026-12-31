@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeCheck, CircleAlert, CircleSlash, Clock } from "lucide-react";
 
-import { verifyBadgeUseCase } from "@nerdlms/backend/badges/badge-use-case.ts";
-import { criteriaNarrative } from "@nerdlms/core/badges/open-badges.ts";
+import { verifyBadgeUseCase } from "@wagurilms/backend/badges/badge-use-case.ts";
+import { criteriaNarrative } from "@wagurilms/core/badges/open-badges.ts";
 
 import "@/styles/status-page.css";
 import "./badge-publico.css";

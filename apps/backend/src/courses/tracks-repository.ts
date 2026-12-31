@@ -1,4 +1,4 @@
-import type { Track } from "@nerdlms/core/courses/tracks.ts";
+import type { Track } from "@wagurilms/core/courses/tracks.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

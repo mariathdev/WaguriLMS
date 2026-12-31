@@ -1,4 +1,4 @@
-import type { GradeEntry, SubmissionRules } from "@nerdlms/core/assessment/gradebook.ts";
+import type { GradeEntry, SubmissionRules } from "@wagurilms/core/assessment/gradebook.ts";
 
 import { query } from "../db/pool.ts";
 

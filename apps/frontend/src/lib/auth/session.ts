@@ -2,13 +2,13 @@ import "server-only";
 
 import { cookies } from "next/headers";
 
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import type { SessionUser } from "@nerdlms/core/auth/login.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import type { SessionUser } from "@wagurilms/core/auth/login.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
-import { findSessionUser } from "@nerdlms/backend/auth/sessions-repository.ts";
-import { findTenantBySlug } from "@nerdlms/backend/tenancy/tenants-repository.ts";
-import { findTenantFeatures } from "@nerdlms/backend/tenancy/features-repository.ts";
+import { findSessionUser } from "@wagurilms/backend/auth/sessions-repository.ts";
+import { findTenantBySlug } from "@wagurilms/backend/tenancy/tenants-repository.ts";
+import { findTenantFeatures } from "@wagurilms/backend/tenancy/features-repository.ts";
 import { admin, instructors, manager, student } from "@/mocks/repository.ts";
 import { uuidForMockId } from "@/mocks/seed-ids.ts";
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";

@@ -1,12 +1,12 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { gradeAnswer, scoreAttempt } from "@nerdlms/core/assessment/grading.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { gradeAnswer, scoreAttempt } from "@wagurilms/core/assessment/grading.ts";
 import {
   ATTEMPT_REFUSAL_MESSAGE,
   canStartAttempt,
   escolhaDaTentativa,
   isExpired,
   shuffleWithSeed,
-} from "@nerdlms/core/assessment/quiz-rules.ts";
+} from "@wagurilms/core/assessment/quiz-rules.ts";
 
 import { emitStatement } from "../xapi/emit.ts";
 import { recordGrade } from "./assignment-repository.ts";

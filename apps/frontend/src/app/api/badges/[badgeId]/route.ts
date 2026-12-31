@@ -1,5 +1,5 @@
-import { findBadgePublic } from "@nerdlms/backend/badges/badge-repository.ts";
-import { criteriaNarrative, openBadgeClass } from "@nerdlms/core/badges/open-badges.ts";
+import { findBadgePublic } from "@wagurilms/backend/badges/badge-repository.ts";
+import { criteriaNarrative, openBadgeClass } from "@wagurilms/core/badges/open-badges.ts";
 
 import { baseUrlOf } from "@/lib/base-url.ts";
 import { isUuid } from "@/lib/request-body.ts";

@@ -1,9 +1,9 @@
-import { hashPassword } from "@nerdlms/core/auth/password.ts";
+import { hashPassword } from "@wagurilms/core/auth/password.ts";
 import {
   RESET_REFUSAL_MESSAGE,
   RESET_REQUESTED_MESSAGE,
   validateNewPassword,
-} from "@nerdlms/core/auth/password-reset.ts";
+} from "@wagurilms/core/auth/password-reset.ts";
 
 import {
   consumeResetToken,

@@ -1,10 +1,10 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { slugify } from "@nerdlms/core/courses/slug.ts";
-import type { Track } from "@nerdlms/core/courses/tracks.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { slugify } from "@wagurilms/core/courses/slug.ts";
+import type { Track } from "@wagurilms/core/courses/tracks.ts";
 import {
   matrizDeTreinamento,
   type CelulaDaMatriz,
-} from "@nerdlms/core/courses/alvo-da-trilha.ts";
+} from "@wagurilms/core/courses/alvo-da-trilha.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import {
@@ -15,7 +15,7 @@ import {
   updateTrack,
 } from "./tracks-repository.ts";
 
-import { LIMITE_DE_NOME, LIMITE_DE_TEXTO, textoDeEntrada } from "@nerdlms/core/validation/texto.ts";
+import { LIMITE_DE_NOME, LIMITE_DE_TEXTO, textoDeEntrada } from "@wagurilms/core/validation/texto.ts";
 /**
  * Montar trilhas e ver a matriz de treinamento.
  *

@@ -5,7 +5,7 @@ import { ProfileView } from "@/features/profile/profile-view.tsx";
 import { NotificationPrefs } from "@/features/profile/notification-prefs.tsx";
 import { ProfileBadges } from "@/features/profile/profile-badges.tsx";
 import { ProfileCompetencies } from "@/features/profile/profile-competencies.tsx";
-import { findPreferences } from "@nerdlms/backend/notifications/preferences-repository.ts";
+import { findPreferences } from "@wagurilms/backend/notifications/preferences-repository.ts";
 import { getProfilePageData } from "@/features/profile/data.ts";
 
 export const metadata: Metadata = { title: "Perfil" };

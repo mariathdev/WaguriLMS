@@ -2,7 +2,7 @@ import type {
   AbandonedEnrollment,
   ActivityDay,
   LessonStep,
-} from "@nerdlms/core/analytics/advanced.ts";
+} from "@wagurilms/core/analytics/advanced.ts";
 
 import { query } from "../db/pool.ts";
 
@@ -250,7 +250,7 @@ export async function enrollmentsByDepartment(
  * Uma linha por matrícula que enviou ao menos uma tentativa. `passou_na` é o
  * MENOR número de tentativa aprovada, e vem nulo para quem ainda não passou.
  *
- * A conta fica em `@nerdlms/core/assessment/aproveitamento.ts`. Aqui só o que
+ * A conta fica em `@wagurilms/core/assessment/aproveitamento.ts`. Aqui só o que
  * exige o banco: percorrer o histórico de tentativas em memória seria carregar
  * todas elas para responder uma distribuição.
  *

@@ -1,9 +1,9 @@
 import "server-only";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { estadoDasProvas } from "@nerdlms/backend/assessment/retake-repository.ts";
-import { estadoDoCurso } from "@nerdlms/core/courses/completion.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { estadoDasProvas } from "@wagurilms/backend/assessment/retake-repository.ts";
+import { estadoDoCurso } from "@wagurilms/core/courses/completion.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
 import { requireUser, toDisplayUser } from "@/lib/auth/session.ts";
 import type { DashboardData } from "./dashboard-view.tsx";
 

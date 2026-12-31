@@ -1,7 +1,7 @@
 import { createHash, randomBytes } from "node:crypto";
 
-import { firstNameOf, type SessionUser } from "@nerdlms/core/auth/login.ts";
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import { firstNameOf, type SessionUser } from "@wagurilms/core/auth/login.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 import { query } from "../db/pool.ts";
 

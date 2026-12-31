@@ -1,4 +1,4 @@
-import { uploadUrlUseCase } from "@nerdlms/backend/storage/upload-use-case.ts";
+import { uploadUrlUseCase } from "@wagurilms/backend/storage/upload-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

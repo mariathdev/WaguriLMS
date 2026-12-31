@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertCircle, RotateCcw } from "lucide-react";
 
-import { notaFormatada } from "@nerdlms/core/assessment/retake.ts";
+import { notaFormatada } from "@wagurilms/core/assessment/retake.ts";
 
 /**
  * A fila de pedidos de reteste, na tela de correção do instrutor.

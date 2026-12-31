@@ -1,4 +1,4 @@
-import { progressUseCase } from "@nerdlms/backend/courses/progress-use-case.ts";
+import { progressUseCase } from "@wagurilms/backend/courses/progress-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";
@@ -10,7 +10,7 @@ import { isUuid, readJsonObject } from "@/lib/request-body.ts";
  *
  * A rota só traduz HTTP: lê o corpo, pega o ator da sessão e delega. A regra
  * de "nunca retroceder", o limite pela duração e a autorização moram em
- * `@nerdlms/backend` e `@nerdlms/core`.
+ * `@wagurilms/backend` e `@wagurilms/core`.
  */
 
 export const dynamic = "force-dynamic";

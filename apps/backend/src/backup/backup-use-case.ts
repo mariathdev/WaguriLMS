@@ -1,4 +1,4 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   AVISOS_DO_BACKUP,
   BACKUP_FORMAT_VERSION,
@@ -6,7 +6,7 @@ import {
   TABELAS_DO_BACKUP,
   validarBackup,
   type BackupFile,
-} from "@nerdlms/core/backup/manifest.ts";
+} from "@wagurilms/core/backup/manifest.ts";
 
 import {
   chavePrimariaDe,

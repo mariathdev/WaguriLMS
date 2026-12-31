@@ -1,4 +1,4 @@
-import type { GradingMethod, QuizSettings } from "@nerdlms/core/assessment/quiz-rules.ts";
+import type { GradingMethod, QuizSettings } from "@wagurilms/core/assessment/quiz-rules.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

@@ -1,23 +1,23 @@
 import "server-only";
 
-import { findComments } from "@nerdlms/backend/courses/comment-repository.ts";
-import { findMaterials } from "@nerdlms/backend/courses/material-repository.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
+import { findComments } from "@wagurilms/backend/courses/comment-repository.ts";
+import { findMaterials } from "@wagurilms/backend/courses/material-repository.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
 import {
   find2004Tracking,
   findPackageByLesson,
   findTracking,
-} from "@nerdlms/backend/scorm/scorm-repository.ts";
+} from "@wagurilms/backend/scorm/scorm-repository.ts";
 import type { ScormInitial } from "@/features/lesson/scorm-player.tsx";
-import { presignDownload } from "@nerdlms/backend/storage/object-storage.ts";
+import { presignDownload } from "@wagurilms/backend/storage/object-storage.ts";
 import { origemDaRequisicao } from "@/lib/origem-da-requisicao.ts";
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
 import { actorOf, requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { lessonView, type LessonView } from "@nerdlms/core/courses/lesson.ts";
-import { lessonUnlockState } from "@nerdlms/core/courses/unlock.ts";
-import { findLessonRules } from "@nerdlms/backend/courses/unlock-repository.ts";
-import type { Comment, Course, Enrollment, LessonMaterial, User } from "@nerdlms/core/courses/types.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { lessonView, type LessonView } from "@wagurilms/core/courses/lesson.ts";
+import { lessonUnlockState } from "@wagurilms/core/courses/unlock.ts";
+import { findLessonRules } from "@wagurilms/backend/courses/unlock-repository.ts";
+import type { Comment, Course, Enrollment, LessonMaterial, User } from "@wagurilms/core/courses/types.ts";
 
 /** Hoje em ISO local, para a regra de data. */
 function hojeISO(): string {

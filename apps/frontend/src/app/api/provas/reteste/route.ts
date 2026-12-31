@@ -1,7 +1,7 @@
 import {
   decidirRetesteUseCase,
   pedirRetesteUseCase,
-} from "@nerdlms/backend/assessment/retake-use-case.ts";
+} from "@wagurilms/backend/assessment/retake-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

@@ -2,8 +2,8 @@
 
 import { createContext, useContext } from "react";
 
-import type { TenantContext as Tenant } from "@nerdlms/core/auth/login.ts";
-import { lowerUnit, pluralOfUnit } from "@nerdlms/core/tenancy/unit-label.ts";
+import type { TenantContext as Tenant } from "@wagurilms/core/auth/login.ts";
+import { lowerUnit, pluralOfUnit } from "@wagurilms/core/tenancy/unit-label.ts";
 
 /**
  * O cliente da sessão, disponível às telas.

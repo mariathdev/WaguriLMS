@@ -1,6 +1,6 @@
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findAllUsers } from "@nerdlms/backend/courses/users-directory.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findAllUsers } from "@wagurilms/backend/courses/users-directory.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
 
 import { apiError, requireApiKey } from "@/lib/api-auth.ts";
 

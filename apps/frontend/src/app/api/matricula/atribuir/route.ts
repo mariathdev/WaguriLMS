@@ -1,4 +1,4 @@
-import { assignEnrollmentUseCase } from "@nerdlms/backend/courses/assign-enrollment-use-case.ts";
+import { assignEnrollmentUseCase } from "@wagurilms/backend/courses/assign-enrollment-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

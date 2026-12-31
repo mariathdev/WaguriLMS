@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { formacaoPorCargoUseCase } from "@nerdlms/backend/competencies/formation-use-case.ts";
-import { findAllTracks } from "@nerdlms/backend/courses/tracks-repository.ts";
-import { findAllCourses } from "@nerdlms/backend/courses/courses-repository.ts";
-import { oQueFalta } from "@nerdlms/core/competencies/plano-de-formacao.ts";
-import { query } from "@nerdlms/backend/db/pool.ts";
+import { formacaoPorCargoUseCase } from "@wagurilms/backend/competencies/formation-use-case.ts";
+import { findAllTracks } from "@wagurilms/backend/courses/tracks-repository.ts";
+import { findAllCourses } from "@wagurilms/backend/courses/courses-repository.ts";
+import { oQueFalta } from "@wagurilms/core/competencies/plano-de-formacao.ts";
+import { query } from "@wagurilms/backend/db/pool.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { Breadcrumb } from "@/components/breadcrumb.tsx";

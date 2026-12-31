@@ -2,12 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import { formatCmiTime, scormValue, setScormValue, type ScormState } from "@nerdlms/core/scorm/runtime.ts";
+import { formatCmiTime, scormValue, setScormValue, type ScormState } from "@wagurilms/core/scorm/runtime.ts";
 import {
   scorm2004Value,
   setScorm2004Value,
   type Scorm2004State,
-} from "@nerdlms/core/scorm/runtime-2004.ts";
+} from "@wagurilms/core/scorm/runtime-2004.ts";
 
 /**
  * Player SCORM — 1.2 e 2004.

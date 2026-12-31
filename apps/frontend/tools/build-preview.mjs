@@ -5,7 +5,7 @@
  *   1. o preview usa o CSS real do produto (tokens, base e o CSS da feature);
  *   2. os números exibidos vêm das funções de domínio reais sobre o seed real —
  *      nenhum percentual é digitado à mão em HTML;
- *   3. o grafismo vem de @nerdlms/core/brand/mosaic.ts, a mesma fonte do componente React.
+ *   3. o grafismo vem de @wagurilms/core/brand/mosaic.ts, a mesma fonte do componente React.
  *
  * Uso: node --experimental-strip-types tools/build-preview.mjs
  */
@@ -13,7 +13,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-import { buildCertificate, certificateCode } from "@nerdlms/core/reports/certificate.ts";
+import { buildCertificate, certificateCode } from "@wagurilms/core/reports/certificate.ts";
 import {
   admin,
   allCourses,
@@ -33,25 +33,25 @@ import {
   notifications,
   tracks,
 } from "../src/mocks/data.ts";
-import { courseOutline } from "@nerdlms/core/courses/outline.ts";
-import { catalogCounts, normalizeForSearch, queryCatalog, toCatalogEntries } from "@nerdlms/core/courses/catalog.ts";
-import { engagementSummary, learnerRows } from "@nerdlms/core/courses/engagement.ts";
-import { activeByProject, activeUsers, lastDays } from "@nerdlms/core/courses/active-users.ts";
-import { trackView } from "@nerdlms/core/courses/tracks.ts";
-import { recommend } from "@nerdlms/core/courses/recommendations.ts";
-import { WEEKLY_VOTE_BUDGET, highlights, relevantIds, sortByRelevance } from "@nerdlms/core/courses/social.ts";
-import { REWARDS, badgesFor, balanceOf, earningsOf, levelOf } from "@nerdlms/core/courses/gamification.ts";
-import { monthGrid, sortNotifications, unreadCount, upcoming } from "@nerdlms/core/courses/calendar.ts";
-import { auditSummary, isSensitive, queryAudit, repeatedDenials } from "@nerdlms/core/courses/audit.ts";
-import { formatClock, lessonView } from "@nerdlms/core/courses/lesson.ts";
-import { LANDING_POINTS, landingStats } from "@nerdlms/core/landing.ts";
+import { courseOutline } from "@wagurilms/core/courses/outline.ts";
+import { catalogCounts, normalizeForSearch, queryCatalog, toCatalogEntries } from "@wagurilms/core/courses/catalog.ts";
+import { engagementSummary, learnerRows } from "@wagurilms/core/courses/engagement.ts";
+import { activeByProject, activeUsers, lastDays } from "@wagurilms/core/courses/active-users.ts";
+import { trackView } from "@wagurilms/core/courses/tracks.ts";
+import { recommend } from "@wagurilms/core/courses/recommendations.ts";
+import { WEEKLY_VOTE_BUDGET, highlights, relevantIds, sortByRelevance } from "@wagurilms/core/courses/social.ts";
+import { REWARDS, badgesFor, balanceOf, earningsOf, levelOf } from "@wagurilms/core/courses/gamification.ts";
+import { monthGrid, sortNotifications, unreadCount, upcoming } from "@wagurilms/core/courses/calendar.ts";
+import { auditSummary, isSensitive, queryAudit, repeatedDenials } from "@wagurilms/core/courses/audit.ts";
+import { formatClock, lessonView } from "@wagurilms/core/courses/lesson.ts";
+import { LANDING_POINTS, landingStats } from "@wagurilms/core/landing.ts";
 import {
   courseDurationSeconds,
   courseProgress,
   formatDuration,
   greeting,
   resumePoint,
-} from "@nerdlms/core/courses/progress.ts";
+} from "@wagurilms/core/courses/progress.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -213,10 +213,10 @@ async function embedFont(css) {
  * sem servidor.
  */
 async function buildRuntime(seedJson, courseJson = "null") {
-  // A store mora em `@nerdlms/core`, e aqui ela é lida como TEXTO (não importada)
+  // A store mora em `@wagurilms/core`, e aqui ela é lida como TEXTO (não importada)
   // para ser injetada no <script> do protótipo. `import.meta.resolve` acha o
   // arquivo pelo nome do pacote, sem depender de quantos `..` separam os dois.
-  const store = (await readFile(fileURLToPath(import.meta.resolve("@nerdlms/core/store/learner-store.js")), "utf8"))
+  const store = (await readFile(fileURLToPath(import.meta.resolve("@wagurilms/core/store/learner-store.js")), "utf8"))
     .replace(/^export /gm, "")
     .replace(/\bexport const learnerStore[^;]+;/, "");
   const binding = await read("preview/prototype.js");

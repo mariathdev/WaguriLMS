@@ -1,5 +1,5 @@
-import { courseMembers, findLinksOfCourse } from "@nerdlms/backend/lti/lti-repository.ts";
-import { ltiRolesOf } from "@nerdlms/core/lti/claims.ts";
+import { courseMembers, findLinksOfCourse } from "@wagurilms/backend/lti/lti-repository.ts";
+import { ltiRolesOf } from "@wagurilms/core/lti/claims.ts";
 
 import { apiError, requireApiKey } from "@/lib/api-auth.ts";
 import { baseUrlOf } from "@/lib/base-url.ts";

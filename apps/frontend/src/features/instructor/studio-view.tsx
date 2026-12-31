@@ -3,7 +3,7 @@ import { BookOpen, Pencil, Users } from "lucide-react";
 
 import { DuplicateButton } from "./duplicate-button.tsx";
 
-import { formatDuration } from "@nerdlms/core/courses/progress.ts";
+import { formatDuration } from "@wagurilms/core/courses/progress.ts";
 import type { AuthoredCourse } from "./data.ts";
 import { NewCourse } from "./new-course.tsx";
 

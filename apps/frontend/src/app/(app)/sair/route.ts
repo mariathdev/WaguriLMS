@@ -1,6 +1,6 @@
 import { cookies } from "next/headers";
 
-import { destroySession } from "@nerdlms/backend/auth/sessions-repository.ts";
+import { destroySession } from "@wagurilms/backend/auth/sessions-repository.ts";
 
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";
 

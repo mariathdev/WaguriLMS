@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 
-import { catalogCounts, normalizeForSearch, queryCatalog, toCatalogEntries } from "@nerdlms/core/courses/catalog.ts";
+import { catalogCounts, normalizeForSearch, queryCatalog, toCatalogEntries } from "@wagurilms/core/courses/catalog.ts";
 import { courses, enrollments } from "../../mocks/data.ts";
 
 const entries = toCatalogEntries(courses, enrollments);

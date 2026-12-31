@@ -1,6 +1,6 @@
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
-import type { WebhookEvent } from "@nerdlms/core/api/webhook-events.ts";
+import type { WebhookEvent } from "@wagurilms/core/api/webhook-events.ts";
 
 import { query } from "../db/pool.ts";
 
@@ -17,7 +17,7 @@ import { query } from "../db/pool.ts";
 /* A lista de eventos mora no core: a tela de integrações precisa dela, e duas
    listas seriam duas listas divergindo. Reexportada aqui porque quem dispara
    naturalmente procura por ela junto do disparador. */
-export { WEBHOOK_EVENTS, type WebhookEvent } from "@nerdlms/core/api/webhook-events.ts";
+export { WEBHOOK_EVENTS, type WebhookEvent } from "@wagurilms/core/api/webhook-events.ts";
 
 /** Segredo de assinatura para um webhook novo. */
 export function generateSecret(): string {

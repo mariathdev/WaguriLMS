@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { CalendarRange, Plus } from "lucide-react";
 
-import { classPeriod, seatsLeft, type CourseClass } from "@nerdlms/core/courses/classes.ts";
+import { classPeriod, seatsLeft, type CourseClass } from "@wagurilms/core/courses/classes.ts";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 
 /**

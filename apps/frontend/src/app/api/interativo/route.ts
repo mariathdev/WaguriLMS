@@ -4,16 +4,16 @@ import {
   findResponses,
   recordResponse,
   saveInteractive,
-} from "@nerdlms/backend/interactive/interactive-repository.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { courseOfLesson } from "@nerdlms/backend/courses/course-editor-repository.ts";
+} from "@wagurilms/backend/interactive/interactive-repository.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { courseOfLesson } from "@wagurilms/backend/courses/course-editor-repository.ts";
 import {
   canCompleteInteractive,
   checkAnswer,
   summarize,
   toPublicItem,
   type InteractiveKind,
-} from "@nerdlms/core/interactive/interactive.ts";
+} from "@wagurilms/core/interactive/interactive.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

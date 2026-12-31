@@ -1,8 +1,8 @@
-import { createCategory } from "@nerdlms/backend/courses/category-repository.ts";
-import { recordAudit } from "@nerdlms/backend/audit/audit-repository.ts";
+import { createCategory } from "@wagurilms/backend/courses/category-repository.ts";
+import { recordAudit } from "@wagurilms/backend/audit/audit-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
-import { LIMITE_DE_NOME, textoDeEntrada } from "@nerdlms/core/validation/texto.ts";
+import { LIMITE_DE_NOME, textoDeEntrada } from "@wagurilms/core/validation/texto.ts";
 
 import { readJsonObject } from "@/lib/request-body.ts";
 

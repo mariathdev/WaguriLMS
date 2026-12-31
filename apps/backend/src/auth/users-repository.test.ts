@@ -71,7 +71,7 @@ describe("SQL do login, insensível a maiúsculas no identificador", () => {
 
   test("a senha não passa por normalização de caixa", async () => {
     /* Se alguém um dia aplicar a mesma ideia à senha, a entropia despenca:
-       "NerdResolve2026!" e "nerdlms2026!" passariam a ser a mesma senha. */
+       "WaguriLMS2026!" e "wagurilms2026!" passariam a ser a mesma senha. */
     const code = await sqlDoRepositorio();
     assert.ok(
       !/lower\s*\(\s*password_hash\s*\)/i.test(code),

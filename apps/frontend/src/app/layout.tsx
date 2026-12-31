@@ -1,4 +1,4 @@
-import { NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { NOME_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
 import type { Metadata, Viewport } from "next";
 
 import { headers } from "next/headers";

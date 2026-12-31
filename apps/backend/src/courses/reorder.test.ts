@@ -1,7 +1,7 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 
-import { moveItem, reorderPositions } from "@nerdlms/core/courses/reorder.ts";
+import { moveItem, reorderPositions } from "@wagurilms/core/courses/reorder.ts";
 
 /**
  * A validação que protege a reordenação — F2-06.

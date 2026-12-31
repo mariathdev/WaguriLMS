@@ -1,5 +1,5 @@
-import { baseDnDoDominio, directoryPreset } from "@nerdlms/core/ldap/directory.ts";
-import type { GroupRole, Role } from "@nerdlms/core/ldap/mapping.ts";
+import { baseDnDoDominio, directoryPreset } from "@wagurilms/core/ldap/directory.ts";
+import type { GroupRole, Role } from "@wagurilms/core/ldap/mapping.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

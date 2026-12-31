@@ -1,6 +1,6 @@
 import { cookies, headers } from "next/headers";
 
-import { completeSsoLogin } from "@nerdlms/backend/sso/sso-use-case.ts";
+import { completeSsoLogin } from "@wagurilms/backend/sso/sso-use-case.ts";
 
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";
 import { tenantOfRequest } from "@/lib/tenant-request.ts";

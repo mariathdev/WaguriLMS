@@ -1,6 +1,6 @@
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { createNonce, findLink, pruneNonces } from "@nerdlms/backend/lti/lti-repository.ts";
-import { initiationPayload } from "@nerdlms/core/lti/oidc-launch.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { createNonce, findLink, pruneNonces } from "@wagurilms/backend/lti/lti-repository.ts";
+import { initiationPayload } from "@wagurilms/core/lti/oidc-launch.ts";
 
 import { baseUrlOf } from "@/lib/base-url.ts";
 import { currentUser } from "@/lib/auth/session.ts";

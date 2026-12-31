@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { findAllCourses } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { findTopics } from "@nerdlms/backend/forum/forum-repository.ts";
+import { findAllCourses } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { findTopics } from "@wagurilms/backend/forum/forum-repository.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { Breadcrumb } from "@/components/breadcrumb.tsx";

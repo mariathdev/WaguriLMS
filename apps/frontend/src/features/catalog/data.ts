@@ -1,10 +1,10 @@
 import "server-only";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { estadoDasProvas } from "@nerdlms/backend/assessment/retake-repository.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { estadoDasProvas } from "@wagurilms/backend/assessment/retake-repository.ts";
 import { requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { toCatalogEntries, toLibraryEntries, type CatalogEntry, type LibraryEntry } from "@nerdlms/core/courses/catalog.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
+import { toCatalogEntries, toLibraryEntries, type CatalogEntry, type LibraryEntry } from "@wagurilms/core/courses/catalog.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
 export interface CatalogPageData {
   student: User;

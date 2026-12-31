@@ -1,4 +1,4 @@
-import { esvaziarFilaDeCortes } from "@nerdlms/backend/media/video-split-use-case.ts";
+import { esvaziarFilaDeCortes } from "@wagurilms/backend/media/video-split-use-case.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 

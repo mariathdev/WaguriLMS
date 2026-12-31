@@ -18,7 +18,7 @@
     "skipLibCheck": true,
     "types": ["node"],
     "paths": {
-      "@nerdlms/core/*": ["../../packages/core/src/*"]
+      "@wagurilms/core/*": ["../../packages/core/src/*"]
     }
   },
   "include": ["src/**/*.ts"],

@@ -1,8 +1,8 @@
 import "server-only";
 
-import { findEmailTemplates } from "@nerdlms/backend/notifications/preferences-repository.ts";
-import { findApiKeys } from "@nerdlms/backend/api/api-key-repository.ts";
-import { findBadges } from "@nerdlms/backend/badges/badge-repository.ts";
+import { findEmailTemplates } from "@wagurilms/backend/notifications/preferences-repository.ts";
+import { findApiKeys } from "@wagurilms/backend/api/api-key-repository.ts";
+import { findBadges } from "@wagurilms/backend/badges/badge-repository.ts";
 import {
   abandonCandidates,
   activeInPeriod,
@@ -11,7 +11,7 @@ import {
   enrollmentsByDepartment,
   finishedByLesson,
   lessonSteps,
-} from "@nerdlms/backend/analytics/analytics-repository.ts";
+} from "@wagurilms/backend/analytics/analytics-repository.ts";
 import {
   abandonedEnrollments,
   courseDropoff,
@@ -19,16 +19,16 @@ import {
   habitMetrics,
   videoRetention,
   worstDropoff,
-} from "@nerdlms/core/analytics/advanced.ts";
+} from "@wagurilms/core/analytics/advanced.ts";
 import {
   findCompetencies,
   findFrameworks,
   findPlans,
-} from "@nerdlms/backend/competencies/competency-repository.ts";
-import { findAllTracks } from "@nerdlms/backend/courses/tracks-repository.ts";
-import { findWebhooks } from "@nerdlms/backend/api/webhook-repository.ts";
-import { allProviders } from "@nerdlms/backend/sso/sso-repository.ts";
-import { allDirectories, groupRoles } from "@nerdlms/backend/ldap/ldap-repository.ts";
+} from "@wagurilms/backend/competencies/competency-repository.ts";
+import { findAllTracks } from "@wagurilms/backend/courses/tracks-repository.ts";
+import { findWebhooks } from "@wagurilms/backend/api/webhook-repository.ts";
+import { allProviders } from "@wagurilms/backend/sso/sso-repository.ts";
+import { allDirectories, groupRoles } from "@wagurilms/backend/ldap/ldap-repository.ts";
 
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
@@ -37,8 +37,8 @@ import {
   FEATURE_CATALOG,
   ancestorsOf,
   isFeatureEnabled,
-} from "@nerdlms/core/tenancy/features.ts";
-import { findFeatureOverrides } from "@nerdlms/backend/tenancy/features-repository.ts";
+} from "@wagurilms/core/tenancy/features.ts";
+import { findFeatureOverrides } from "@wagurilms/backend/tenancy/features-repository.ts";
 
 import type {
   PlatformBranding,
@@ -56,21 +56,21 @@ import type {
   PlanItem,
 } from "@/features/admin/competencies-view.tsx";
 
-import { findAuditEvents } from "@nerdlms/backend/audit/audit-repository.ts";
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findAllUsers } from "@nerdlms/backend/courses/users-directory.ts";
+import { findAuditEvents } from "@wagurilms/backend/audit/audit-repository.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findAllUsers } from "@wagurilms/backend/courses/users-directory.ts";
 import { actorOf, requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { activeByProject, activeUsers, lastDays } from "@nerdlms/core/courses/active-users.ts";
-import { engagementSummary } from "@nerdlms/core/courses/engagement.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { activeByProject, activeUsers, lastDays } from "@wagurilms/core/courses/active-users.ts";
+import { engagementSummary } from "@wagurilms/core/courses/engagement.ts";
 import {
   auditSummary,
   queryAudit,
   repeatedDenials,
   type AuditEvent,
   type AuditSummary,
-} from "@nerdlms/core/courses/audit.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
+} from "@wagurilms/core/courses/audit.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Camada de dados da administração.

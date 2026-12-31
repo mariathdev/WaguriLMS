@@ -1,5 +1,5 @@
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
-import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";

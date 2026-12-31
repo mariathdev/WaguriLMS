@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check, Copy, ExternalLink, ShieldCheck } from "lucide-react";
 
-import { PROVIDER_PRESETS } from "@nerdlms/core/sso/providers.ts";
+import { PROVIDER_PRESETS } from "@wagurilms/core/sso/providers.ts";
 
 import "./sso.css";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";

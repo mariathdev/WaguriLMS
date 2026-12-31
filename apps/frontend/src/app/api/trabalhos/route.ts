@@ -2,7 +2,7 @@ import {
   gradeEssayUseCase,
   gradeSubmissionUseCase,
   submitAssignmentUseCase,
-} from "@nerdlms/backend/assessment/assignment-use-case.ts";
+} from "@wagurilms/backend/assessment/assignment-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

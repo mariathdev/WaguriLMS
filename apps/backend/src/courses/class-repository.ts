@@ -1,4 +1,4 @@
-import type { CourseClass } from "@nerdlms/core/courses/classes.ts";
+import type { CourseClass } from "@wagurilms/core/courses/classes.ts";
 
 import { query } from "../db/pool.ts";
 

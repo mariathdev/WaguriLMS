@@ -1,4 +1,4 @@
-import { salvarTrilhaUseCase } from "@nerdlms/backend/courses/tracks-use-case.ts";
+import { salvarTrilhaUseCase } from "@wagurilms/backend/courses/tracks-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

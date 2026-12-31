@@ -1,4 +1,4 @@
-import { trocarFetchPorToken } from "@nerdlms/backend/cmi5/cmi5-repository.ts";
+import { trocarFetchPorToken } from "@wagurilms/backend/cmi5/cmi5-repository.ts";
 
 import { isUuid } from "@/lib/request-body.ts";
 

@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { ChevronDown, ChevronUp, GripVertical } from "lucide-react";
 
-import { moveItem } from "@nerdlms/core/courses/reorder.ts";
+import { moveItem } from "@wagurilms/core/courses/reorder.ts";
 
 /**
  * Lista reordenável — F2-06.

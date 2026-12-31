@@ -1,15 +1,15 @@
 import {
   deleteDocumento,
   insertDocumento,
-} from "@nerdlms/backend/courses/material-repository.ts";
-import { removeObject } from "@nerdlms/backend/storage/object-storage.ts";
-import { recordAudit } from "@nerdlms/backend/audit/audit-repository.ts";
+} from "@wagurilms/backend/courses/material-repository.ts";
+import { removeObject } from "@wagurilms/backend/storage/object-storage.ts";
+import { recordAudit } from "@wagurilms/backend/audit/audit-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";
 
 import { LIMITE_DE_CHAVE, LIMITE_DE_NOME, LIMITE_DE_TEXTO, textoDeEntrada }
-  from "@nerdlms/core/validation/texto.ts";
+  from "@wagurilms/core/validation/texto.ts";
 /**
  * POST   /api/biblioteca — publica um documento já enviado ao storage.
  * DELETE /api/biblioteca — tira um documento do acervo.

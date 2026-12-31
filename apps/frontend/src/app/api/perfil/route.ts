@@ -1,4 +1,4 @@
-import { updateOwnProfileUseCase } from "@nerdlms/backend/auth/user-admin-use-case.ts";
+import { updateOwnProfileUseCase } from "@wagurilms/backend/auth/user-admin-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { readJsonObject } from "@/lib/request-body.ts";

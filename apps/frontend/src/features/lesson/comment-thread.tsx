@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { GraduationCap, Pencil, Send, Trash2 } from "lucide-react";
 
-import type { Comment } from "@nerdlms/core/courses/types.ts";
+import type { Comment } from "@wagurilms/core/courses/types.ts";
 
 import { useFeature } from "@/features/tenant/feature-context.tsx";
 

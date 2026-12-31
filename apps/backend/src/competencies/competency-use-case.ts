@@ -1,9 +1,9 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   levelsByCompetency,
   planProgress,
   type PlanProgress,
-} from "@nerdlms/core/competencies/proficiency.ts";
+} from "@wagurilms/core/competencies/proficiency.ts";
 
 import {
   assignPlan,

@@ -1,5 +1,5 @@
 import { requireUser } from "@/lib/auth/session.ts";
-import { lowerUnit } from "@nerdlms/core/tenancy/unit-label.ts";
+import { lowerUnit } from "@wagurilms/core/tenancy/unit-label.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { AdminView } from "@/features/admin/admin-view.tsx";

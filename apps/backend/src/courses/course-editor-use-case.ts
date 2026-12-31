@@ -1,12 +1,12 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   COURSE_REFUSAL_MESSAGE,
   canPublish,
   durationFromMinutes,
   validateCourseEdit,
-} from "@nerdlms/core/courses/course-editing.ts";
+} from "@wagurilms/core/courses/course-editing.ts";
 
-import { uniqueSlug } from "@nerdlms/core/courses/slug.ts";
+import { uniqueSlug } from "@wagurilms/core/courses/slug.ts";
 
 import {
   createCourse,
@@ -20,7 +20,7 @@ import {
   updateCourse,
 } from "./course-editor-repository.ts";
 import { recordAudit } from "../audit/audit-repository.ts";
-import { TETO_DA_AULA_SEGUNDOS } from "@nerdlms/core/courses/cortes-do-video.ts";
+import { TETO_DA_AULA_SEGUNDOS } from "@wagurilms/core/courses/cortes-do-video.ts";
 import { enfileirarCorte } from "../media/video-split-repository.ts";
 
 /**

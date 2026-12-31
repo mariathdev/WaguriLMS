@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { findPendingReviews } from "@nerdlms/backend/assessment/manual-grade-repository.ts";
-import { findUngradedSubmissions } from "@nerdlms/backend/assessment/assignment-repository.ts";
-import { findAllCourses } from "@nerdlms/backend/courses/courses-repository.ts";
-import { pedidosPendentes } from "@nerdlms/backend/assessment/retake-repository.ts";
-import { filaDeEficaciaUseCase } from "@nerdlms/backend/assessment/effectiveness-use-case.ts";
-import { prazoEmPalavras } from "@nerdlms/core/assessment/eficacia.ts";
+import { findPendingReviews } from "@wagurilms/backend/assessment/manual-grade-repository.ts";
+import { findUngradedSubmissions } from "@wagurilms/backend/assessment/assignment-repository.ts";
+import { findAllCourses } from "@wagurilms/backend/courses/courses-repository.ts";
+import { pedidosPendentes } from "@wagurilms/backend/assessment/retake-repository.ts";
+import { filaDeEficaciaUseCase } from "@wagurilms/backend/assessment/effectiveness-use-case.ts";
+import { prazoEmPalavras } from "@wagurilms/core/assessment/eficacia.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { Breadcrumb } from "@/components/breadcrumb.tsx";

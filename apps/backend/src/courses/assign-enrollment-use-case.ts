@@ -1,8 +1,8 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   canAssignEnrollment,
   ENROLLMENT_REFUSAL_MESSAGE,
-} from "@nerdlms/core/courses/enrollment-rules.ts";
+} from "@wagurilms/core/courses/enrollment-rules.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { notify } from "../notifications/notify.ts";

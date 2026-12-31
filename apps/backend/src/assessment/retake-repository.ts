@@ -1,4 +1,4 @@
-import type { StatusPedido } from "@nerdlms/core/assessment/retake.ts";
+import type { StatusPedido } from "@wagurilms/core/assessment/retake.ts";
 
 import { query } from "../db/pool.ts";
 

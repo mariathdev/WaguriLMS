@@ -1,4 +1,4 @@
-import { isCompleted, isPassed, type LessonStatus } from "@nerdlms/core/scorm/runtime.ts";
+import { isCompleted, isPassed, type LessonStatus } from "@wagurilms/core/scorm/runtime.ts";
 import {
   isCompleted2004,
   isPassed2004,
@@ -6,15 +6,15 @@ import {
   type ExitMode,
   type Scorm2004State,
   type SuccessStatus,
-} from "@nerdlms/core/scorm/runtime-2004.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { findLessonCourse } from "@nerdlms/backend/courses/material-repository.ts";
-import { setManualCompletion } from "@nerdlms/backend/courses/progress-repository.ts";
+} from "@wagurilms/core/scorm/runtime-2004.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { findLessonCourse } from "@wagurilms/backend/courses/material-repository.ts";
+import { setManualCompletion } from "@wagurilms/backend/courses/progress-repository.ts";
 import {
   findPackageByLesson,
   save2004Tracking,
   saveTracking,
-} from "@nerdlms/backend/scorm/scorm-repository.ts";
+} from "@wagurilms/backend/scorm/scorm-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

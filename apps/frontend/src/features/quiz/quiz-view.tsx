@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { NOTA_MAXIMA, NOTA_MINIMA, notaFormatada } from "@nerdlms/core/assessment/retake.ts";
+import { NOTA_MAXIMA, NOTA_MINIMA, notaFormatada } from "@wagurilms/core/assessment/retake.ts";
 import { PedidoDeReteste } from "./retake-request.tsx";
 import Link from "next/link";
 import { Award, CircleCheckBig, Clock, Send } from "lucide-react";

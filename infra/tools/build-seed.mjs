@@ -16,8 +16,8 @@ import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-import { hashPassword } from "@nerdlms/core/auth/password.ts";
-import { isLessonCompleted } from "@nerdlms/core/courses/progress.ts";
+import { hashPassword } from "@wagurilms/core/auth/password.ts";
+import { isLessonCompleted } from "@wagurilms/core/courses/progress.ts";
 import {
   allCourses,
   allEnrollments,

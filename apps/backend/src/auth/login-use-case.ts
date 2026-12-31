@@ -1,5 +1,5 @@
-import { authenticate, LOGIN_FAILURE_MESSAGE, type SessionUser } from "@nerdlms/core/auth/login.ts";
-import { validateLoginInput } from "@nerdlms/core/validation/login.ts";
+import { authenticate, LOGIN_FAILURE_MESSAGE, type SessionUser } from "@wagurilms/core/auth/login.ts";
+import { validateLoginInput } from "@wagurilms/core/validation/login.ts";
 
 import { findAccountByIdentifier, touchLastAccess } from "./users-repository.ts";
 import { createSession, recentFailures, recordLoginAttempt } from "./sessions-repository.ts";

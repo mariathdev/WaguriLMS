@@ -2,8 +2,8 @@ import {
   inviteUserUseCase,
   setUserStatusUseCase,
   updateUserUseCase,
-} from "@nerdlms/backend/auth/user-admin-use-case.ts";
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+} from "@wagurilms/backend/auth/user-admin-use-case.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

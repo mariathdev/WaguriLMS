@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Captions, Maximize, Pause, PictureInPicture2, Play, Volume2 } from "lucide-react";
 
-import { formatClock } from "@nerdlms/core/courses/lesson.ts";
+import { formatClock } from "@wagurilms/core/courses/lesson.ts";
 
 /** Velocidades oferecidas, na ordem em que o botão cicla. */
 const RATES = [1, 1.25, 1.5, 1.75, 2, 0.75] as const;

@@ -1,10 +1,10 @@
 import "server-only";
 
-import { findEvents, findNotifications } from "@nerdlms/backend/courses/agenda-repository.ts";
-import { findTracks } from "@nerdlms/backend/courses/tracks-repository.ts";
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
+import { findEvents, findNotifications } from "@wagurilms/backend/courses/agenda-repository.ts";
+import { findTracks } from "@wagurilms/backend/courses/tracks-repository.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
 import { requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { trackView, visibleTracks, type TrackView } from "@nerdlms/core/courses/tracks.ts";
+import { trackView, visibleTracks, type TrackView } from "@wagurilms/core/courses/tracks.ts";
 import {
   BADGES,
   REWARDS,
@@ -17,7 +17,7 @@ import {
   type Earnings,
   type Level,
   type Reward,
-} from "@nerdlms/core/courses/gamification.ts";
+} from "@wagurilms/core/courses/gamification.ts";
 import {
   monthGrid,
   sortNotifications,
@@ -26,9 +26,9 @@ import {
   type CalendarDay,
   type CalendarEvent,
   type Notification,
-} from "@nerdlms/core/courses/calendar.ts";
-import { recommend, type Recommendation } from "@nerdlms/core/courses/recommendations.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
+} from "@wagurilms/core/courses/calendar.ts";
+import { recommend, type Recommendation } from "@wagurilms/core/courses/recommendations.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Camada de dados das telas de engajamento do aluno.

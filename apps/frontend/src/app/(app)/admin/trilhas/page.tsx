@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { matrizUseCase } from "@nerdlms/backend/courses/tracks-use-case.ts";
-import { findAllCourses } from "@nerdlms/backend/courses/courses-repository.ts";
+import { matrizUseCase } from "@wagurilms/backend/courses/tracks-use-case.ts";
+import { findAllCourses } from "@wagurilms/backend/courses/courses-repository.ts";
 
 import { AppShell } from "@/features/app-shell/app-shell.tsx";
 import { Breadcrumb } from "@/components/breadcrumb.tsx";

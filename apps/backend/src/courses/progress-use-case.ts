@@ -1,6 +1,6 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { decideProgress } from "@nerdlms/core/courses/progress-update.ts";
-import { avancoPossivel, podeConcluirVideo } from "@nerdlms/core/courses/watch-guard.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { decideProgress } from "@wagurilms/core/courses/progress-update.ts";
+import { avancoPossivel, podeConcluirVideo } from "@wagurilms/core/courses/watch-guard.ts";
 
 import {
   addSecondsOnPage,
@@ -9,7 +9,7 @@ import {
   saveProgress,
   setManualCompletion,
 } from "./progress-repository.ts";
-import { canCompleteContent } from "@nerdlms/core/courses/content.ts";
+import { canCompleteContent } from "@wagurilms/core/courses/content.ts";
 import { evaluateBadges } from "../badges/badge-use-case.ts";
 import { grantCompetenciesForCourse } from "../competencies/competency-use-case.ts";
 import { isCourseComplete } from "./progress-repository.ts";

@@ -1,9 +1,9 @@
-import { recordAudit } from "@nerdlms/backend/audit/audit-repository.ts";
-import { fechar } from "@nerdlms/backend/crypto/secret-box.ts";
-import { replaceGroupRoles, upsertDirectory } from "@nerdlms/backend/ldap/ldap-repository.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { directoryPreset } from "@nerdlms/core/ldap/directory.ts";
-import type { GroupRole, Role } from "@nerdlms/core/ldap/mapping.ts";
+import { recordAudit } from "@wagurilms/backend/audit/audit-repository.ts";
+import { fechar } from "@wagurilms/backend/crypto/secret-box.ts";
+import { replaceGroupRoles, upsertDirectory } from "@wagurilms/backend/ldap/ldap-repository.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { directoryPreset } from "@wagurilms/core/ldap/directory.ts";
+import type { GroupRole, Role } from "@wagurilms/core/ldap/mapping.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { readJsonObject } from "@/lib/request-body.ts";

@@ -1,5 +1,5 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { featureDefinition } from "@nerdlms/core/tenancy/features.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { featureDefinition } from "@wagurilms/core/tenancy/features.ts";
 
 import { setTenantFeature } from "./features-repository.ts";
 import { updateTenantBranding } from "./tenants-repository.ts";

@@ -1,4 +1,4 @@
-import type { TenantContext } from "@nerdlms/core/auth/login.ts";
+import type { TenantContext } from "@wagurilms/core/auth/login.ts";
 
 import { query } from "../db/pool.ts";
 

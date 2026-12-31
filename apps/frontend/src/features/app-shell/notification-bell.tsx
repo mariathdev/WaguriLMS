@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { Award, Bell, Megaphone } from "lucide-react";
 
-import type { Notification } from "@nerdlms/core/courses/calendar.ts";
+import type { Notification } from "@wagurilms/core/courses/calendar.ts";
 
 const ICON = {
   announcement: Megaphone,

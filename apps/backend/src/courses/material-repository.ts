@@ -1,5 +1,5 @@
 import { query } from "../db/pool.ts";
-import type { LessonMaterial } from "@nerdlms/core/courses/types.ts";
+import type { LessonMaterial } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Materiais de apoio da aula — F1-04.

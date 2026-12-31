@@ -1,6 +1,6 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { validateMetadata } from "@nerdlms/core/courses/metadata.ts";
-import type { CourseLevel, CourseVisibility } from "@nerdlms/core/courses/types.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { validateMetadata } from "@wagurilms/core/courses/metadata.ts";
+import type { CourseLevel, CourseVisibility } from "@wagurilms/core/courses/types.ts";
 
 import { resolveTags, setCourseTags } from "./category-repository.ts";
 import { authorizeCourse } from "./course-editor-use-case.ts";

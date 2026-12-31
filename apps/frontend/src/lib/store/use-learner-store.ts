@@ -5,10 +5,10 @@ import { useSyncExternalStore } from "react";
 // Módulo em JS puro, compartilhado com o protótipo (ver DEC-031). Os tipos vêm
 // do JSDoc do próprio arquivo, com `checkJs` — não é mais preciso suprimir nada.
 //
-// A store mora em `@nerdlms/core`; este arquivo é o que a liga ao React, e por
+// A store mora em `@wagurilms/core`; este arquivo é o que a liga ao React, e por
 // isso ficou no app: `useSyncExternalStore` é React, e o pacote de domínio não
 // conhece framework.
-import { learnerStore } from "@nerdlms/core/store/learner-store.js";
+import { learnerStore } from "@wagurilms/core/store/learner-store.js";
 
 /**
  * Liga o React à mesma store que o protótipo usa.

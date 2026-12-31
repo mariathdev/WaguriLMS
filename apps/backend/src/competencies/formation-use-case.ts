@@ -1,5 +1,5 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
-import { courseGrade, meetsCertificateGrade } from "@nerdlms/core/assessment/gradebook.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
+import { courseGrade, meetsCertificateGrade } from "@wagurilms/core/assessment/gradebook.ts";
 import {
   cadeiaDoPlano,
   exigenciasEfetivas,
@@ -10,7 +10,7 @@ import {
   type FormacaoDaPessoa,
   type PlanoHerdavel,
   type ResumoDoCargo,
-} from "@nerdlms/core/competencies/plano-de-formacao.ts";
+} from "@wagurilms/core/competencies/plano-de-formacao.ts";
 
 import { notasDasMatriculas } from "../assessment/effectiveness-repository.ts";
 import { recordAudit } from "../audit/audit-repository.ts";
@@ -28,7 +28,7 @@ import {
   type PlanoDeCargo,
 } from "./formation-repository.ts";
 
-import { LIMITE_DE_NOME, textoDeEntrada } from "@nerdlms/core/validation/texto.ts";
+import { LIMITE_DE_NOME, textoDeEntrada } from "@wagurilms/core/validation/texto.ts";
 /**
  * "O que forma um Analista de Desenvolvimento PLENO, e quem já está formado?"
  *

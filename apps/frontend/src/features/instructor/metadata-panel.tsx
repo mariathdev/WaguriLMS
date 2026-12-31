@@ -3,8 +3,8 @@
 import { useId, useState } from "react";
 import { Check, Tag as TagIcon } from "lucide-react";
 
-import { LEVEL_LABEL } from "@nerdlms/core/courses/metadata.ts";
-import type { Course, CourseLevel } from "@nerdlms/core/courses/types.ts";
+import { LEVEL_LABEL } from "@wagurilms/core/courses/metadata.ts";
+import type { Course, CourseLevel } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Metadados do curso — F2-03.

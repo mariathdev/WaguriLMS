@@ -2,9 +2,9 @@ import {
   deleteMaterial,
   findLessonCourse,
   insertMaterial,
-} from "@nerdlms/backend/courses/material-repository.ts";
-import { authorizeCourse } from "@nerdlms/backend/courses/course-editor-use-case.ts";
-import { removeObject } from "@nerdlms/backend/storage/object-storage.ts";
+} from "@wagurilms/backend/courses/material-repository.ts";
+import { authorizeCourse } from "@wagurilms/backend/courses/course-editor-use-case.ts";
+import { removeObject } from "@wagurilms/backend/storage/object-storage.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

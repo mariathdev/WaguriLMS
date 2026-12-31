@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Download, ExternalLink, FileText } from "lucide-react";
 
-import { KIND_LABEL, readingProgress, type ContentKind } from "@nerdlms/core/courses/content.ts";
+import { KIND_LABEL, readingProgress, type ContentKind } from "@wagurilms/core/courses/content.ts";
 
 /**
  * Aula de documento — o curso que se lê.

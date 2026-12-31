@@ -1,5 +1,5 @@
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
 import { query } from "../db/pool.ts";
 

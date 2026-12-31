@@ -1,5 +1,5 @@
-import { NOTIFICATION_CATALOG } from "@nerdlms/core/notifications/events.ts";
-import { saveEmailTemplate, savePreference } from "@nerdlms/backend/notifications/preferences-repository.ts";
+import { NOTIFICATION_CATALOG } from "@wagurilms/core/notifications/events.ts";
+import { saveEmailTemplate, savePreference } from "@wagurilms/backend/notifications/preferences-repository.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { readJsonObject } from "@/lib/request-body.ts";

@@ -1,10 +1,10 @@
-import type { LessonStatus, ScormState } from "@nerdlms/core/scorm/runtime.ts";
+import type { LessonStatus, ScormState } from "@wagurilms/core/scorm/runtime.ts";
 import type {
   CompletionStatus,
   ExitMode,
   Scorm2004State,
   SuccessStatus,
-} from "@nerdlms/core/scorm/runtime-2004.ts";
+} from "@wagurilms/core/scorm/runtime-2004.ts";
 
 import { query } from "../db/pool.ts";
 

@@ -2,7 +2,7 @@ import "server-only";
 
 import { notFound } from "next/navigation";
 
-import { findTenantFeatures } from "@nerdlms/backend/tenancy/features-repository.ts";
+import { findTenantFeatures } from "@wagurilms/backend/tenancy/features-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 

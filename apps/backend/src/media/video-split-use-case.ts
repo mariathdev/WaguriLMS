@@ -6,7 +6,7 @@ import {
   TETO_DA_AULA_SEGUNDOS,
   nomeDaParte,
   planoDeCorte,
-} from "@nerdlms/core/courses/cortes-do-video.ts";
+} from "@wagurilms/core/courses/cortes-do-video.ts";
 
 import { baixarObjeto, buildKey, putObject, removeObject } from "../storage/object-storage.ts";
 import { duracaoDoVideo, extrairTrecho, quadrosChave, temFfmpeg } from "./ffmpeg.ts";

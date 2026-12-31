@@ -2,8 +2,8 @@ import "server-only";
 
 import { headers } from "next/headers";
 
-import type { TenantContext } from "@nerdlms/core/auth/login.ts";
-import { findTenantByDomain, findTenantBySlug } from "@nerdlms/backend/tenancy/tenants-repository.ts";
+import type { TenantContext } from "@wagurilms/core/auth/login.ts";
+import { findTenantByDomain, findTenantBySlug } from "@wagurilms/backend/tenancy/tenants-repository.ts";
 
 /**
  * O tenant de uma requisição SEM sessão.

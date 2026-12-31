@@ -1,6 +1,6 @@
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 
-import { isValidKeyFormat } from "@nerdlms/core/api/keys.ts";
+import { isValidKeyFormat } from "@wagurilms/core/api/keys.ts";
 
 import { query } from "../db/pool.ts";
 

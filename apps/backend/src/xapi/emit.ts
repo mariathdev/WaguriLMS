@@ -1,4 +1,4 @@
-import { buildStatement, validateStatement, type VerbKey } from "@nerdlms/core/xapi/statement.ts";
+import { buildStatement, validateStatement, type VerbKey } from "@wagurilms/core/xapi/statement.ts";
 
 import { storeStatement } from "./lrs-repository.ts";
 import { query } from "../db/pool.ts";

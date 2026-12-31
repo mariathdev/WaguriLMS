@@ -4,8 +4,8 @@ import {
   providerPreset,
   resolveEndpoint,
   type ProviderPreset,
-} from "@nerdlms/core/sso/providers.ts";
-import { OIDC_STATE_TTL_SECONDS } from "@nerdlms/core/sso/oidc.ts";
+} from "@wagurilms/core/sso/providers.ts";
+import { OIDC_STATE_TTL_SECONDS } from "@wagurilms/core/sso/oidc.ts";
 
 import { query } from "../db/pool.ts";
 

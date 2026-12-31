@@ -6,12 +6,12 @@ import {
   resolveActor,
   storeStatement,
   voidStatement,
-} from "@nerdlms/backend/xapi/lrs-repository.ts";
+} from "@wagurilms/backend/xapi/lrs-repository.ts";
 import {
   VALIDATION_MESSAGE,
   VERBS,
   validateStatement,
-} from "@nerdlms/core/xapi/statement.ts";
+} from "@wagurilms/core/xapi/statement.ts";
 
 import { apiError, requireApiKey } from "@/lib/api-auth.ts";
 import { autenticarCmi5, registrarDoCmi5 } from "@/lib/cmi5-statements.ts";

@@ -1,6 +1,6 @@
 import { cookies, headers } from "next/headers";
 
-import { ldapLoginUseCase } from "@nerdlms/backend/ldap/ldap-use-case.ts";
+import { ldapLoginUseCase } from "@wagurilms/backend/ldap/ldap-use-case.ts";
 
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

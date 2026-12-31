@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { GraduationCap } from "lucide-react";
 
-import type { Course } from "@nerdlms/core/courses/types.ts";
+import type { Course } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Atribuir um curso à equipe — F1-03.

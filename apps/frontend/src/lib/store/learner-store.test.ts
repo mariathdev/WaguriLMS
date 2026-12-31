@@ -1,8 +1,8 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
 
-import { COMPLETION_THRESHOLD, createStore, isComplete, percentOf } from "@nerdlms/core/store/learner-store.js";
-import { COMPLETION_THRESHOLD as DOMAIN_THRESHOLD, courseProgress, isLessonCompleted } from "@nerdlms/core/courses/progress.ts";
+import { COMPLETION_THRESHOLD, createStore, isComplete, percentOf } from "@wagurilms/core/store/learner-store.js";
+import { COMPLETION_THRESHOLD as DOMAIN_THRESHOLD, courseProgress, isLessonCompleted } from "@wagurilms/core/courses/progress.ts";
 import { courses, enrollments } from "../../mocks/data.ts";
 
 describe("A store não pode divergir das regras de domínio", () => {

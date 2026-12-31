@@ -3,17 +3,17 @@ import {
   guidToString,
   texto,
   textos,
-} from "@nerdlms/core/ldap/attributes.ts";
-import { buildBindDn, type DirectoryKind } from "@nerdlms/core/ldap/directory.ts";
-import { pessoaPorIdentificador } from "@nerdlms/core/ldap/filter.ts";
-import { resolverPapel, type Role } from "@nerdlms/core/ldap/mapping.ts";
+} from "@wagurilms/core/ldap/attributes.ts";
+import { buildBindDn, type DirectoryKind } from "@wagurilms/core/ldap/directory.ts";
+import { pessoaPorIdentificador } from "@wagurilms/core/ldap/filter.ts";
+import { resolverPapel, type Role } from "@wagurilms/core/ldap/mapping.ts";
 import {
   MOTIVO,
   mensagemDoMotivo,
   SCOPE,
   type SearchEntry,
-} from "@nerdlms/core/ldap/protocol.ts";
-import { decideLink } from "@nerdlms/core/sso/linking.ts";
+} from "@wagurilms/core/ldap/protocol.ts";
+import { decideLink } from "@wagurilms/core/sso/linking.ts";
 
 import { recordAudit } from "../audit/audit-repository.ts";
 import { createSession, recentFailures, recordLoginAttempt } from "../auth/sessions-repository.ts";

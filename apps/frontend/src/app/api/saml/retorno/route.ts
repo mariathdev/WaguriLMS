@@ -1,6 +1,6 @@
 import { cookies, headers } from "next/headers";
 
-import { completeSamlLogin } from "@nerdlms/backend/saml/saml-use-case.ts";
+import { completeSamlLogin } from "@wagurilms/backend/saml/saml-use-case.ts";
 
 import { SESSION_COOKIE } from "@/lib/session-cookie.ts";
 import { publicOrigin } from "@/lib/sso-redirect.ts";

@@ -1,11 +1,11 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
 import {
   awardStatus,
   badgesToAward,
   expiryOf,
   isValidBadgeCode,
   type BadgeDefinition,
-} from "@nerdlms/core/badges/criteria.ts";
+} from "@wagurilms/core/badges/criteria.ts";
 
 import {
   awardBadge,

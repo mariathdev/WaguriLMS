@@ -1,6 +1,6 @@
 import "server-only";
 
-import { enabledProviders } from "@nerdlms/backend/sso/sso-repository.ts";
+import { enabledProviders } from "@wagurilms/backend/sso/sso-repository.ts";
 
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
 import type { SsoOption } from "./sso-buttons.tsx";

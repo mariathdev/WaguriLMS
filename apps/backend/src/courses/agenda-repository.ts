@@ -1,4 +1,4 @@
-import type { CalendarEvent, Notification } from "@nerdlms/core/courses/calendar.ts";
+import type { CalendarEvent, Notification } from "@wagurilms/core/courses/calendar.ts";
 
 import { query } from "../db/pool.ts";
 

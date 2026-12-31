@@ -1,4 +1,4 @@
-import { findNotifications } from "@nerdlms/backend/courses/agenda-repository.ts";
+import { findNotifications } from "@wagurilms/backend/courses/agenda-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 

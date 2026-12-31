@@ -5,7 +5,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { BookOpen, PlayCircle, Search, X } from "lucide-react";
 
-import type { SearchHit } from "@nerdlms/core/courses/search.ts";
+import type { SearchHit } from "@wagurilms/core/courses/search.ts";
 
 /**
  * Busca do topo.

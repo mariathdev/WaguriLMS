@@ -16,12 +16,12 @@ import {
   greeting,
   resumePoint,
   type ProgressSummary,
-} from "@nerdlms/core/courses/progress.ts";
+} from "@wagurilms/core/courses/progress.ts";
 import {
   ROTULO_CURTO_DO_ESTADO,
   type EstadoDoCurso,
-} from "@nerdlms/core/courses/completion.ts";
-import type { Course, Enrollment, Student } from "@nerdlms/core/courses/types.ts";
+} from "@wagurilms/core/courses/completion.ts";
+import type { Course, Enrollment, Student } from "@wagurilms/core/courses/types.ts";
 
 import "./dashboard.css";
 

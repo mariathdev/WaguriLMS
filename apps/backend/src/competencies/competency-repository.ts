@@ -1,4 +1,4 @@
-import type { Evidence } from "@nerdlms/core/competencies/proficiency.ts";
+import type { Evidence } from "@wagurilms/core/competencies/proficiency.ts";
 
 import { query, withTransaction } from "../db/pool.ts";
 

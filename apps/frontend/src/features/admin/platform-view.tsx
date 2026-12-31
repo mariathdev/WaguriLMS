@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import { Check, Palette, ToggleLeft } from "lucide-react";
 
-import type { FeatureDefinition } from "@nerdlms/core/tenancy/features.ts";
+import type { FeatureDefinition } from "@wagurilms/core/tenancy/features.ts";
 
 import "./platform.css";
 

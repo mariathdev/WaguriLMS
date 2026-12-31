@@ -1,6 +1,6 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { parseTable } from "@nerdlms/core/imports/csv-parse.ts";
-import { planImport, type PlanoDeImportacao } from "@nerdlms/core/imports/users-import.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { parseTable } from "@wagurilms/core/imports/csv-parse.ts";
+import { planImport, type PlanoDeImportacao } from "@wagurilms/core/imports/users-import.ts";
 
 import { inviteUser } from "../auth/user-admin-repository.ts";
 import { findAllUsers } from "../courses/users-directory.ts";

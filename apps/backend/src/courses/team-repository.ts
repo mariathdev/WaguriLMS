@@ -1,4 +1,4 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
 
 import { query } from "../db/pool.ts";
 

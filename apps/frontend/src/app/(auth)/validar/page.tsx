@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BadgeCheck, CircleAlert, Clock, GraduationCap } from "lucide-react";
 
-import { verifyCertificateUseCase } from "@nerdlms/backend/reports/certificate-use-case.ts";
-import { formatDuration } from "@nerdlms/core/courses/progress.ts";
+import { verifyCertificateUseCase } from "@wagurilms/backend/reports/certificate-use-case.ts";
+import { formatDuration } from "@wagurilms/core/courses/progress.ts";
 
 import "@/styles/status-page.css";
 import "./validar.css";

@@ -57,14 +57,14 @@ jobs:
       # passo seguinte, e por isso este roda antes com os portões offline.
       - name: Testes e portões offline
         run: |
-          npm run test --workspace @nerdlms/core
-          npm run test --workspace @nerdlms/backend
-          npm run test --workspace @nerdlms/frontend
-          npm run test:a11y --workspace @nerdlms/frontend
-          npm run preview --workspace @nerdlms/frontend
-          npm run quality --workspace @nerdlms/frontend
-          npm run check:imports --workspace @nerdlms/frontend
-          npm run check:hydration --workspace @nerdlms/frontend
+          npm run test --workspace @wagurilms/core
+          npm run test --workspace @wagurilms/backend
+          npm run test --workspace @wagurilms/frontend
+          npm run test:a11y --workspace @wagurilms/frontend
+          npm run preview --workspace @wagurilms/frontend
+          npm run quality --workspace @wagurilms/frontend
+          npm run check:imports --workspace @wagurilms/frontend
+          npm run check:hydration --workspace @wagurilms/frontend
           npm run check:sql
           npm run check:encoding
           npm run check:layers

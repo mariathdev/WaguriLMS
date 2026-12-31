@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CircleCheckBig, CircleX, RotateCcw, Sparkles } from "lucide-react";
 
-import { INTERACTIVE_LABEL, type InteractiveKind } from "@nerdlms/core/interactive/interactive.ts";
+import { INTERACTIVE_LABEL, type InteractiveKind } from "@wagurilms/core/interactive/interactive.ts";
 
 import "./interactive-player.css";
 

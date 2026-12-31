@@ -1,7 +1,7 @@
 import { Users } from "lucide-react";
 
 import { InviteForm, StatusToggle } from "./user-actions.tsx";
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 import type { UsersPageData } from "./data.ts";
 
 import "@/features/studio/studio.css";

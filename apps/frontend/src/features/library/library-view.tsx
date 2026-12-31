@@ -19,7 +19,7 @@ import {
   temasDaBiblioteca,
   type ItemDaBiblioteca,
   type TipoDeConteudo,
-} from "@nerdlms/core/courses/biblioteca.ts";
+} from "@wagurilms/core/courses/biblioteca.ts";
 
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 

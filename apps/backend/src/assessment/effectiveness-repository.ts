@@ -1,5 +1,5 @@
-import type { GradeEntry } from "@nerdlms/core/assessment/gradebook.ts";
-import type { Veredito } from "@nerdlms/core/assessment/eficacia.ts";
+import type { GradeEntry } from "@wagurilms/core/assessment/gradebook.ts";
+import type { Veredito } from "@wagurilms/core/assessment/eficacia.ts";
 
 import { query } from "../db/pool.ts";
 

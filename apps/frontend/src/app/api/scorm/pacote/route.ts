@@ -1,7 +1,7 @@
-import { publicarPacoteScorm } from "@nerdlms/backend/scorm/scorm-upload.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { findCourseOwnership } from "@nerdlms/backend/courses/course-editor-repository.ts";
-import { findLessonCourse } from "@nerdlms/backend/courses/material-repository.ts";
+import { publicarPacoteScorm } from "@wagurilms/backend/scorm/scorm-upload.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { findCourseOwnership } from "@wagurilms/backend/courses/course-editor-repository.ts";
+import { findLessonCourse } from "@wagurilms/backend/courses/material-repository.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

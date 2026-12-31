@@ -1,6 +1,6 @@
 import { headers } from "next/headers";
 
-import { startSsoLogin } from "@nerdlms/backend/sso/sso-use-case.ts";
+import { startSsoLogin } from "@wagurilms/backend/sso/sso-use-case.ts";
 
 import { tenantOfRequest } from "@/lib/tenant-request.ts";
 import { publicOrigin, ssoRedirectUri } from "@/lib/sso-redirect.ts";

@@ -1,4 +1,4 @@
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 
 import { query } from "../db/pool.ts";
 import { anonymizeActorStatements } from "../xapi/lrs-repository.ts";

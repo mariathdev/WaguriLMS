@@ -5,7 +5,7 @@ import { tenantOfRequest } from "@/lib/tenant-request.ts";
 import {
   confirmResetUseCase,
   requestResetUseCase,
-} from "@nerdlms/backend/auth/password-reset-use-case.ts";
+} from "@wagurilms/backend/auth/password-reset-use-case.ts";
 
 /**
  * POST /api/auth/recuperar — pede o link de redefinição.

@@ -4,7 +4,7 @@ import {
   listBadges,
   revokeAwardUseCase,
   toggleBadgeUseCase,
-} from "@nerdlms/backend/badges/badge-use-case.ts";
+} from "@wagurilms/backend/badges/badge-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

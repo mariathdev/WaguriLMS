@@ -1,10 +1,10 @@
-import { type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { parseTable } from "@nerdlms/core/imports/csv-parse.ts";
+import { type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { parseTable } from "@wagurilms/core/imports/csv-parse.ts";
 import {
   planQuestionsImport,
   type PlanoQuestoes,
-} from "@nerdlms/core/imports/questions-import.ts";
-import { planQtiImport } from "@nerdlms/core/imports/qti-import.ts";
+} from "@wagurilms/core/imports/questions-import.ts";
+import { planQtiImport } from "@wagurilms/core/imports/qti-import.ts";
 
 import { createQuestion } from "../assessment/question-repository.ts";
 import { recordAudit } from "../audit/audit-repository.ts";

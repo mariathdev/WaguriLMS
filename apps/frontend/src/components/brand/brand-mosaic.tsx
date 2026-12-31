@@ -1,12 +1,12 @@
 /**
  * O grafismo da marca, em SVG: traçado de circuito.
  *
- * A geometria vem de `@nerdlms/core/brand/mosaic.ts` e é compartilhada com o
+ * A geometria vem de `@wagurilms/core/brand/mosaic.ts` e é compartilhada com o
  * gerador do protótipo e com o certificado em PDF — as três superfícies
  * desenham o mesmo grafismo por construção, não por coincidência.
  */
 
-import { MOSAIC_SHAPES, type MosaicVariant } from "@nerdlms/core/brand/mosaic.ts";
+import { MOSAIC_SHAPES, type MosaicVariant } from "@wagurilms/core/brand/mosaic.ts";
 
 interface BrandMosaicProps {
   variant: MosaicVariant;

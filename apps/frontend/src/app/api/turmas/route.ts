@@ -2,7 +2,7 @@ import {
   assignClassUseCase,
   classStatusUseCase,
   createClassUseCase,
-} from "@nerdlms/backend/courses/class-use-case.ts";
+} from "@wagurilms/backend/courses/class-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

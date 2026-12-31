@@ -1,9 +1,9 @@
-import { can } from "@nerdlms/core/auth/permissions.ts";
-import { importarH5p } from "@nerdlms/core/h5p/h5p-import.ts";
-import { readZip } from "@nerdlms/core/scorm/zip.ts";
-import { findCourseOwnership } from "@nerdlms/backend/courses/course-editor-repository.ts";
-import { findLessonCourse } from "@nerdlms/backend/courses/material-repository.ts";
-import { saveInteractive } from "@nerdlms/backend/interactive/interactive-repository.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
+import { importarH5p } from "@wagurilms/core/h5p/h5p-import.ts";
+import { readZip } from "@wagurilms/core/scorm/zip.ts";
+import { findCourseOwnership } from "@wagurilms/backend/courses/course-editor-repository.ts";
+import { findLessonCourse } from "@wagurilms/backend/courses/material-repository.ts";
+import { saveInteractive } from "@wagurilms/backend/interactive/interactive-repository.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

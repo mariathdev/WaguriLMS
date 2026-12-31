@@ -3,10 +3,10 @@ import {
   renderTemplate,
   type Channels,
   type NotificationKind,
-} from "@nerdlms/core/notifications/events.ts";
+} from "@wagurilms/core/notifications/events.ts";
 
 import { query } from "../db/pool.ts";
-import { isFeatureEnabled } from "@nerdlms/core/tenancy/features.ts";
+import { isFeatureEnabled } from "@wagurilms/core/tenancy/features.ts";
 
 import { findTenantFeatures } from "../tenancy/features-repository.ts";
 import { sendMail } from "./mailer.ts";

@@ -1,21 +1,21 @@
 import "server-only";
 
-import { awardStatus } from "@nerdlms/core/badges/criteria.ts";
-import { findAwardsOf } from "@nerdlms/backend/badges/badge-repository.ts";
+import { awardStatus } from "@wagurilms/core/badges/criteria.ts";
+import { findAwardsOf } from "@wagurilms/backend/badges/badge-repository.ts";
 import {
   findEvidenceOf,
   plansOfUser,
-} from "@nerdlms/backend/competencies/competency-repository.ts";
-import { levelsByCompetency, planProgress } from "@nerdlms/core/competencies/proficiency.ts";
+} from "@wagurilms/backend/competencies/competency-repository.ts";
+import { levelsByCompetency, planProgress } from "@wagurilms/core/competencies/proficiency.ts";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { signatureUpdatedAt } from "@nerdlms/backend/auth/users-repository.ts";
-import { estadoDasProvas } from "@nerdlms/backend/assessment/retake-repository.ts";
-import { cursoConcluido } from "@nerdlms/core/courses/completion.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { signatureUpdatedAt } from "@wagurilms/backend/auth/users-repository.ts";
+import { estadoDasProvas } from "@wagurilms/backend/assessment/retake-repository.ts";
+import { cursoConcluido } from "@wagurilms/core/courses/completion.ts";
 import { requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import { courseDurationSeconds, courseProgress } from "@nerdlms/core/courses/progress.ts";
+import { courseDurationSeconds, courseProgress } from "@wagurilms/core/courses/progress.ts";
 import type { ProfileCertificate, ProfileTotals } from "./profile-view.tsx";
-import type { User } from "@nerdlms/core/courses/types.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
 
 /**
  * Um badge emitido, como o perfil o mostra — F6-01.

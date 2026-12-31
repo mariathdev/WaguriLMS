@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Bell, Check } from "lucide-react";
 
-import { NOTIFICATION_CATALOG, type Channels } from "@nerdlms/core/notifications/events.ts";
+import { NOTIFICATION_CATALOG, type Channels } from "@wagurilms/core/notifications/events.ts";
 
 /**
  * Preferências de notificação — F4-04.

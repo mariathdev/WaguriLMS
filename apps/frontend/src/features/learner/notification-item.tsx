@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Award, Bell, Megaphone } from "lucide-react";
 
-import type { Notification } from "@nerdlms/core/courses/calendar.ts";
+import type { Notification } from "@wagurilms/core/courses/calendar.ts";
 
 /* O ícone é escolhido aqui, não recebido por prop: um componente é uma
    função, e função não atravessa a fronteira servidor→cliente — o React não

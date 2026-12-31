@@ -1,10 +1,10 @@
-import { can, type Actor } from "@nerdlms/core/auth/permissions.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
-import { accessedWithin, lastDays } from "@nerdlms/core/courses/active-users.ts";
-import type { User } from "@nerdlms/core/courses/types.ts";
-import { reportFilename, toCsv, UTF8_BOM } from "@nerdlms/core/reports/csv.ts";
+import { can, type Actor } from "@wagurilms/core/auth/permissions.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
+import { accessedWithin, lastDays } from "@wagurilms/core/courses/active-users.ts";
+import type { User } from "@wagurilms/core/courses/types.ts";
+import { reportFilename, toCsv, UTF8_BOM } from "@wagurilms/core/reports/csv.ts";
 
-import { currentGrades, type GradeEntry } from "@nerdlms/core/assessment/gradebook.ts";
+import { currentGrades, type GradeEntry } from "@wagurilms/core/assessment/gradebook.ts";
 
 import { findAllCourses, findEnrollments } from "../courses/courses-repository.ts";
 import { findGradesForExport } from "./grades-report-repository.ts";

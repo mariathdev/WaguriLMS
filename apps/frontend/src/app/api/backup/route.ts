@@ -3,7 +3,7 @@ import {
   gerarBackup,
   restaurarBackup,
   tamanhoDoBackup,
-} from "@nerdlms/backend/backup/backup-use-case.ts";
+} from "@wagurilms/backend/backup/backup-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid } from "@/lib/request-body.ts";

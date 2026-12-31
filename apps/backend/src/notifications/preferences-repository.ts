@@ -1,4 +1,4 @@
-import type { Channels } from "@nerdlms/core/notifications/events.ts";
+import type { Channels } from "@wagurilms/core/notifications/events.ts";
 
 import { query } from "../db/pool.ts";
 

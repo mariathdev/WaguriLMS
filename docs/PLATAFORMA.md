@@ -342,7 +342,7 @@ for that scenario.
 | CSV | imports users and questions; exports reports |
 
 All written in this repository, with no third-party library. That is a decision,
-not stubbornness: the `@nerdlms/core` package **declares no runtime
+not stubbornness: the `@wagurilms/core` package **declares no runtime
 dependencies**, and it is the `package.json` that proves it, not a promise in a
 README.
 

@@ -1,11 +1,11 @@
-import type { Actor } from "@nerdlms/core/auth/permissions.ts";
+import type { Actor } from "@wagurilms/core/auth/permissions.ts";
 import { evaluateBadges } from "../badges/badge-use-case.ts";
 
 import {
   applyLatePenalty,
   canSubmit,
   SUBMISSION_REFUSAL_MESSAGE,
-} from "@nerdlms/core/assessment/gradebook.ts";
+} from "@wagurilms/core/assessment/gradebook.ts";
 
 import { authorizeCourse } from "../courses/course-editor-use-case.ts";
 import {

@@ -1,4 +1,4 @@
-import type { Comment } from "@nerdlms/core/courses/types.ts";
+import type { Comment } from "@wagurilms/core/courses/types.ts";
 
 import { query } from "../db/pool.ts";
 

@@ -13,12 +13,12 @@ import { Feature } from "@/features/tenant/feature-context.tsx";
 
 import { CommentThread } from "./comment-thread.tsx";
 import { CompleteLessonButton } from "./complete-button.tsx";
-import type { LessonNeighbour, LessonView as LessonViewData } from "@nerdlms/core/courses/lesson.ts";
-import type { Comment, LessonMaterial } from "@nerdlms/core/courses/types.ts";
-import type { Course } from "@nerdlms/core/courses/types.ts";
+import type { LessonNeighbour, LessonView as LessonViewData } from "@wagurilms/core/courses/lesson.ts";
+import type { Comment, LessonMaterial } from "@wagurilms/core/courses/types.ts";
+import type { Course } from "@wagurilms/core/courses/types.ts";
 
 import "./lesson.css";
-import { plural } from "@nerdlms/core/courses/plural.ts";
+import { plural } from "@wagurilms/core/courses/plural.ts";
 
 const LESSON_LABEL = {
   done: "Aula concluída",

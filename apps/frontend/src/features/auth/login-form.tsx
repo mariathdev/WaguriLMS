@@ -4,8 +4,8 @@ import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { AlertCircle, Check, Eye, EyeOff, Info } from "lucide-react";
 
-import { validateLoginInput, type LoginField } from "@nerdlms/core/validation/login.ts";
-import { HOME } from "@nerdlms/core/auth/home.ts";
+import { validateLoginInput, type LoginField } from "@wagurilms/core/validation/login.ts";
+import { HOME } from "@wagurilms/core/auth/home.ts";
 
 type FieldErrors = Partial<Record<LoginField, string>>;
 

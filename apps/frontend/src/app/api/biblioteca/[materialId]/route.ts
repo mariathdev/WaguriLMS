@@ -1,5 +1,5 @@
-import { findDocumentoKey } from "@nerdlms/backend/courses/material-repository.ts";
-import { presignDownload } from "@nerdlms/backend/storage/object-storage.ts";
+import { findDocumentoKey } from "@wagurilms/backend/courses/material-repository.ts";
+import { presignDownload } from "@wagurilms/backend/storage/object-storage.ts";
 
 import { origemDaRequisicao } from "@/lib/origem-da-requisicao.ts";
 import { currentUser } from "@/lib/auth/session.ts";

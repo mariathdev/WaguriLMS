@@ -1,4 +1,4 @@
-import type { GradableQuestion, QuestionKind, QuestionOption } from "@nerdlms/core/assessment/grading.ts";
+import type { GradableQuestion, QuestionKind, QuestionOption } from "@wagurilms/core/assessment/grading.ts";
 
 import { query } from "../db/pool.ts";
 

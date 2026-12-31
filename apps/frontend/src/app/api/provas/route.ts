@@ -2,7 +2,7 @@ import {
   answerQuizUseCase,
   startQuizUseCase,
   submitQuizUseCase,
-} from "@nerdlms/backend/assessment/quiz-use-case.ts";
+} from "@wagurilms/backend/assessment/quiz-use-case.ts";
 
 import { actorOf, currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

@@ -1,6 +1,6 @@
-import { BRANDING_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
-import { findBadgePublic } from "@nerdlms/backend/badges/badge-repository.ts";
-import { badgeSvg } from "@nerdlms/core/badges/open-badges.ts";
+import { BRANDING_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
+import { findBadgePublic } from "@wagurilms/backend/badges/badge-repository.ts";
+import { badgeSvg } from "@wagurilms/core/badges/open-badges.ts";
 
 import { isUuid } from "@/lib/request-body.ts";
 import { tenantOfRequest } from "@/lib/tenant-request.ts";

@@ -21,8 +21,8 @@ const raiz = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 /* Cada camada e o que ela NÃO pode importar. A ordem da lista é a das camadas:
    quem está mais fundo não enxerga quem está acima. */
 const CAMADAS = [
-  { nome: "core", dir: "packages/core/src", proibidos: ["@nerdlms/backend", "@nerdlms/frontend"] },
-  { nome: "backend", dir: "apps/backend/src", proibidos: ["@nerdlms/frontend"] },
+  { nome: "core", dir: "packages/core/src", proibidos: ["@wagurilms/backend", "@wagurilms/frontend"] },
+  { nome: "backend", dir: "apps/backend/src", proibidos: ["@wagurilms/frontend"] },
 ];
 
 /* Além dos pacotes irmãos, o núcleo não pode alcançar o mundo: se ele importa

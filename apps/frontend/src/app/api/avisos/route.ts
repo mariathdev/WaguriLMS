@@ -1,4 +1,4 @@
-import { markNotificationRead } from "@nerdlms/backend/courses/agenda-repository.ts";
+import { markNotificationRead } from "@wagurilms/backend/courses/agenda-repository.ts";
 
 import { currentUser } from "@/lib/auth/session.ts";
 import { isUuid, readJsonObject } from "@/lib/request-body.ts";

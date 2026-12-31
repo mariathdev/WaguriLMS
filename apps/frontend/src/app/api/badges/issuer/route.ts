@@ -1,5 +1,5 @@
-import { findIssuerContact } from "@nerdlms/backend/badges/badge-repository.ts";
-import { openBadgeIssuer } from "@nerdlms/core/badges/open-badges.ts";
+import { findIssuerContact } from "@wagurilms/backend/badges/badge-repository.ts";
+import { openBadgeIssuer } from "@wagurilms/core/badges/open-badges.ts";
 
 import { baseUrlOf } from "@/lib/base-url.ts";
 import { tenantOfRequest } from "@/lib/tenant-request.ts";

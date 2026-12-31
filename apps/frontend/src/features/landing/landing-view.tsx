@@ -3,8 +3,8 @@ import Link from "next/link";
 import { BookOpen, Clock, TrendingUp } from "lucide-react";
 
 import type { tenantOfRequest } from "@/lib/tenant-request.ts";
-import { LANDING_POINTS, type LandingStat } from "@nerdlms/core/landing.ts";
-import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts";
+import { LANDING_POINTS, type LandingStat } from "@wagurilms/core/landing.ts";
+import { BRANDING_PADRAO, NOME_PADRAO } from "@wagurilms/core/tenancy/branding.ts";
 
 import "./landing.css";
 

@@ -1,11 +1,11 @@
 import { headers } from "next/headers";
 
-import { providerPreset } from "@nerdlms/core/sso/providers.ts";
-import { upsertProvider } from "@nerdlms/backend/sso/sso-repository.ts";
-import { clearJwksCache } from "@nerdlms/backend/sso/oidc-client.ts";
-import { recordAudit } from "@nerdlms/backend/audit/audit-repository.ts";
+import { providerPreset } from "@wagurilms/core/sso/providers.ts";
+import { upsertProvider } from "@wagurilms/backend/sso/sso-repository.ts";
+import { clearJwksCache } from "@wagurilms/backend/sso/oidc-client.ts";
+import { recordAudit } from "@wagurilms/backend/audit/audit-repository.ts";
 
-import { can } from "@nerdlms/core/auth/permissions.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
 
 import { readJsonObject } from "@/lib/request-body.ts";
 import { actorOf, currentUser } from "@/lib/auth/session.ts";

@@ -1,7 +1,7 @@
 import { AlertTriangle, CircleCheckBig, Clock, Target } from "lucide-react";
 
-import { levelLabel } from "@nerdlms/core/competencies/proficiency.ts";
-import type { PlanProgress } from "@nerdlms/core/competencies/proficiency.ts";
+import { levelLabel } from "@wagurilms/core/competencies/proficiency.ts";
+import type { PlanProgress } from "@wagurilms/core/competencies/proficiency.ts";
 
 import "./profile-competencies.css";
 

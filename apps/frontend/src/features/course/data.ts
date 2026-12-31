@@ -1,15 +1,15 @@
 import "server-only";
 
-import { findAllCourses, findEnrollments } from "@nerdlms/backend/courses/courses-repository.ts";
-import { findQuizzes } from "@nerdlms/backend/assessment/quiz-repository.ts";
-import { estadoDasProvas } from "@nerdlms/backend/assessment/retake-repository.ts";
-import { acaoDoAluno, aprovado, notaDeDez, type AcaoDoAluno } from "@nerdlms/core/assessment/retake.ts";
-import { estadoDoCurso, type EstadoDoCurso } from "@nerdlms/core/courses/completion.ts";
-import { courseProgress } from "@nerdlms/core/courses/progress.ts";
-import { courseOutline, type CourseOutline } from "@nerdlms/core/courses/outline.ts";
-import { can } from "@nerdlms/core/auth/permissions.ts";
+import { findAllCourses, findEnrollments } from "@wagurilms/backend/courses/courses-repository.ts";
+import { findQuizzes } from "@wagurilms/backend/assessment/quiz-repository.ts";
+import { estadoDasProvas } from "@wagurilms/backend/assessment/retake-repository.ts";
+import { acaoDoAluno, aprovado, notaDeDez, type AcaoDoAluno } from "@wagurilms/core/assessment/retake.ts";
+import { estadoDoCurso, type EstadoDoCurso } from "@wagurilms/core/courses/completion.ts";
+import { courseProgress } from "@wagurilms/core/courses/progress.ts";
+import { courseOutline, type CourseOutline } from "@wagurilms/core/courses/outline.ts";
+import { can } from "@wagurilms/core/auth/permissions.ts";
 import { actorOf, requireUser, toDisplayUser } from "@/lib/auth/session.ts";
-import type { Course, Enrollment, User } from "@nerdlms/core/courses/types.ts";
+import type { Course, Enrollment, User } from "@wagurilms/core/courses/types.ts";
 
 export interface CoursePageData {
   student: User;

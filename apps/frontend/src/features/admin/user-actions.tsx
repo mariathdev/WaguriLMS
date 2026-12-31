@@ -6,7 +6,7 @@ import { useUnitLabel } from "@/features/tenant/tenant-context.tsx";
 import { useState } from "react";
 import { Info, Power, UserPlus } from "lucide-react";
 
-import type { Role } from "@nerdlms/core/auth/permissions.ts";
+import type { Role } from "@wagurilms/core/auth/permissions.ts";
 import { campoObrigatorio } from "@/lib/campo-obrigatorio.ts";
 
 const ROLE_OPTIONS: Array<{ value: Role; label: string }> = [

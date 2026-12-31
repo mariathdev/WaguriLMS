@@ -1,7 +1,7 @@
-import { recordGrade } from "@nerdlms/backend/assessment/assignment-repository.ts";
-import { findEnrollmentId } from "@nerdlms/backend/assessment/enrollment-lookup.ts";
-import { findLink } from "@nerdlms/backend/lti/lti-repository.ts";
-import { isFinalScore } from "@nerdlms/core/lti/claims.ts";
+import { recordGrade } from "@wagurilms/backend/assessment/assignment-repository.ts";
+import { findEnrollmentId } from "@wagurilms/backend/assessment/enrollment-lookup.ts";
+import { findLink } from "@wagurilms/backend/lti/lti-repository.ts";
+import { isFinalScore } from "@wagurilms/core/lti/claims.ts";
 
 import { apiError, requireApiKey } from "@/lib/api-auth.ts";
 import { isUuid } from "@/lib/request-body.ts";
