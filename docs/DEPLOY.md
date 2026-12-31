@@ -54,7 +54,7 @@ the image to GHCR and updates the server.
 **On the server**, once:
 
 ```bash
-git clone https://github.com/mariathdev/NerdLMS.git /opt/nerdlms
+git clone https://github.com/mariathdev/WaguriLMS.git /opt/nerdlms
 cd /opt/nerdlms
 cp infra/.env.example infra/.env   # fill it in, as above
 ```
@@ -100,7 +100,7 @@ pointing the image at the previous tag. No backup restore involved.
 ## B. Compose on the server
 
 ```bash
-git clone https://github.com/mariathdev/NerdLMS.git /opt/nerdlms
+git clone https://github.com/mariathdev/WaguriLMS.git /opt/nerdlms
 cd /opt/nerdlms
 cp infra/.env.example infra/.env    # fill it in
 

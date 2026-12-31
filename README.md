@@ -8,8 +8,8 @@
 clients, each with its own domain, brand and colors, none of them seeing the
 others.
 
-[![CI](https://github.com/mariathdev/NerdLMS/actions/workflows/ci.yml/badge.svg)](https://github.com/mariathdev/NerdLMS/actions/workflows/ci.yml)
-[![Security](https://github.com/mariathdev/NerdLMS/actions/workflows/seguranca.yml/badge.svg)](https://github.com/mariathdev/NerdLMS/actions/workflows/seguranca.yml)
+[![CI](https://github.com/mariathdev/WaguriLMS/actions/workflows/ci.yml/badge.svg)](https://github.com/mariathdev/WaguriLMS/actions/workflows/ci.yml)
+[![Security](https://github.com/mariathdev/WaguriLMS/actions/workflows/seguranca.yml/badge.svg)](https://github.com/mariathdev/WaguriLMS/actions/workflows/seguranca.yml)
 [![License](https://img.shields.io/badge/license-BSL%201.1%20→%20Apache%202.0-7C3AED)](LICENSE.md)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-7C3AED)](.nvmrc)
 
@@ -64,8 +64,8 @@ Here you host it, you own the data, and the brand on screen is yours.
 You need **Node 22+** and **Docker**.
 
 ```bash
-git clone https://github.com/mariathdev/NerdLMS.git
-cd NerdLMS
+git clone https://github.com/mariathdev/WaguriLMS.git
+cd WaguriLMS
 npm ci
 
 cp infra/.env.example infra/.env
@@ -392,8 +392,8 @@ the proxy, like in production.
 ## Contributing
 
 [CONTRIBUTING.md](CONTRIBUTING.md). Defects and proposals in
-[issues](https://github.com/mariathdev/NerdLMS/issues); questions in
-[discussions](https://github.com/mariathdev/NerdLMS/discussions).
+[issues](https://github.com/mariathdev/WaguriLMS/issues); questions in
+[discussions](https://github.com/mariathdev/WaguriLMS/discussions).
 
 ## License
 
