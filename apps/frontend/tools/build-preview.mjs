@@ -13,7 +13,6 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-import { MOSAIC_SHAPES } from "@nerdlms/core/brand/mosaic.ts";
 import { buildCertificate, certificateCode } from "@nerdlms/core/reports/certificate.ts";
 import {
   admin,
@@ -264,23 +263,6 @@ async function buildIconSprite(names) {
   return `<svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">${symbols.join("")}</svg>`;
 }
 
-/* `fill-rule="evenodd"` não é decoração: sem ele o anel fecha e vira disco. */
-function mosaico(variant, className, tone = "cor") {
-  const shape = MOSAIC_SHAPES[variant];
-  /* Trilha é traço, nó é preenchimento: sem repassar `stroke` a trilha some,
-     porque `fill:none` num caminho aberto não desenha nada. Espelha o
-     `BrandMosaic` do app — as duas superfícies desenham o mesmo grafismo. */
-  const paths = shape.paths
-    .map((path) => {
-      const cor = tone === "silhueta" ? "var(--tile-ghost)" : null;
-      return path.stroke
-        ? `<path d="${path.d}" fill="none" stroke="${cor ?? path.stroke}" stroke-width="${path.strokeWidth ?? 2}" stroke-linecap="round" stroke-linejoin="round" />`
-        : `<path d="${path.d}" fill="${cor ?? path.fill}" />`;
-    })
-    .join("");
-  return `<svg class="${className}" viewBox="${shape.viewBox}" preserveAspectRatio="${shape.preserveAspectRatio}" fill-rule="evenodd" aria-hidden="true" focusable="false">${paths}</svg>`;
-}
-
 /** Estado vazio na versão do pacote: onda suave, ícone, título, texto, ação. */
 function emptyState({ icon: iconName, title, text, action, level = 3 }) {
   return `<div class="empty">
@@ -469,7 +451,7 @@ await render(
     { marker: "/* @@LOGIN@@ */", path: "src/features/auth/login.css" },
   ],
   {
-    "@@MOSAIC@@": mosaico("vertical", "brand__waves", "silhueta"),
+    "@@LOGO_BRAND@@": wordmark,
     "@@LOGO@@": wordmarkWhite,
   },
 );
@@ -510,7 +492,6 @@ const featured = rows
 if (!featured?.resume) throw new Error("Seed sem curso em andamento para o hero.");
 
 const continueBlock = `<article class="continue">
-          ${mosaico("layered", "continue__waves", "silhueta")}
           <div class="continue__body">
             <span class="eyebrow">${icon("play")} Continue aprendendo</span>
             <h2 class="continue__title">${esc(featured.course.title)}</h2>
@@ -529,7 +510,7 @@ const continueBlock = `<article class="continue">
               ${progressBar(featured.summary.percent, { onBrand: true })}
             </div>
 
-            <a class="btn btn--primary btn--on-brand" href="/cursos/${esc(featured.course.slug)}">
+            <a class="btn btn--primary" href="/cursos/${esc(featured.course.slug)}">
               Continuar aula ${icon("arrow-right")}
             </a>
           </div>
@@ -572,8 +553,6 @@ const summaryBlock = (() => {
         </aside>`;
 })();
 
-const artClass = ["", " course-card__art--b", " course-card__art--c", " course-card__art--d"];
-const artTile = ["art1", "art2", "art3", "art4"];
 
 /** Card de curso — usado pelo dashboard e pelo catálogo, para não divergirem. */
 /* O nível do título muda com o contexto: no dashboard os cards ficam sob a
@@ -588,8 +567,7 @@ function courseCard({ course, summary, duration, available }, extraAttributes = 
         : `<span class="course-card__chip" data-card-percent>${summary.percent}%</span>`;
 
     return `<${available ? "div" : "a"} class="course-card${available ? " course-card--available" : ""}"${available ? "" : ` href="/cursos/${esc(course.slug)}"`} data-card-course="${esc(course.id)}"${extraAttributes ? ` ${extraAttributes}` : ""}>
-            <div class="course-card__art${artClass[course.artwork]}">
-              ${mosaico(artTile[course.artwork], "", "silhueta")}
+            <div class="course-card__art">
               ${chip}
             </div>
             <div class="course-card__body">
@@ -692,7 +670,7 @@ await render(
     "@@FULLNAME@@": esc(student.fullName),
     "@@ROLE_LABEL@@": "Aluno",
     "@@GREETING@@": `${greeting(PREVIEW_HOUR)}, ${esc(student.firstName)}`,
-    "@@SUBTITLE@@": "Continue de onde parou. Você está a poucas aulas do próximo certificado.",
+    "@@SUBTITLE@@": "Seus cursos e o progresso em cada um.",
     "@@CONTINUE@@": continueBlock,
     "@@SUMMARY@@": summaryBlock,
     "@@COURSES@@": courseCards,
@@ -734,7 +712,7 @@ const heroBlock = `<section class="course-hero">
             </div>
 
             <div class="course-hero__actions">
-              <a class="btn btn--primary btn--on-brand" href="/aulas/${esc(outline.currentLessonId ?? "")}">
+              <a class="btn btn--primary" href="/aulas/${esc(outline.currentLessonId ?? "")}">
                 ${icon("play")} Continuar curso
               </a>
               <button type="button" class="icon-button icon-button--on-brand"
@@ -744,7 +722,6 @@ const heroBlock = `<section class="course-hero">
             <p class="status-text" id="curso-status" role="status"></p>
           </div>
 
-          <div class="course-hero__art" aria-hidden="true">${mosaico("layered", "", "silhueta")}</div>
         </section>`;
 
 const modulesBlock = outline.modules
@@ -1379,7 +1356,6 @@ await render(
     "@@INITIALS@@": esc(initials),
     "@@FULLNAME@@": esc(student.fullName),
     "@@ROLE_LABEL@@": "Aluno",
-    "@@HERO_WAVE@@": mosaico("blob", "profile-hero__wave", "silhueta"),
     "@@PROFILE_BADGES@@": [
       `<span class="badge badge--on-brand">${icon("graduation-cap")} Aluno</span>`,
       `<span class="badge badge--on-brand">${icon("users")} Unidade Sul</span>`,

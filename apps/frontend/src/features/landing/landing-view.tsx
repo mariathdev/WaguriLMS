@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BookOpen, Clock, GraduationCap, TrendingUp } from "lucide-react";
+import { BookOpen, Clock, TrendingUp } from "lucide-react";
 
 import type { tenantOfRequest } from "@/lib/tenant-request.ts";
 import { LANDING_POINTS, type LandingStat } from "@nerdlms/core/landing.ts";
@@ -37,7 +37,7 @@ export function LandingView({ stats, tenant }: { stats: LandingStat[]; tenant: A
       <main className="landing__hero" id="conteudo">
         <div className="landing__copy">
           <h1 className="landing__title">
-            Treinamento da <em>operação</em>, no seu ritmo
+            Sua plataforma de ensino
           </h1>
           <p className="landing__lead">
             Os cursos da organização em um lugar só. A aula retoma de onde você parou, no
@@ -46,9 +46,6 @@ export function LandingView({ stats, tenant }: { stats: LandingStat[]; tenant: A
           <div className="landing__actions">
             <Link className="btn btn--primary" href="/login">
               Começar agora
-            </Link>
-            <Link className="btn btn--secondary" href="#sobre">
-              Saiba mais
             </Link>
           </div>
 
@@ -72,16 +69,6 @@ export function LandingView({ stats, tenant }: { stats: LandingStat[]; tenant: A
           ) : null}
         </div>
 
-        <div className="landing__art" aria-hidden="true">
-          <span className="landing__blob">
-            <GraduationCap />
-            <span>Trilha de aprendizagem</span>
-            <strong>Do primeiro acesso<br />ao certificado</strong>
-            <span className="landing__track"><span /></span>
-          </span>
-          <span className="landing__tile landing__tile--a"><BookOpen />Aulas e materiais</span>
-          <span className="landing__tile landing__tile--b"><TrendingUp />Seu progresso</span>
-        </div>
       </main>
 
       <section className="landing__about" id="sobre" aria-labelledby="sobre-titulo">

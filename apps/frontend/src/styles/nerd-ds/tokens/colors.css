@@ -118,10 +118,10 @@
   --accent-sun:#B4B4BA;
   --accent-sun-subtle:#222226;
   --text-accent-sun:#F4F4F5;
-  --surface-page:#0E0E10;
-  --surface-card:#17171A;
+  --surface-page:#121212;
+  --surface-card:#1E1E1E;
   --surface-raised:#222226;
-  --surface-sunken:#222226;
+  --surface-sunken:#262626;
   --surface-subtle:#131315;
   --surface-brand:#F4F4F5;
   --surface-brand-subtle:#26262B;
@@ -133,7 +133,7 @@
   --text-brand:#F4F4F5;
   --text-on-brand:#1C1C1C;
   --text-on-inverse:#1C1C1C;
-  --border-subtle:#26262B;
+  --border-subtle:#2C2C2C;
   --border-default:#34343A;
   --border-strong:#737378;
   --border-brand:#F4F4F5;

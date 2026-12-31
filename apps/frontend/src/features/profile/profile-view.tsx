@@ -4,7 +4,6 @@ import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import { Award, CircleCheck, Clock, FileText, GraduationCap, TrendingUp, Users } from "lucide-react";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
 import { formatDuration } from "@nerdlms/core/courses/progress.ts";
 import type { Role } from "@nerdlms/core/auth/permissions.ts";
 import type { Course, User } from "@nerdlms/core/courses/types.ts";
@@ -118,7 +117,6 @@ export function ProfileView({
   return (
     <div className="profile">
       <section className="profile-hero">
-        <BrandMosaic variant="blob" className="profile-hero__wave" tone="silhueta" />
 
         <span className="profile-hero__avatar" aria-hidden="true">
           {initialsOf(user.fullName)}
@@ -145,7 +143,7 @@ export function ProfileView({
         <div className="profile-hero__actions">
           <button
             type="button"
-            className="btn btn--primary btn--on-brand"
+            className="btn btn--primary"
             onClick={() => {
               setNotice(null);
               setEditando((atual) => !atual);

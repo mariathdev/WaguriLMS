@@ -46,7 +46,7 @@
   font-size: var(--text-small-size);
   color: var(--text-body);
   background: var(--field-bg);
-  border: 1px solid var(--field-border);
+  border: 1px solid var(--border-default);
   border-radius: var(--radius-input);
   transition: border-color var(--duration-fast) var(--ease-standard),
               box-shadow var(--duration-fast) var(--ease-standard);
@@ -87,8 +87,8 @@
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
   min-height: var(--touch-target);
-  padding: var(--space-3) var(--space-5);
-  font: inherit; font-size: var(--text-small-size); font-weight: var(--weight-semibold);
+  padding: 8px 16px;
+  font: inherit; font-size: var(--text-small-size); font-weight: var(--weight-medium);
   border-radius: var(--radius-button);
   border: 1px solid transparent;
   cursor: pointer;
@@ -139,10 +139,6 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 /* Botão sobre superfície de marca: no claro é o inverso (superfície clara,
    texto azul); no escuro a superfície do hero já é escura, então o inverso
    entregaria 3,4:1 — abaixo de AA. Ali ele volta a ser o primário sólido. */
-.btn--on-brand { background: var(--surface-card); color: var(--brand); }
-.btn--on-brand:hover:not([disabled]) { background: var(--surface-brand-subtle); }
-[data-theme="dark"] .btn--on-brand { background: var(--brand); color: var(--text-on-brand); }
-[data-theme="dark"] .btn--on-brand:hover:not([disabled]) { background: var(--brand-hover); }
 .btn__spinner { width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.4); border-top-color: var(--text-on-brand); border-radius: 50%; animation: spin 700ms linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
@@ -270,7 +266,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 .progress-bar {
   --progress-track: var(--track);
   --progress-fill: var(--fill);
-  height: 8px;
+  height: 5px;
   border-radius: var(--radius-full);
   background: var(--progress-track);
   overflow: hidden;
@@ -292,7 +288,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
 }
-.progress-bar--on-brand { --progress-track: rgba(255, 255, 255, 0.22); --progress-fill: var(--text-on-brand); }
+.progress-bar--on-brand { --progress-track: var(--track); --progress-fill: var(--fill); }
 
 .progress-legend {
   display: flex;
@@ -310,7 +306,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
   background: var(--surface-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-card);
-  box-shadow: var(--shadow-sm);
+  box-shadow: none;
 }
 .card__title {
   margin: 0 0 var(--space-5);
@@ -337,7 +333,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 .badge svg { width: 13px; height: 13px; }
 .badge--neutral { background: var(--surface-sunken); color: var(--text-muted); }
 .badge--success { background: var(--success-surface); color: var(--success-text); }
-.badge--on-brand { background: rgba(255, 255, 255, 0.16); color: var(--text-on-brand); }
+.badge--on-brand { background: var(--surface-sunken); color: var(--text-body); }
 
 /* As três variantes abaixo moravam em `studio.css`, e são usadas fora dele —
    auditoria, usuários, engajamento. Mesmo motivo do botão pequeno: primitivo do
@@ -366,35 +362,35 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
    Rola por gesto, sem barra visível, com encaixe. */
 .tabs {
   display: flex;
-  gap: var(--space-1);
-  border-bottom: 1px solid var(--border-subtle);
+  gap: 8px;
   overflow-x: auto;
   scroll-snap-type: x proximity;
-  overscroll-behavior-x: contain;
   scrollbar-width: none;
+  padding-block: 4px;
 }
 .tabs::-webkit-scrollbar { display: none; }
-.tabs__tab { scroll-snap-align: start; flex: none; }
 .tabs__tab {
-  padding: var(--space-3) var(--space-5);
-  margin-bottom: -1px;
+  scroll-snap-align: start;
+  flex: none;
+  padding: 7px 14px;
   font: inherit;
-  font-size: 14.5px;
-  font-weight: var(--weight-medium);
-  color: var(--text-muted);
-  background: transparent;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-body);
+  background: var(--surface-sunken);
   border: none;
-  border-bottom: 2px solid transparent;
+  border-radius: var(--radius-full);
   cursor: pointer;
   transition: var(--transition-control);
 }
-.tabs__tab:hover { color: var(--text-brand); }
+.tabs__tab:hover { background: var(--surface-brand-subtle); }
 .tabs__tab[aria-selected="true"] {
-  color: var(--text-brand);
-  font-weight: var(--weight-semibold);
-  border-bottom-color: var(--brand);
+  color: var(--text-on-brand);
+  background: var(--brand);
 }
-.tabs__count { margin-left: var(--space-2); color: var(--text-faint); font-weight: var(--weight-medium); }
+.tabs__tab:focus-visible { outline-offset: -2px; }
+.tabs__count { margin-left: 6px; opacity: .8; }
+@media (pointer: coarse) { .tabs__tab { min-height: 44px; } }
 .tabs--full .tabs__tab { flex: 1; }
 
 /* ===== Estado vazio =====
@@ -496,7 +492,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
   font-size: var(--text-small-size);
   color: var(--text-body);
   background: var(--field-bg);
-  border: 1px solid var(--field-border);
+  border: 1px solid var(--border-default);
   border-radius: var(--radius-input);
   cursor: pointer;
   transition: var(--transition-control);
@@ -515,7 +511,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 .course-card:active { transform: translateY(0); }
 
 /* Botões: resposta imediata ao apertar, sem bounce. */
-.btn:hover:not([disabled]) { box-shadow: var(--shadow-sm); }
+.btn:hover:not([disabled]) { box-shadow: none; }
 .btn--primary:hover:not([disabled]) { box-shadow: var(--shadow-brand); }
 
 /* Ícone da seta anda um pouco no hover — reforça a direção da ação. */
@@ -612,7 +608,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
   font-size: 14.5px;
   color: var(--text-title);
   background: var(--field-bg);
-  border: 1px solid var(--field-border);
+  border: 1px solid var(--border-default);
   border-radius: var(--radius-input);
   transition: var(--transition-control);
 }
@@ -641,18 +637,19 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
    segunda regra.
 
    O RITMO É UM: 32px entre seções, 16px do título para o conteúdo. */
-.page { display: flex; flex-direction: column; gap: var(--space-8); max-width: var(--content-max); }
+.page { display: flex; flex-direction: column; gap: var(--space-6); max-width: var(--content-max); }
 
 .page-head { display: flex; align-items: flex-start; gap: var(--space-4); flex-wrap: wrap; }
 .page-head__text { flex: 1; min-width: 240px; }
 .page-head__title {
-  margin: 0 0 var(--space-1);
+  margin: 0 0 2px;
   font-size: var(--text-h1-size);
   line-height: var(--text-h1-lh);
-  font-weight: var(--weight-bold);
+  font-weight: 500;
   letter-spacing: var(--tracking-tight);
 }
-.page-head__sub { margin: 0; color: var(--text-muted); }
+.page-head:has(> .page-head__sub) { flex-direction: column; gap: 0; }
+.page-head__sub { font-size: 14px; margin: 0; color: var(--text-muted); }
 .page-head__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 
 /* ===== Seção de página =====
@@ -672,7 +669,8 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 }
 .section-head__title {
   margin: 0;
-  font-size: var(--text-h3-size);
+  color: var(--text-muted);
+  font-size: 14px;
   line-height: var(--text-h3-lh);
   font-weight: var(--weight-semibold);
 }
@@ -859,8 +857,7 @@ a.btn--ghost:hover { background: var(--surface-sunken); color: var(--text-brand)
 .comment__action--danger { color: var(--danger-text); }
 .comment__action--danger:hover:not([disabled]) { color: var(--danger-text); text-decoration: underline; }
 
-.progress-bar--on-brand { --progress-fill: var(--white); }
-.badge--on-brand { color: var(--white); }
+
 
 .developer-credit {
   display: flex;

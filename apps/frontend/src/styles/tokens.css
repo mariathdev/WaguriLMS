@@ -8,17 +8,14 @@
 @import "./nerd-ds/tokens/layout.css";
 
 :root {
-  --gradient-brand: linear-gradient(145deg, #34343a, #17171a 65%, #0e0e10);
-  --landing-art: var(--gradient-brand);
-  --landing-halo: var(--surface-brand-subtle);
-  --sidebar-bg: #17171a;
-  --sidebar-bg-deep: #0e0e10;
-  --sidebar-text: #dedede;
-  --sidebar-text-strong: #ffffff;
-  --sidebar-section: #b4b4ba;
-  --sidebar-hover: rgba(255,255,255,.08);
-  --sidebar-active: #34343a;
-  --sidebar-border: rgba(255,255,255,.14);
+  --sidebar-bg: #f5f5f5;
+  --sidebar-bg-deep: #f5f5f5;
+  --sidebar-text: #1c1c1c;
+  --sidebar-text-strong: #101010;
+  --sidebar-section: #606060;
+  --sidebar-hover: #eeeeee;
+  --sidebar-active: #e7e7e7;
+  --sidebar-border: #ededed;
   /* Entrada de indicador (anel e barra). Mais longo que `--duration-slow`
      porque é o dado se apresentando, não uma reação a clique — mas ainda
      curto o bastante para não atrasar a leitura. Zera junto com os outros
@@ -40,4 +37,15 @@
   --shadow-focus: var(--focus-ring);
   --tracking-tight: -0.015em;
   --tracking-wide: var(--text-overline-tracking);
+}
+
+[data-theme="dark"] {
+  --sidebar-bg: #0e0e0e;
+  --sidebar-bg-deep: #0e0e0e;
+  --sidebar-text: #f4f4f4;
+  --sidebar-text-strong: #ffffff;
+  --sidebar-section: #adadad;
+  --sidebar-hover: #191919;
+  --sidebar-active: #222222;
+  --sidebar-border: #1c1c1c;
 }

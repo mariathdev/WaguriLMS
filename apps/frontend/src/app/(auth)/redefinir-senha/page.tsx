@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
 import { ConfirmResetForm, RequestResetForm } from "@/features/auth/reset-form.tsx";
 import "@/features/auth/login.css";
 
@@ -35,24 +34,12 @@ export default async function ResetPage({
     <main className="auth-page">
       <div className="viewport">
         <div className="auth">
-          <section className="brand">
-            <BrandMosaic variant="vertical" className="brand__waves" tone="silhueta" />
-
-            <Image
-              className="brand__logo"
-              src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
-              alt={tenant?.name ?? NOME_PADRAO}
-              width={600}
-              height={165}
-              priority
-            />
-
-            <p className="brand__tagline">
-              <strong>Aprender transforma.</strong>
-              Conhecimento move.
-            </p>
-          </section>
-
+          <div className="brand">
+            <Image className="brand__logo brand__logo--light" src={tenant?.branding.logoLightUrl ?? BRANDING_PADRAO.logoLight}
+              alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} priority />
+            <Image className="brand__logo brand__logo--dark" src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
+              alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} priority />
+          </div>
           <section className="form-panel">
             <div className="form-panel__inner">
               <h1 className="title">{token ? "Escolha uma nova senha" : "Recuperar acesso"}</h1>

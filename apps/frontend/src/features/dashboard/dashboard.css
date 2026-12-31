@@ -1,232 +1,101 @@
-/* Dashboard — TASK-008.
-   Composição editorial (Design System §12): o hero "Continue aprendendo" é o
-   elemento dominante; a grade de cursos é secundária. Não é uma malha de cards. */
-
-/* ===== Faixa principal ===== */
 .spotlight {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
 }
 @container (min-width: 900px) {
-  .spotlight { grid-template-columns: minmax(0, 2.1fr) minmax(280px, 1fr); }
-  /* O resumo é o único cartão: ocupa a largura que precisa e não a coluna
-     larga de um vizinho que não existe. */
-  .spotlight--sozinha { grid-template-columns: minmax(280px, 420px); }
+  .spotlight { grid-template-columns: minmax(0, 1fr) minmax(260px, .65fr); }
+  .spotlight--sozinha { grid-template-columns: minmax(0, 420px); }
 }
-
-/* --- Continue aprendendo (Design System §13) --- */
-.continue {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: 1fr;
-  padding: var(--space-6);
-  color: var(--white);
-  background: var(--gradient-brand);
-  border-radius: var(--radius-hero);
-  box-shadow: var(--shadow-md);
-}
-@container (min-width: 900px) { .continue { padding: var(--space-10); min-height: 300px; } }
-
-
-/* Véu sobre a onda no lado do texto: a linha fina do Fluid Wave cruzava a
-   legenda do progresso. Também estabiliza o contraste do texto branco. */
-.continue::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(100deg, rgba(8, 6, 13, 0.58) 0%, rgba(8, 6, 13, 0.30) 58%, transparent 82%);
-}
-.continue__body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); max-width: 42ch; }
-
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-size: var(--text-caption-size);
-  font-weight: var(--weight-semibold);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.82);
-}
-.eyebrow svg { width: 14px; height: 14px; }
-
-.continue__title {
-  margin: 0;
-  /* o base do pacote pinta todo h1–h6 com --text-title; sobre a superfície de
-     marca o título precisa herdar a cor do painel, não a do texto de página */
-  color: inherit;
-  font-size: var(--text-h2-size);
-  line-height: var(--text-h2-lh);
-  font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-tight);
-}
-@container (min-width: 900px) { .continue__title { font-size: var(--text-h1-size); line-height: var(--text-h1-lh); } }
-.continue__lesson { margin: 0; color: rgba(255, 255, 255, 0.86); font-size: var(--text-body); }
-.continue__meta { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-small-size); color: rgba(255, 255, 255, 0.78); }
-/* O bloco de progresso ganha superfície própria: a linha fina do Fluid Wave
-   cruzava a legenda e o número. Sutil, mas é onde o olho vai primeiro. */
-.continue__progress {
-  position: relative;
-  width: 100%;
-  max-width: 420px;
-  padding: var(--space-3) var(--space-4);
-  margin-inline: calc(var(--space-4) * -1);
-  background: rgba(8, 6, 13, 0.28);
-  border-radius: var(--radius-md);
-  backdrop-filter: blur(2px);
-}
-
-.btn--on-brand:hover:not([disabled]) { background: var(--surface-brand-subtle); }
-
-/* --- Cartão "Seu progresso" --- */
-.ring { display: grid; place-items: center; margin-bottom: var(--space-5); }
-.ring__svg { grid-area: 1 / 1; width: 148px; height: 148px; transform: rotate(-90deg); }
-.ring__track { fill: none; stroke: var(--surface-brand-subtle); stroke-width: 12; }
-.ring__value {
-  fill: none;
-  stroke: var(--brand);
-  stroke-width: 12;
-  stroke-linecap: round;
-  transition: stroke-dashoffset var(--duration-slow) var(--ease-out);
-  /* `transition` sozinho só anima quando o valor MUDA; ao carregar a página o
-     anel já nascia preenchido. `pathLength` normaliza o traço em 100 unidades,
-     então a animação parte de 100 (círculo vazio) e o valor final continua
-     vindo do `stroke-dashoffset` inline, sem duplicar a conta em CSS. */
-  animation: nerd-ring var(--duration-ring) var(--ease-out) both;
-}
-
-@keyframes nerd-ring {
-  from { stroke-dashoffset: 100; }
-}
-.ring__label { grid-area: 1 / 1; text-align: center; }
-.ring__percent {
-  display: block;
-  font-size: var(--text-h1-size);
-  font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-tight);
-  font-variant-numeric: tabular-nums;
-}
-.ring__caption { display: block; font-size: var(--text-caption-size); color: var(--text-muted); }
-
-.stat-list { display: grid; gap: var(--space-3); margin: 0; }
-.stat { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); font-size: var(--text-small-size); }
-.stat__label { display: flex; align-items: center; gap: var(--space-2); color: var(--text-muted); }
-.stat__label svg { width: 16px; height: 16px; }
-.stat__value { font-weight: var(--weight-semibold); font-variant-numeric: tabular-nums; }
-
-/* ===== Seção de cursos ===== */
-.course-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
-@container (min-width: 640px) { .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@container (min-width: 1180px) { .course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-
-.course-card {
-  display: flex;
-  flex-direction: column;
-  /* TODOS OS CARTÕES DA LINHA COM A MESMA ALTURA.
-
-     Sem isto, o cartão de um curso sem resumo termina mais alto que os
-     vizinhos e a grade fica com degraus — o olho lê o buraco como defeito,
-     não como "este curso tem menos texto". A altura é ditada pelo mais alto
-     da linha, e o miolo se estica; `justify-content` empurra os metadados
-     para o rodapé, que é onde eles se alinham entre cartões. */
-  height: 100%;
-  overflow: hidden;
+.content > .spotlight { margin-block: 24px; }
+.continue,
+.spotlight .card {
+  padding: 20px;
   background: var(--surface-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-card);
-  box-shadow: var(--shadow-sm);
-  text-decoration: none;
-  color: inherit;
-  transition: transform var(--duration-fast) var(--ease-standard),
-              box-shadow var(--duration-fast) var(--ease-standard),
-              border-color var(--duration-fast) var(--ease-standard);
+  min-width: 0;
 }
-.course-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--brand-accent); }
-.course-card:focus-within { border-color: var(--brand); }
-
-/* Capa gerada: sem imagem estática, funciona em dark mode e escala sem perda. */
-.course-card__art { position: relative; aspect-ratio: 16 / 9; background: var(--gradient-brand); overflow: hidden; }
-/* O grafismo é ACENTO na capa, não papel de parede.
-
-   Cobrindo os 16/9 inteiros, cada capa virava um mosaico saturado — e numa
-   grade de sete cartões o olho não tinha onde descansar: sete grafismos do
-   mesmo tamanho, em ritmo, disputando com os títulos. O campo de cor domina e
-   o grafismo ancora no canto. */
-/* Encostado à direita e SANGRANDO para fora: o grafismo é uma grade infinita,
-   e mostrá-lo inteiro dentro da capa o transforma num carimbo com borda. */
-.course-card__art svg { position: absolute; inset: 0 -7% 0 auto; width: 56%; height: 100%; }
-/* As quatro capas precisam ser DISTINGUÍVEIS numa grade, não só diferentes no
-   código. Quatro degradês do mesmo violeta, variando só o ângulo, resultavam em
-   quatro retângulos que o olho lê como um só — e a capa deixa de ajudar a achar
-   o curso, que é a única função dela.
-
-   Cada variante puxa para um vizinho da marca (íris e magenta são os acentos do
-   design system, os mesmos do grafismo), mantendo o violeta como base. Não são
-   cores novas: são as que o `paletteToCss` já deriva quando um cliente
-   personaliza, então uma instalação com marca própria continua coerente. */
-.course-card__art--b { background: linear-gradient(140deg, var(--accent-leaf), var(--brand) 62%, var(--brand-deep)); }
-.course-card__art--c { background: linear-gradient(200deg, var(--brand-deep), var(--brand-accent) 72%); }
-.course-card__art--d { background: linear-gradient(120deg, var(--accent-sun), var(--brand) 58%, var(--brand-deep)); }
-
-.course-card__chip {
-  position: absolute;
-  right: var(--space-3);
-  bottom: var(--space-3);
-  display: inline-flex;
+.continue__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 24px;
   align-items: center;
-  gap: var(--space-1);
-  padding: var(--space-1) var(--space-3);
-  font-size: var(--text-caption-size);
-  font-weight: var(--weight-semibold);
-  /* `--text-brand`, não `--brand`: o segundo é cor de superfície e dá 3.37:1
-     como texto sobre o card no escuro. O primeiro é ajustado por tema. */
-  color: var(--text-brand);
-  background: var(--surface-card);
-  border-radius: var(--radius-full);
-  box-shadow: var(--shadow-sm);
-  font-variant-numeric: tabular-nums;
 }
-.course-card__chip svg { position: static; width: 13px; height: 13px; }
-.course-card__chip--done { color: var(--success-text); }
-
-/* Falta a prova: nem concluído nem em andamento comum. A cor de aviso é a que
-   já significa "há algo pendente de sua parte" no resto do produto. */
-.course-card__chip--prova { color: var(--warning-text); }
-
-/* O miolo ocupa a sobra e empurra o rodapé para baixo.
-
-   `justify-content: space-between` é o que faz a contagem de aulas e a barra
-   de progresso ficarem na MESMA linha em todos os cartões, mesmo quando um tem
-   resumo de duas linhas e o outro nenhum. Sem isso, cada rodapé para onde o
-   texto acabou, e a grade perde a régua horizontal. */
-.course-card__body {
+.continue__body > :is(.eyebrow, h2, p) { grid-column: 1 / -1; }
+.eyebrow, .continue__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.eyebrow svg, .continue__meta svg { width: 15px; height: 15px; }
+.continue__title { font-size: 19px; line-height: 1.3; font-weight: 500; }
+.continue__lesson { margin: 0; font-size: 14px; }
+.continue__progress, .continue .btn { margin-top: 8px; }
+.continue .btn { justify-self: start; }
+.continue .progress-legend { font-size: 12px; color: var(--text-muted); }
+@container (max-width: 560px) {
+  .continue__body { grid-template-columns: minmax(0, 1fr); }
+}
+.spotlight .card { display: flex; flex-direction: column; gap: 12px; }
+.spotlight .card__title { font-size: 14px; font-weight: 500; margin: 0; }
+.ring { display: flex; align-items: center; gap: 12px; }
+.ring__svg { width: 42px; height: 42px; transform: rotate(-90deg); }
+.ring__track { fill: none; stroke: var(--track); stroke-width: 12; }
+.ring__value { fill: none; stroke: var(--fill); stroke-width: 12; stroke-linecap: round; }
+.ring__label { display: flex; align-items: baseline; gap: 6px; }
+.ring__percent { font-weight: 500; font-size: 20px; }
+.ring__caption { color: var(--text-muted); font-size: 13px; }
+.stat-list { display: grid; gap: 6px; margin: 0; }
+.stat { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
+.stat__label { color: var(--text-muted); }
+.stat__label svg { display: none; }
+.stat__value { font-variant-numeric: tabular-nums; margin: 0; }
+.course-grid {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-3);
-  flex: 1;
-  padding: var(--space-5);
+  background: var(--surface-card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-subtle);
 }
-.course-card__title { margin: 0; font-size: var(--text-body-lg-size); font-weight: var(--weight-semibold); line-height: 1.35; }
-.course-card__summary {
-  margin: 0;
-  font-size: var(--text-small-size);
-  line-height: var(--text-small-lh);
-  color: var(--text-muted);
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
-  overflow: hidden;
+.course-grid:empty { display: none; }
+.course-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 18px;
+  color: var(--text-body);
 }
-.course-card__foot { margin-top: auto; display: grid; gap: var(--space-2); }
-.course-card__count { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-caption-size); color: var(--text-muted); }
-.course-card__count svg { width: 14px; height: 14px; }
-
+.course-card:first-child { border-radius: var(--radius-card) var(--radius-card) 0 0; }
+.course-card:last-child { border-radius: 0 0 var(--radius-card) var(--radius-card); }
+.course-card:only-child { border-radius: inherit; }
+.course-card + .course-card { border-top: 1px solid var(--border-subtle); }
+.course-card:hover { background: var(--surface-sunken); color: var(--text-body); text-decoration: none; }
+.course-card__art { order: 1; flex: none; }
+.course-card__chip { display: inline-flex; align-items: center; gap: 4px; color: var(--text-muted); font-size: 13px; min-width: 42px; justify-content: flex-end; }
+.course-card__chip svg { width: 15px; height: 15px; }
+.course-card__chip--done { color: var(--success-text); }
+.course-card__chip--prova { color: var(--warning-text); }
+.course-card__body { flex: 1; min-width: 0; display: grid; gap: 3px 22px; align-items: center; }
+.course-card__title { font-size: 15px; font-weight: 500; line-height: 1.4; }
+.course-card__summary { margin: 0; font-size: 13px; color: var(--text-muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.course-card__foot { display: grid; gap: 6px; }
+.course-card__count { font-size: 12px; line-height: 18px; color: var(--text-muted); }
+.course-card__count svg { display: none; }
+@container (min-width: 700px) {
+  .course-card__body { grid-template-columns: minmax(0, 1fr) 166px; }
+  .course-card__art { min-width: 92px; text-align: right; }
+  .course-card__foot { grid-row: 1 / 3; grid-column: 2; }
+}
+@container (max-width: 699px) {
+  .course-card { padding: 14px; align-items: flex-start; }
+  .course-card__body { grid-template-columns: minmax(0, 1fr); }
+  .course-card__summary { display: none; }
+  .course-card__foot { margin-top: 6px; }
+}
 /* ===== Skeleton de carregamento (Design System §23) ===== */
 .skeleton {
   background: linear-gradient(90deg, var(--surface-subtle) 25%, var(--surface-brand-subtle) 50%, var(--surface-subtle) 75%);

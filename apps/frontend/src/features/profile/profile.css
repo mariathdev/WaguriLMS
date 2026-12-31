@@ -14,17 +14,14 @@
   gap: var(--space-5);
   flex-wrap: wrap;
   padding: var(--space-6);
-  color: var(--white);
-  background: var(--gradient-brand);
+  color: var(--text-body);
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-hero);
 }
 @container (min-width: 720px) { .profile-hero { padding: var(--space-8) var(--space-10); gap: var(--space-6); } }
 
-/* A onda ocupa a largura inteira do card. Ancorada a 45%/55% com 65% de
-   largura, a borda esquerda do preenchimento aparecia como um corte reto no
-   meio da faixa — a forma `band` é fechada (`L…Z`), feita para atravessar o
-   bloco, não para ser recortada. A curva continua concentrada à direita
-   porque a própria geometria sobe só no final do traçado. */
+
 
 .profile-hero__avatar {
   display: grid;
@@ -34,8 +31,8 @@
   flex: none;
   font-size: var(--text-h2-size);
   font-weight: var(--weight-bold);
-  color: var(--white);
-  background: rgba(255, 255, 255, 0.18);
+  color: var(--text-body);
+  background: var(--surface-sunken);
   border: 2px solid rgba(255, 255, 255, 0.35);
   border-radius: var(--radius-full);
 }

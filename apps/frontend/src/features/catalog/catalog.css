@@ -19,16 +19,18 @@
 .course-card--available .course-card__art { opacity: 0.92; }
 .course-card__chip--available { color: var(--text-muted); }
 
-/* O card e a ação empilhados: o card é um link inteiro, então o botão de
-   matrícula fica ao lado dele em vez de dentro. */
 .catalog-item {
   display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-  align-items: flex-start;
+  gap: 8px;
+  align-items: center;
+  padding-right: 12px;
 }
-.catalog-item > .course-card {
-  width: 100%;
+.catalog-item + .catalog-item { border-top: 1px solid var(--border-subtle); }
+.catalog-item > .course-card { flex: 1; min-width: 0; }
+@container (max-width: 840px) {
+  .catalog-item { flex-wrap: wrap; padding: 0 14px; }
+  .catalog-item > .course-card { flex-basis: 100%; padding-inline: 0; }
+  .catalog-item > :not(.course-card) { margin-bottom: 12px; }
 }
 
 /* Salvar fica ao lado da matrícula, na faixa de ações do card. Marcado, o

@@ -15,7 +15,6 @@ import {
   MessageSquare,
 } from "lucide-react";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
 import { SaveButton } from "@/features/catalog/save-button.tsx";
 import { Feature } from "@/features/tenant/feature-context.tsx";
 import { useFeature } from "@/features/tenant/feature-context.tsx";
@@ -197,7 +196,7 @@ export function CourseView({
                 curso SEM AULAS, porque `currentLessonId` é null nos dois
                 casos, e "Continuar" aparecia para quem nunca tinha começado. */}
             {outline.currentLessonId ? (
-              <Link className="btn btn--primary btn--on-brand" href={`/aulas/${outline.currentLessonId}`}>
+              <Link className="btn btn--primary" href={`/aulas/${outline.currentLessonId}`}>
                 <Play aria-hidden /> {enrolled ? "Continuar curso" : "Começar curso"}
               </Link>
             ) : outline.lessonCount === 0 ? (
@@ -211,7 +210,7 @@ export function CourseView({
             {/* O fórum some quando o cliente desliga a feature — o `Feature`
                 resolve isso sem a página precisar saber. */}
             <Feature is="forum">
-              <Link className="btn btn--secondary btn--on-brand" href={`/cursos/${course.slug}/forum`}>
+              <Link className="btn btn--secondary" href={`/cursos/${course.slug}/forum`}>
                 <MessageSquare aria-hidden /> Fórum
               </Link>
             </Feature>
@@ -225,14 +224,6 @@ export function CourseView({
               />
             ) : null}
           </div>
-        </div>
-
-        {/* O grafismo mora NESTE painel, e não atrás do hero inteiro: a
-            coluna da direita já é o lugar dele, com a máscara que dissolve a
-            emenda. Havia os dois ao mesmo tempo, um por cima do outro, e o
-            resultado era o mosaico lavado. */}
-        <div className="course-hero__art" aria-hidden="true">
-          <BrandMosaic variant="layered" tone="silhueta" />
         </div>
       </section>
 

@@ -9,8 +9,6 @@ import {
   Play,
 } from "lucide-react";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
-import type { MosaicVariant } from "@nerdlms/core/brand/mosaic.ts";
 import {
   courseDurationSeconds,
   courseProgress,
@@ -43,8 +41,6 @@ export function ProgressBar({ percent, onBrand = false }: { percent: number; onB
   );
 }
 
-const ART_CLASS = ["", " course-card__art--b", " course-card__art--c", " course-card__art--d"] as const;
-const ART_TILE: MosaicVariant[] = ["art1", "art2", "art3", "art4"];
 
 /**
  * @param level nível do título. No dashboard os cards ficam sob a seção
@@ -70,8 +66,7 @@ export function CourseCard({
 
   return (
     <Link className="course-card" href={`/cursos/${course.slug}`}>
-      <div className={`course-card__art${ART_CLASS[course.artwork]}`}>
-        <BrandMosaic variant={ART_TILE[course.artwork] ?? "organic"} tone="silhueta" />
+      <div className="course-card__art">
         {done ? (
           <span className="course-card__chip course-card__chip--done">
             <CheckCircle2 aria-hidden /> Concluído
@@ -269,7 +264,6 @@ export function DashboardView({ student, entries, hour }: DashboardData) {
       >
         {featured?.resume ? (
           <article className="continue">
-            <BrandMosaic variant="layered" className="continue__waves" tone="silhueta" />
             <div className="continue__body">
               <span className="eyebrow">
                 <Play aria-hidden /> Continue aprendendo
@@ -293,7 +287,7 @@ export function DashboardView({ student, entries, hour }: DashboardData) {
                 <ProgressBar percent={featured.summary.percent} onBrand />
               </div>
 
-              <Link className="btn btn--primary btn--on-brand" href={`/cursos/${featured.course.slug}`}>
+              <Link className="btn btn--primary" href={`/cursos/${featured.course.slug}`}>
                 Continuar aula
               </Link>
             </div>

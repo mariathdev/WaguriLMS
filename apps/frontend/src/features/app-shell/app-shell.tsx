@@ -443,8 +443,9 @@ export function AppShell({ fullName, currentPath, currentKind = "page", role = "
                 width/height são os do ARQUIVO: wordmark 400×170, símbolo
                 176×238. Errar a proporção aqui reserva a caixa errada e a
                 página salta quando a imagem chega. */}
-            <Image className="sidebar__logo" src={logoDark} alt={tenantName} width={400} height={170} sizes="132px" priority />
-            <Image className="sidebar__mark" src={tenant?.branding.faviconUrl ?? "/brand/waguri-mark-white.png"} alt={tenantName} width={228} height={117} sizes="30px" />
+            <Image className="sidebar__logo sidebar__logo--light" src={logoLight} alt={tenantName} width={600} height={165} sizes="92px" />
+            <Image className="sidebar__logo sidebar__logo--dark" src={logoDark} alt={tenantName} width={600} height={165} sizes="92px" />
+            <Image className={tenant?.branding.faviconUrl ? "sidebar__mark" : "sidebar__mark sidebar__mark--default"} src={tenant?.branding.faviconUrl ?? "/brand/waguri-mark-white.png"} alt={tenantName} width={228} height={117} sizes="30px" />
             <button
               type="button"
               className="sidebar__toggle"
@@ -521,7 +522,8 @@ export function AppShell({ fullName, currentPath, currentKind = "page", role = "
       >
         <div className="sidebar__head">
           {/* Branca pelo mesmo motivo da sidebar: o drawer usa o mesmo fundo. */}
-          <Image className="sidebar__logo" src={logoDark} alt={tenantName} width={400} height={170} sizes="132px" />
+          <Image className="sidebar__logo sidebar__logo--light" src={logoLight} alt={tenantName} width={600} height={165} sizes="92px" />
+          <Image className="sidebar__logo sidebar__logo--dark" src={logoDark} alt={tenantName} width={600} height={165} sizes="92px" />
           <button ref={closeButtonRef} type="button" className="sidebar__toggle" aria-label="Fechar menu" onClick={closeDrawer}>
             <X aria-hidden />
           </button>

@@ -4,98 +4,15 @@
 
 .course { display: flex; flex-direction: column; gap: var(--space-6); }
 
-/* ===== Hero ===== */
-.course-hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-5);
-  align-items: center;
-  padding: var(--space-6);
-  color: var(--white);
-  background: var(--gradient-brand);
-  border-radius: var(--radius-hero);
-  box-shadow: var(--shadow-brand);
-}
-@container (min-width: 860px) {
-  .course-hero {
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: var(--space-10);
-    padding: var(--space-10);
-    align-items: stretch;
-  }
-}
-
-
-/* Mesmo véu do hero do dashboard, pelo mesmo motivo. */
-.course-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(100deg, rgba(8, 6, 13, 0.5) 0%, rgba(8, 6, 13, 0.15) 48%, transparent 74%);
-}
-
-/* O conteúdo precisa ficar acima da onda que agora sobe. */
-.course-hero__body { position: relative; z-index: 2; display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; }
-
-.course-hero__title {
-  margin: 0;
-  /* o base do pacote pinta h1–h6 com --text-title; sobre marca herda o painel */
-  color: inherit;
-  font-size: 26px;
-  line-height: 1.15;
-  letter-spacing: -0.025em;
-  font-weight: var(--weight-bold);
-  text-wrap: balance;
-}
-@container (min-width: 860px) { .course-hero__title { font-size: 34px; } }
-
-.course-hero__summary {
-  margin: 0;
-  max-width: 460px;
-  font-size: 15.5px;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.82);
-  text-wrap: pretty;
-}
-
-.course-hero__meta { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.course-hero { max-width: var(--reading-max); }
+.course-hero__body { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.course-hero__title { font-size: 24px; line-height: 1.2; font-weight: 500; letter-spacing: -.02em; }
+.course-hero__summary { margin: 0; max-width: 64ch; font-size: 15px; color: var(--text-muted); }
+.course-hero__meta { display: flex; gap: 8px; flex-wrap: wrap; }
 .course-hero__progress { width: 100%; max-width: 420px; }
-.course-hero__actions { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
-
-.icon-button--on-brand {
-  color: var(--white);
-  border-color: transparent;
-}
-.icon-button--on-brand:hover {
-  color: var(--white);
-  background: rgba(255, 255, 255, 0.16);
-}
-
-/* Capa: arte gerada, sem imagem estática (mesma decisão do dashboard). */
-/* Na referência a imagem sangra até a borda do hero, sem moldura nem respiro.
-   As margens negativas cancelam o padding do container. */
-.course-hero__art {
-  position: relative;
-  display: none;
-  overflow: hidden;
-  background: linear-gradient(140deg, var(--brand-accent), var(--brand) 55%, var(--brand-deep));
-}
-.course-hero__art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-
-@container (min-width: 860px) {
-  .course-hero__art {
-    display: block;
-    margin: calc(var(--space-10) * -1) calc(var(--space-10) * -1) calc(var(--space-10) * -1) 0;
-    /* Borda esquerda curva em vez de emenda reta: a imagem se dissolve na
-       superfície de marca, como a foto faz na referência. */
-    mask-image: radial-gradient(105% 135% at 100% 50%, #000 32%, transparent 92%);
-    -webkit-mask-image: radial-gradient(105% 135% at 100% 50%, #000 32%, transparent 92%);
-  }
-}
+.course-hero__actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.icon-button--on-brand { color: var(--text-body); border-color: var(--border-subtle); }
+.icon-button--on-brand:hover { background: var(--surface-sunken); }
 
 .course-prose {
   max-width: var(--reading-max);
@@ -107,14 +24,14 @@
 }
 
 /* ===== Acordeão de módulos ===== */
-.modules { display: flex; flex-direction: column; gap: var(--space-3); }
-
-.module {
+.modules {
   overflow: hidden;
   background: var(--surface-card);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-card);
 }
+.module + .module { border-top: 1px solid var(--border-subtle); }
+.module__head:focus-visible { outline-offset: -3px; }
 
 .module__head {
   display: flex;

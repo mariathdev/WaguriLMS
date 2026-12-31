@@ -14,22 +14,19 @@
   grid-template-columns: 1fr;
   gap: var(--space-5);
   padding: var(--space-6);
-  color: var(--white);
-  background: var(--gradient-brand);
+  color: var(--text-body);
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-hero);
 }
 @container (min-width: 720px) {
   .level-card { grid-template-columns: 1fr auto; align-items: center; padding: var(--space-8) var(--space-10); }
 }
-/* A onda ocupa a largura inteira do card. Ancorada a 45%/55% com 65% de
-   largura, a borda esquerda do preenchimento aparecia como um corte reto no
-   meio da faixa — a forma `band` é fechada (`L…Z`), feita para atravessar o
-   bloco, não para ser recortada. A curva continua concentrada à direita
-   porque a própria geometria sobe só no final do traçado. */
+
 
 .level-card__body { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
 .level-card__title { margin: 0; color: inherit; font-size: var(--text-h2-size); line-height: var(--text-h2-lh); font-weight: var(--weight-bold); }
-.level-card__hint { font-size: var(--text-small-size); color: rgba(255, 255, 255, 0.82); }
+.level-card__hint { font-size: var(--text-small-size); color: var(--text-muted); }
 .level-card__bar { max-width: 420px; }
 
 .coins {
@@ -37,13 +34,13 @@
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-4) var(--space-5);
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--surface-sunken);
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: var(--radius-card);
 }
-.coins__icon { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: var(--radius-full); background: rgba(255, 255, 255, 0.18); }
+.coins__icon { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: var(--radius-full); background: var(--surface-sunken); }
 .coins__value { font-size: var(--text-h2-size); font-weight: var(--weight-bold); font-variant-numeric: tabular-nums; line-height: 1; }
-.coins__label { font-size: var(--text-caption-size); color: rgba(255, 255, 255, 0.82); }
+.coins__label { font-size: var(--text-caption-size); color: var(--text-muted); }
 
 /* ===== Distintivos ===== */
 .badges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }

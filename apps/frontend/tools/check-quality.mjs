@@ -185,7 +185,11 @@ for (const page of pages) {
   check(referencias.length === 0, page, `referência ARIA sem alvo: ${referencias.join(", ")}`);
 
   // o drawer duplica a navegação, mas fica `hidden` — não conta duas vezes
-  const semDrawer = markup.replace(/<div class="drawer"[\s\S]*?<\/div>\s*<script/, "<script");
+  // Os scripts já foram removidos de markup. Ignore apenas a navegação oculta.
+  const semDrawer = markup.replace(
+    /<div class="drawer"[^>]*\shidden\b[^>]*>[\s\S]*?<nav\b[^>]*>[\s\S]*?<\/nav>/g,
+    "",
+  );
   const paginaAtual = (semDrawer.match(/aria-current="page"/g) ?? []).length;
   warn(paginaAtual <= 1, page, `${paginaAtual} elementos com aria-current="page" (deveria ser no máximo um)`);
 

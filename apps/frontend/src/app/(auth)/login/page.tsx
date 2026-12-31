@@ -3,7 +3,6 @@ import { BRANDING_PADRAO, NOME_PADRAO } from "@nerdlms/core/tenancy/branding.ts"
 import type { Metadata } from "next";
 import Image from "next/image";
 
-import { BrandMosaic } from "@/components/brand/brand-mosaic.tsx";
 import { LoginForm } from "@/features/auth/login-form.tsx";
 import { loginMode } from "@/features/auth/login-mode.ts";
 import { SsoButtons } from "@/features/auth/sso-buttons.tsx";
@@ -34,32 +33,12 @@ export default async function LoginPage({
     <main className="auth-page">
       <div className="viewport">
         <div className="auth">
-          <section className="brand">
-            <BrandMosaic variant="vertical" className="brand__waves" tone="silhueta" />
-
-            {/* Versão branca: este logo fica sobre o fundo escuro da marca. A
-                colorida some no fundo — é escura sobre escuro. */}
-            <Image
-              className="brand__logo"
-              src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
-              alt={tenant?.name ?? NOME_PADRAO}
-              width={600}
-              height={165}
-              priority
-            />
-
-            <p className="brand__tagline">
-              <strong>Aprender transforma.</strong>
-              Conhecimento move.
-            </p>
-
-            {/* Régua da marca: os três acentos em blocos retos, no lugar do
-                rabisco à mão-livre que havia aqui. Traço à mão-livre não é
-                vocabulário da organização — o material dela é todo módulo,
-                canto reto e círculo. */}
-            <span className="brand__rule" aria-hidden="true" />
-          </section>
-
+          <div className="brand">
+            <Image className="brand__logo brand__logo--light" src={tenant?.branding.logoLightUrl ?? BRANDING_PADRAO.logoLight}
+              alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} priority />
+            <Image className="brand__logo brand__logo--dark" src={tenant?.branding.logoDarkUrl ?? BRANDING_PADRAO.logoDark}
+              alt={tenant?.name ?? NOME_PADRAO} width={600} height={165} priority />
+          </div>
           <section className="form-panel">
             <div className="form-panel__inner">
               <h1 className="title">Bem-vindo de volta!</h1>

@@ -6,8 +6,8 @@
   --radius-xl: 24px;
   --radius-full: 999px;
   --radius-button: var(--radius-full);
-  --radius-input: 16px;
-  --radius-card: 24px;
-  --radius-surface: 28px;
+  --radius-input: 10px;
+  --radius-card: 18px;
+  --radius-surface: 20px;
   --radius-chip: var(--radius-full);
 }
