@@ -56,5 +56,9 @@
     "up/migrate": "Envolvem o docker compose, que vive em infra/ junto do .env.",
     "compose": "Um arquivo de ambiente só: infra/.env, que NÃO é versionado — cada máquina preenche o seu a partir de infra/.env.example. Antes havia um segundo arquivo somado por cima (.env.local) e variantes :prod que o ignoravam; num clone novo o arquivo não existia e o compose abortava com \"couldn't find env file\", quebrando up, migrate, seed e logs. O que muda entre máquinas (domínio, portas, transporte de e-mail) muda dentro do próprio .env.",
     "compose/projeto": "O -p é o que separa as pilhas DE VERDADE: arquivo de ambiente troca a CONFIGURAÇÃO, nome de projeto decide QUAIS contêineres e QUAIS volumes o comando alcança. O script fixa o nome declarado no arquivo do Compose. Rodar `docker compose` sem -p herda o nome do diretório e pode alcançar outra pilha — use sempre os scripts."
+  },
+  "overrides": {
+    "postcss": "^8.5.23",
+    "tmp": "^0.2.6"
   }
 }

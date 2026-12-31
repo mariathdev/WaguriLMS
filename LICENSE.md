@@ -23,7 +23,7 @@ below unaltered.
 
 ### You may not, without talking to me
 
-Offer NerdResolve LMS **to third parties as a product or service, competing with
+Offer Waguri LMS **to third parties as a product or service, competing with
 the paid version**. In practice: building an LMS SaaS on top of this code and
 selling subscriptions to it, or reselling it as your own product.
 
@@ -42,7 +42,7 @@ adopted has a date on which it turns permissive.
 ### Commercial license
 
 For whatever the grant above does not cover, or for support, warranty and
-customization, write to **contact@nerdresolve.com**.
+customization, write to **contato@mariath.dev**.
 
 ---
 
@@ -51,10 +51,10 @@ License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved.
 
 Parameters
 
-Licensor:             Matheus Mariath (NerdResolve)
+Licensor:             Matheus Tavares Mariath Vianna
 
-Licensed Work:        NerdResolve LMS. The Licensed Work is (c) 2026
-                      Matheus Mariath.
+Licensed Work:        Waguri LMS. The Licensed Work is (c) 2026
+                      Matheus Tavares Mariath Vianna.
 
 Additional Use Grant: You may make production use of the Licensed Work,
                       including use inside a for-profit organization to train
@@ -90,7 +90,7 @@ Change Date:          Four years from the date the Licensed Work is published.
 Change License:       Apache License, Version 2.0
 
 For information about alternative licensing arrangements for the Licensed Work,
-please write to contact@nerdresolve.com.
+please write to contato@mariath.dev.
 
 Notice
 

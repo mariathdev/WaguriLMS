@@ -15,10 +15,10 @@
     "test": "node --experimental-strip-types --test \"src/**/*.test.ts\""
   },
   "dependencies": {
-    "@wagurilms/core": "0.1.0",
     "@aws-sdk/client-s3": "^3.1115.0",
     "@aws-sdk/s3-request-presigner": "^3.1115.0",
-    "nodemailer": "^9.0.5",
+    "@wagurilms/core": "0.1.0",
+    "nodemailer": "^11.4.1",
     "pg": "8.23.0"
   },
   "devDependencies": {
