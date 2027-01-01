@@ -19,6 +19,15 @@ where the class stopped, and a manager can check who still needs to finish befor
 
 [![Learner dashboard in dark mode showing the current lesson, progress across four courses and a completed course](docs/images/dashboard.webp)](docs/images/dashboard.webp)
 
+<details>
+<summary>Resume a lesson</summary>
+
+A learner rewinds a video to review a section. The saved position should stay ahead of the replay.
+
+[Progress rules](packages/core/src/courses/progress-update.ts) · [Position tests](apps/backend/src/courses/progress-position.test.ts)
+
+</details>
+
 ## Getting started
 
 | What you want to try | Where to start |
@@ -111,4 +120,4 @@ See [quality checks](docs/operator-guide.md#quality) for preview validation, bro
 - [License](LICENSE.md) covers internal use, commercial services and the change to Apache 2.0.
 - [Inter](apps/frontend/public/fonts/OFL.txt) is bundled under the SIL Open Font License.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="docs/brand/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
