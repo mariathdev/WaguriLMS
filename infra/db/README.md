@@ -1,12 +1,11 @@
 # Banco de dados
 
-81 tabelas, 38 migrações aplicadas em ordem. Este arquivo explica as convenções
-e as decisões que o schema sozinho não conta.
+As migrações são aplicadas em ordem. Este guia explica as convenções do banco e as decisões por trás do esquema.
 
 ## Subir o ambiente
 
 ```bash
-cp .env.example .env          # a partir de infra/
+cp infra/.env.example infra/.env  # na raiz do repositório
 openssl rand -hex 32          # para SESSION_SECRET e senhas
 
 npm run up        # da raiz do repositório
@@ -19,7 +18,7 @@ Não há passo manual de `ALTER ROLE`: se você precisou de um, é bug.
 Verificar:
 
 ```bash
-docker exec nerdlms-local-db-1 sh -c \
+npm run compose -- exec db sh -c \
   'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "\dt"'
 ```
 
@@ -64,18 +63,18 @@ Três tabelas são **somente-inserção**, com UPDATE e DELETE revogados até pa
 | `xapi_statements` | um statement xAPI é um fato declarado num instante |
 | `grade_entries` | refazer a prova lança OUTRA nota; a anterior é histórico |
 
-**Isso tem uma consequência prática que surpreende.** Não dá para apagar curso,
-matrícula ou nota que já tenha uso registrado: o gatilho recusa. Para limpar o
-ambiente de desenvolvimento, o caminho é recriar:
+### Como limpar dados de desenvolvimento
+
+O gatilho impede a exclusão de cursos, matrículas e notas com histórico. Para recomeçar, use um banco novo em um ambiente de desenvolvimento isolado.
+
+Antes de recriar o banco, confira os serviços e volumes da instalação na raiz do repositório.
 
 ```bash
-npm run down
-docker volume rm nerdlms-local_db-data
-npm run migrate
+npm run compose -- ps -a
+npm run compose -- config --volumes
 ```
 
-É inconveniente de propósito. O incômodo cai sobre o desenvolvedor; a garantia
-protege o histórico de quem estudou.
+O perfil de túnel e o ambiente local podem compartilhar o volume `db-data` no mesmo host. Remover esse volume apaga o histórico de todos que usam a instalação. Consulte o [guia de infraestrutura](../README.md#projeto-e-volumes-do-compose) antes de prosseguir.
 
 ## O que é derivado e o que é gravado
 

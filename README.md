@@ -3,40 +3,39 @@
 </h1>
 
 <p align="center">
-  <strong>Run training for several organizations, each with its own courses, people and brand.</strong>
+  <strong>Gerencie treinamentos de várias organizações, cada uma com seus cursos, participantes e identidade visual.</strong>
 </p>
 
 <p align="center">
-  <a href="#getting-started">Get started</a> ·
-  <a href="#interface-tour">Interface tour</a> ·
-  <a href="#how-it-fits-together">Architecture</a> ·
-  <a href="#docs">Guides</a> ·
-  <a href="#references">References</a>
+  <a href="#primeiros-passos">Primeiros passos</a> ·
+  <a href="#interface">Interface</a> ·
+  <a href="#arquitetura">Arquitetura</a> ·
+  <a href="#guias">Guias</a> ·
+  <a href="#referências">Referências</a>
 </p>
 
-A learner can pause a lesson on a laptop and pick it up on a phone. Their instructor can see
-where the class stopped, and a manager can check who still needs to finish before a deadline.
+O aluno pode pausar uma aula no computador e retomá-la no celular. O instrutor acompanha até onde a turma avançou, e o gestor identifica quem ainda precisa concluir o treinamento antes do prazo.
 
-[![Learner dashboard in dark mode showing the current lesson, progress across four courses and a completed course](docs/images/dashboard.webp)](docs/images/dashboard.webp)
+[![Painel do aluno no tema escuro com a aula atual, o progresso em quatro cursos e um curso concluído](docs/images/dashboard.webp)](docs/images/dashboard.webp)
 
 <details>
-<summary>Resume a lesson</summary>
+<summary>Como retomar uma aula</summary>
 
-A learner rewinds a video to review a section. The saved position should stay ahead of the replay.
+Quando o aluno volta alguns minutos no vídeo para rever um trecho, o sistema preserva o ponto mais avançado que ele já alcançou.
 
-[Progress rules](packages/core/src/courses/progress-update.ts) · [Position tests](apps/backend/src/courses/progress-position.test.ts)
+[Regras de progresso](packages/core/src/courses/progress-update.ts) · [Testes da posição de reprodução](apps/backend/src/courses/progress-position.test.ts)
 
 </details>
 
-## Getting started
+## Primeiros passos
 
-| What you want to try | Where to start |
+| Objetivo | Por onde começar |
 | --- | --- |
-| Explore the interface with sample data | [Run the local demo](#local-demo) with Node.js 22 or newer. |
-| Sign in as a learner, instructor, manager or administrator | [Set up the Docker stack](docs/operator-guide.md#local-installation) and [create demo accounts](docs/operator-guide.md#demo-accounts). |
-| Host training for your organization | [Deploy the platform](docs/DEPLOY.md) and [configure your domain and branding](WHITELABEL.md). |
+| Explorar a interface com dados fictícios | [Executar a demonstração local](#demonstração-local) com Node.js 22 ou superior. |
+| Entrar como aluno, instrutor, gestor ou administrador | [Instalar com Docker](docs/operator-guide.md#local-installation) e [criar as contas de demonstração](docs/operator-guide.md#demo-accounts). |
+| Oferecer treinamentos à sua organização | [Implantar a plataforma](docs/DEPLOY.md) e [configurar o domínio e a identidade visual](WHITELABEL.md). |
 
-### Local demo
+### Demonstração local
 
 ```bash
 git clone https://github.com/mariathdev/WaguriLMS.git
@@ -46,78 +45,70 @@ npm run preview
 npm run serve
 ```
 
-Open [the learner dashboard](http://localhost:4173/dashboard.html), choose **Continuar aula** and
-expand a module to see its lessons. Open [the instructor editor](http://localhost:4173/editor.html)
-to see how the same course is organized. Stop the server with Ctrl+C.
+Abra o [painel do aluno](http://localhost:4173/dashboard.html), selecione **Continuar aula** e expanda um módulo para consultar as aulas. No [editor do instrutor](http://localhost:4173/editor.html), confira como o mesmo curso está organizado. Para parar o servidor, pressione Ctrl+C.
 
-The demo renders 21 pages from sample data and the application's styles. It runs without a database.
-Use the Docker installation to try sign-in, uploads, grading and certificate verification.
+A demonstração usa dados fictícios e os estilos da aplicação para gerar 21 páginas sem banco de dados. Use a instalação com Docker para testar autenticação, envio de arquivos, correção de provas e validação de certificados.
 
-## Interface tour
+## Interface
 
-The Portuguese screenshots follow a sample web development course. Select an image to open it at full size.
+As capturas mostram um curso de desenvolvimento web com dados de exemplo. Selecione uma imagem para ampliá-la.
 
-| Find a course | Resume a module |
+| Encontrar um curso | Retomar um módulo |
 | :--- | :--- |
-| [![Course catalog with search, filters and completion percentages](docs/images/catalog.webp)](docs/images/catalog.webp) | [![Course modules and completed JavaScript lessons](docs/images/course.webp)](docs/images/course.webp) |
-| **Prepare a course** | **Review team progress** |
-| [![Instructor editing the course summary, modules and lesson order](docs/images/editor.webp)](docs/images/editor.webp) | [![Manager reviewing enrollments and completion for one unit](docs/images/team.webp)](docs/images/team.webp) |
+| [![Catálogo com busca, filtros e percentuais de conclusão](docs/images/catalog.webp)](docs/images/catalog.webp) | [![Módulos do curso e aulas de JavaScript concluídas](docs/images/course.webp)](docs/images/course.webp) |
+| **Preparar um curso** | **Acompanhar o progresso da equipe** |
+| [![Edição do resumo, dos módulos e da ordem das aulas](docs/images/editor.webp)](docs/images/editor.webp) | [![Matrículas e conclusões na unidade do gestor](docs/images/team.webp)](docs/images/team.webp) |
 
-### On a phone
+### No celular
 
-| Continue learning | Follow a path | See earned badges |
+| Retomar uma aula | Seguir uma trilha | Conferir conquistas |
 | :--- | :--- | :--- |
-| [![Current lesson and learning progress](docs/images/dashboard-mobile.webp)](docs/images/dashboard-mobile.webp) | [![Learning path with course prerequisites](docs/images/tracks-mobile.webp)](docs/images/tracks-mobile.webp) | [![Achievements and progress toward the next level](docs/images/rewards-mobile.webp)](docs/images/rewards-mobile.webp) |
+| [![Aula atual e progresso do aluno](docs/images/dashboard-mobile.webp)](docs/images/dashboard-mobile.webp) | [![Trilha com pré-requisitos dos cursos](docs/images/tracks-mobile.webp)](docs/images/tracks-mobile.webp) | [![Distintivos e progresso até o próximo nível](docs/images/rewards-mobile.webp)](docs/images/rewards-mobile.webp) |
 
-## How training works
+## Como funciona o treinamento
 
-- **Learners** save courses, follow learning paths and resume the last lesson they watched. Completing the lessons unlocks the course exam.
-- **Instructors** publish lessons, review written answers and decide whether to grant another attempt.
-- **Managers** see the people and course results in their assigned unit. [Administrators](docs/images/admin.webp) manage roles, training plans and reports across the organization.
+- **Alunos** salvam cursos, seguem trilhas e retomam a última aula. Ao concluir as aulas, podem fazer a prova do curso.
+- **Instrutores** publicam aulas, corrigem respostas discursivas e decidem se autorizam uma nova tentativa.
+- **Gestores** acompanham as pessoas e os resultados dos cursos de sua unidade. [Administradores](docs/images/admin.webp) gerenciam perfis, planos de treinamento e relatórios de toda a organização.
 
-When someone checks a certificate at `/validar`, the platform checks enrollment, completion and the passing grade again.
-[How completion and verification work](docs/operator-guide.md#how-progress-is-measured)
+Quando alguém consulta um certificado em `/validar`, a plataforma verifica novamente a matrícula, a conclusão do curso e a nota mínima.
+[Entenda os critérios de conclusão e validação](docs/operator-guide.md#how-progress-is-measured)
 
-## Configuration
+## Configuração
 
-A single installation can serve several organizations. The request domain determines which organization
-appears on the sign-in screen. Set each client's light and dark logos, primary color and email sender
-in [the branding guide](WHITELABEL.md).
+Uma instalação pode atender a várias organizações. O domínio de acesso determina qual delas aparece na tela de entrada. Siga o [guia de personalização](WHITELABEL.md) para configurar os logotipos dos temas claro e escuro, a cor principal e o remetente de e-mail de cada cliente.
 
-For existing training material, see [content imports and identity providers](docs/operator-guide.md#interoperability).
-Supported formats include SCORM, H5P and xAPI.
+Se já tiver materiais de treinamento, consulte o [guia de importação e autenticação](docs/operator-guide.md#interoperability). A plataforma oferece suporte a SCORM, H5P e xAPI.
 
-## How it fits together
+## Arquitetura
 
-Next.js serves the React interface and HTTP routes. The backend handles sessions, storage and integrations.
-The core package decides how progress, grades and access work. PostgreSQL stores records and an
-S3-compatible service holds uploaded material.
+O Next.js serve a interface em React e as rotas HTTP. O backend gerencia sessões, armazenamento e integrações. O pacote central define as regras de progresso, notas e acesso. O PostgreSQL guarda os registros, e um serviço compatível com S3 armazena os arquivos.
 
-[Explore the layers](docs/operator-guide.md#architecture) · [See the tenant model](docs/operator-guide.md#multi-tenant-from-the-schema-up) · [Review deployment](docs/operator-guide.md#deploying)
+[Camadas da aplicação](docs/operator-guide.md#architecture) · [Isolamento entre organizações](docs/operator-guide.md#multi-tenant-from-the-schema-up) · [Implantação](docs/operator-guide.md#deploying)
 
-## Tests
+## Testes
 
 ```bash
-npm test             # Core, backend and frontend
-npm run test:a11y    # Contrast in both themes and static accessibility checks
-npm run typecheck    # All three workspaces
-npm run build        # Production application
+npm test             # Núcleo, backend e frontend
+npm run test:a11y    # Contraste nos dois temas e verificações estáticas de acessibilidade
+npm run typecheck    # Tipos nos três pacotes
+npm run build        # Compilação para produção
 ```
 
-See [quality checks](docs/operator-guide.md#quality) for preview validation, browser tests and database checks.
+Consulte as [verificações de qualidade](docs/operator-guide.md#quality) para validar as prévias, testar no navegador e conferir o banco de dados.
 
-## Docs
+## Guias
 
-| Topic | Guides |
+| Assunto | Guias |
 | --- | --- |
-| Setup | [Local installation](docs/operator-guide.md#local-installation) · [Demo accounts](docs/operator-guide.md#demo-accounts) · [Command reference](docs/operator-guide.md#command-reference) |
-| Training | [Roles](docs/operator-guide.md#roles) · [Progress and certificates](docs/operator-guide.md#how-progress-is-measured) · [Integrations](docs/operator-guide.md#interoperability) |
-| Operations | [Branding](WHITELABEL.md) · [Deployment](docs/DEPLOY.md) · [Security policy](SECURITY.md) |
-| Development | [Architecture](docs/operator-guide.md#architecture) · [Contributing](CONTRIBUTING.md) |
+| Configuração | [Instalação local](docs/operator-guide.md#local-installation) · [Contas de demonstração](docs/operator-guide.md#demo-accounts) · [Comandos](docs/operator-guide.md#command-reference) |
+| Treinamento | [Perfis](docs/operator-guide.md#roles) · [Progresso e certificados](docs/operator-guide.md#how-progress-is-measured) · [Integrações](docs/operator-guide.md#interoperability) |
+| Operação | [Identidade visual](WHITELABEL.md) · [Implantação](docs/DEPLOY.md) · [Política de segurança](SECURITY.md) |
+| Desenvolvimento | [Arquitetura](docs/operator-guide.md#architecture) · [Como contribuir](CONTRIBUTING.md) |
 
-## References
+## Referências
 
-- [License](LICENSE.md) covers internal use, commercial services and the change to Apache 2.0.
-- [Inter](apps/frontend/public/fonts/OFL.txt) is bundled under the SIL Open Font License.
+- A [licença](LICENSE.md) descreve o uso interno, a oferta de serviços comerciais e a transição para a Apache 2.0.
+- A fonte [Inter](apps/frontend/public/fonts/OFL.txt) acompanha o projeto sob a licença SIL Open Font License.
 
 <p align="center"><a href="https://waguri.dev/"><img src="docs/brand/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>

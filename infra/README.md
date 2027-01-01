@@ -21,7 +21,7 @@ Da **raiz do repositório**:
 
 ```bash
 cp infra/.env.example infra/.env   # e preencha os segredos
-npm run up                          # sobe com o projeto `nerdlms-local`
+npm run up                          # usa o projeto declarado no Compose
 npm run migrate                     # aplica as migrações
 npm run logs                        # acompanha
 ```
@@ -29,23 +29,18 @@ npm run logs                        # acompanha
 O `.env` fica em `infra/`, ao lado do `docker-compose.yml`, e é de lá que o
 compose lê as variáveis.
 
-## Os três ambientes não se misturam
+## Projeto e volumes do Compose
 
-Cada script carrega o próprio `-p`, e é ele que separa os volumes. Os três já
-conviveram no mesmo projeto do Compose, e o `-p` explícito é o que impede um
-comando de desenvolvimento de alcançar produção:
+O [script do Compose](tools/compose.mjs) lê o campo `name` de [docker-compose.yml](docker-compose.yml) e passa o nome ao Docker com `-p`. Os comandos abaixo usam o mesmo projeto. O perfil de túnel acrescenta configurações à instalação existente.
 
-| Comando | Projeto | Arquivos de ambiente |
-|---|---|---|
-| `npm run up`, `migrate`, `seed`, `logs` | `nerdlms` | `.env` |
-| `npm run publish`, `migrate:tunnel` | `nerdlms` | `.env` + `.env.tunnel` |
+| Comandos npm | Projeto | Arquivos em `infra/` |
+| --- | --- | --- |
+| `up`, `migrate`, `seed`, `logs` | `nerdlms` | `.env` |
+| `publish`, `migrate:tunnel` | `nerdlms` | `.env` e `.env.tunnel` |
 
-É um arquivo de ambiente só. O que muda entre uma máquina de desenvolvimento e
-um servidor, como `SITE_ADDRESS` e `MAIL_TRANSPORT`, muda dentro do próprio
-`.env`.
+**No mesmo host Docker, esses comandos compartilham os volumes do projeto.** Alterar apenas o arquivo de ambiente ou definir `COMPOSE_PROJECT_NAME` não isola os dados. Use um ambiente separado para testes e confirme o destino com `npm run compose -- ps` antes de carregar dados.
 
-**Nunca rode `docker compose` sem `-p`.** Sem ele o Compose deduz o nome pela
-pasta, e a dedução não distingue duas instalações na mesma máquina.
+Os utilitários avulsos de importação, envio de cursos, demonstração e verificação de imutabilidade ainda usam `nerdlms-local` como padrão. Confira o nome do projeto de testes antes de executá-los.
 
 ## As ferramentas
 
